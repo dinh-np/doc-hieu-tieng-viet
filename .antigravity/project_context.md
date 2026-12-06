@@ -50,10 +50,10 @@
 * **Dynamic Supabase Rendering on PWA:**
   * `/dictionary` (`src/app/dictionary/page.tsx` & `DictionaryClient.tsx`), `/dictionary/[slug]`, and `/games` (`src/app/games/page.tsx` & `GamesClient.tsx`) dynamically query `han_viet_compounds`, `compound_root_links`, `han_viet_roots`, and `thuan_viet_dictionary` from Supabase (`force-dynamic`).
 * **Normalized Relational Schema in Supabase (`supabase/migrations/create_thuan_viet_dictionary.sql`):**
-  * `han_viet_roots` (**353+** root morphemes: `id`, `hanzi`, `reading_vi`, `root_meaning`, `created_at`).
-  * `han_viet_compounds` (**382+** compounds: `id`, `word`, `slug`, `full_meaning`, `english_equivalent`, `example_sentence`, `math_formula`, `subject_tag`, `grade_level`, `quiz_data`, `created_at`).
-  * `compound_root_links` (**738+** N-N links: `id`, `compound_id`, `root_id`, `position_order` 1 or 2, `related_words`).
-  * `thuan_viet_dictionary` (**331+** entries: `id`, `word`, `word_type`, `simple_meaning`, `mental_image`, `context_clue`, `english_equivalent`, `example_sentence`, `synonyms`, `grade_level`, `subject_tag`, `quiz_data`, `created_at`).
+  * `han_viet_roots` (**372+** root morphemes: `id`, `hanzi`, `reading_vi`, `root_meaning`, `created_at`).
+  * `han_viet_compounds` (**409+** compounds: `id`, `word`, `slug`, `full_meaning`, `english_equivalent`, `example_sentence`, `math_formula`, `subject_tag`, `grade_level`, `quiz_data`, `created_at`).
+  * `compound_root_links` (**792+** N-N links: `id`, `compound_id`, `root_id`, `position_order` 1 or 2, `related_words`).
+  * `thuan_viet_dictionary` (**348+** entries: `id`, `word`, `word_type`, `simple_meaning`, `mental_image`, `context_clue`, `english_equivalent`, `example_sentence`, `synonyms`, `grade_level`, `subject_tag`, `quiz_data`, `created_at`).
 * **Unified Cross-Dictionary Search (`src/app/dictionary/DictionaryClient.tsx`):**
   * Searches simultaneously across both `han_viet_compounds` and `thuan_viet_dictionary` whenever the search query is non-empty (`.normalize('NFC')`), displaying `📘 Hán - Việt` / `✨ Thuần Việt` badges, dynamic match counts on tabs (`Xem tất cả kết quả`, `Từ điển Hán - Việt`, `Từ điển Thuần Việt`), and an `X` quick-clear button.
 * **Automated Seeding, Scraping & Expansion Pipeline:**
@@ -77,7 +77,7 @@
   * **Phase 1 (Planning):** Active Recall question + Prediction prompt (supporting text-selection Marking Text & **`🦉 Hỏi - Đáp`** via `data-selection-chunk-id="planning"`, excluding `<textarea>`/`<input>`) + Sticky 6-Symbol Marking Text Legend Bar (`sticky top-[86px] lg:top-14 z-30`).
   * **Phase 2 (Monitoring):** 2-column split screen (60% Original Text with interactive Han-Viet etymology pop-ups — 40% **`💡 Giải thích giản đơn:`** in bold, Parent Think-Aloud modeling, and Student 5-word reflection journal). Both columns support text-selection Marking Text & **`🦉 Hỏi - Đáp`** via `<TextSelectionToolbar variant="floating" />` (`z-50`, `data-selection-chunk-id={chunk.chunk_id}`) and both `han_viet_Popup` / `han_viet_popups` field conventions with substring keyword matching.
   * **Phase 3 (Evaluating):** 3-level QAR challenge (with Parent/Teacher hints), Interactive Mindmap Matrix Table, 3-2-1 Reflection + Traffic Light (`🟢🟡🔴`), and Golden Takeaway box.
-* **Curated Articles (11 Articles in Seed & Supabase):**
+* **Curated Articles (17 Articles in Seed & Supabase):**
   1. `"Mindset - Bài 1 - Sức mạnh của Tư duy - Growth Mindset"` (`id: "growth-mindset-suc-manh-tu-duy"`, `subject: "Kỹ năng sống"`, 4 chunks).
   2. `'Mindset - Bài 2: Não bộ cần phải được tập "Gym" để không bị đóng khung'` (`id: "mindset-nao-bo-la-co-bap"`, `subject: "Kỹ năng sống"`, 3 chunks).
   3. `"Mindset - Bài 3: Nhận Diện Hai Kiểu Tư Duy — Tư duy Cố Định và Tư duy Phát Triển"` (`id: "mindset-hai-kieu-tu-duy"`, `subject: "Kỹ năng sống"`, 3 chunks).
@@ -87,8 +87,14 @@
   7. `"Mindset – Bài 8: Cái Tôi Của Bạn — Bức Tượng Thạch Cao Hay Người Đi Thám Hiểm?"` (`id: "mindset-cai-toi-buc-tuong-hay-tham-hiem"`, `subject: "Kỹ năng sống"`, 3 chunks).
   8. `"Critical Thinking - 1: Tư Duy 'Bọt Biển' Hay Tư Duy 'Đãi Vàng'?"` (`id: "critical-thinking-1-bot-bien-hay-dai-vang"`, `subject: "Tư duy phản biện"`, 3 chunks).
   9. `"Critical Thinking - 2: Phân Biệt Sự Thật (Fact) Và Ý Kiến (Opinion)"` (`id: "critical-thinking-2-su-that-va-y-kien"`, `subject: "Tư duy phản biện"`, 3 chunks).
-  10. `"Lịch sử 7 - Bài 6: Sự hình thành và phát triển của các vương quốc phong kiến ở Đông Nam Á (Thế kỉ VII – X)"` (`id: "lich-su-7-bai-6-dong-nam-a"`, `subject: "Lịch sử"`, 3 chunks).
-  11. `"Địa lí 7 - Bài 5: Vị trí địa lí, đặc điểm tự nhiên châu Á — Bức tranh thiên nhiên kỳ vĩ và phân hóa đa dạng"` (`id: "dia-li-7-bai-5-thien-nhien-chau-a"`, `subject: "Địa lý"`, 3 chunks).
+  10. `"Critical Thinking - 3: Ba Câu Hỏi 'Bảo Vệ' Trước Mọi Thông Tin"` (`id: "critical-thinking-3-ba-cau-hoi-bao-ve"`, `subject: "Tư duy phản biện"`, 3 chunks).
+  11. `"Critical Thinking - 4: Ứng Xử Với AI — 'Trợ Lý Gợi Ý' Chứ Không Phải 'Bách Khoa Toàn Thư Luôn Đúng'"` (`id: "critical-thinking-4-ung-xu-voi-ai"`, `subject: "Tư duy phản biện"`, 3 chunks).
+  12. `"Critical Thinking - 5: 'Còn Góc Nhìn Nào Khác Không?' — Thoát Khỏi Bẫy Thiên Vị"` (`id: "critical-thinking-5-con-goc-nhin-nao-khac"`, `subject: "Tư duy phản biện"`, 3 chunks).
+  13. `"Lịch sử 7 - Bài 6: Sự hình thành và phát triển của các vương quốc phong kiến ở Đông Nam Á (Thế kỉ VII – X)"` (`id: "lich-su-7-bai-6-dong-nam-a"`, `subject: "Lịch sử"`, 3 chunks).
+  14. `"Địa lí 7 - Bài 5: Vị trí địa lí, đặc điểm tự nhiên châu Á — Bức tranh thiên nhiên kỳ vĩ và phân hóa đa dạng"` (`id: "dia-li-7-bai-5-thien-nhien-chau-a"`, `subject: "Địa lý"`, 3 chunks).
+  15. `"Ôn thi HK1 — Bài 4: Giữ chữ tín"` (`id: "on-thi-hk1-bai-4-giu-chu-tin"`, `subject: "Giáo dục công dân"`, 2 chunks).
+  16. `"Ôn thi HK1 — Bài 5: Bảo tồn di sản văn hóa"` (`id: "on-thi-hk1-bai-5-bao-ton-di-san-van-hoa"`, `subject: "Giáo dục công dân"`, 3 chunks).
+  17. `"Ôn thi HK1 — Bài 6: Ứng phó với tâm lí căng thẳng"` (`id: "on-thi-hk1-bai-6-ung-pho-voi-tam-li-cang-thang"`, `subject: "Giáo dục công dân"`, 3 chunks).
 * **Print & Export:** Built-in **🖨️ Xuất bản in A4** (`@media print` 2-column worksheet) and **📄 Tải file Word (`.doc`)** generator.
 * **Data & Sync:** Defined in `src/types/metacognition.ts`, seeded via `src/data/metacognition-seed.ts`, `supabase_1page_articles.sql`, and `scripts/seed_metacognition.ts` (`npm run seed:metacognition`) into `public.one_page_articles` with `article_type = 'metacognition'` (`category = 'metacognition'`).
 
@@ -114,7 +120,7 @@
 ## 10. 5-Source Hybrid RAG Deep Dive Q&A (`🦉 Hỏi - Đáp` & `/ask`)
 * **Unified `pgvector` Knowledge Base (`supabase/migrations/create_knowledge_rag.sql`):**
   * `public.knowledge_embeddings` (`vector(768)` with HNSW cosine index and `UNIQUE(source_type, source_id)`) + RPC `match_knowledge_chunks(query_embedding, match_threshold, match_count, priority_article_id)`.
-  * **Embedding & Sync (`src/lib/rag/embedding.ts`, `scripts/sync_knowledge_embeddings.ts`, `npm run sync:rag`):** Uses `gemini-embedding-001` (`outputDimensionality: 768`, fallback `text-embedding-004`) to index **807+ chunks** from all 5 sources (`reading_articles`, `one_page`, `metacognition`, `han_viet_compounds`, `thuan_viet_dictionary`, `proverbs`).
+  * **Embedding & Sync (`src/lib/rag/embedding.ts`, `scripts/sync_knowledge_embeddings.ts`, `npm run sync:rag`):** Uses `gemini-embedding-001` (`outputDimensionality: 768`, fallback `text-embedding-004`) to index **886+ chunks** from all 5 sources (`reading_articles`, `one_page`, `metacognition` [68], `han_viet_compounds` [409], `thuan_viet_dictionary` [348], `proverbs` [54]).
 * **RAG API (`src/app/api/qa-rag/route.ts`):** `POST /api/qa-rag` embeds the student's question, retrieves priority-boosted chunks via `match_knowledge_chunks` (plus optional `fullArticleContent` and `mode: 'default' | 'mindmap'`), and generates answers as **"Thầy Cú Feynman"** via Gemini (`gemini-3.1-flash-lite` with fallback) across 4 specialized modes (1: Lê Văn Đức / Hoàng Phê dictionary entry; 2: Diệp Quang Ban / SGK grammar breakdown; 3: Everyday Feynman analogy; 4: Full-article **Indented Mindmap** `# 🎯`, `## 📌`, `- **...**` without the 100–150 word cap), returning NFC-normalized `{ answer, sources, mode }`.
 * **Frontend UI (`DeepDiveChatPanel.tsx`, `DeepDiveDrawer.tsx`, `TextSelectionToolbar.tsx`, `/ask`):**
   * `src/components/rag/DeepDiveChatPanel.tsx`: **Thầy Cú Feynman** chat panel featuring optional **`🌳 Tóm tắt bài đọc thành sơ đồ tư duy dạng thụt lề`** action (`showMindmapAction`), nested indented Mindmap renderer (`border-l-2 border-amber-200 pl-3` + **`📋 Copy Mindmap`**), a pinned **`✂️ ĐOẠN VĂN ĐANG PHÂN TÍCH:`** bar below the subheader (persisting across the full conversation, non-truncated, `max-h-28` scrollable), 6 quick prompts (including Dictionary lookup #1 & Grammar analysis #6), expandable citations (`sources`), and `sessionStorage` persistence per article.
