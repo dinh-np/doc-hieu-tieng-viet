@@ -3042,6 +3042,565 @@ const RAW_METACOGNITION_ARTICLES_SEED: MetacognitionArticle[] = [
         'Chính lãnh thổ rộng lớn trải dài từ cực Bắc đến xích đạo cùng địa hình núi cao đồ sộ ở trung tâm đã tạo nên sự phân hóa khí hậu và sông ngòi đa dạng bậc nhất của châu Á.',
     },
   },
+
+  // ===========================================================================
+  // ÔN THI HK1 — BÀI 4: GIỮ CHỮ TÍN (GDCD LỚP 7)
+  // ===========================================================================
+  {
+    id: 'on-thi-hk1-bai-4-giu-chu-tin',
+    slug: 'on-thi-hk1-bai-4-giu-chu-tin',
+    subject: 'Giáo dục công dân',
+    grade: 7,
+    title: 'Ôn thi HK1 — Bài 4: Giữ chữ tín',
+    subtitle:
+      'Ôn tập trọng tâm cuối học kì I môn GDCD 7: Khái niệm chữ tín, biểu hiện của giữ chữ tín và ý nghĩa của giữ chữ tín đối với bản thân và xã hội.',
+    target_time_minutes: 25,
+    article_type: 'metacognition',
+    category: 'metacognition',
+
+    planning: {
+      active_recall_question:
+        'Khi con hứa với ba mẹ hoặc bạn bè sẽ làm một việc gì đó, con thường làm đúng hẹn hay dễ trì hoãn?',
+      prediction_prompt:
+        'Theo con, nếu một người hay thất hứa hoặc nói một đằng làm một nẻo, điều gì sẽ xảy ra với niềm tin của mọi người dành cho họ?',
+    },
+
+    chunks: [
+      {
+        chunk_id: 'chunk-1',
+        order: 1,
+        title: 'Chặng 1: Chữ tín và biểu hiện của giữ chữ tín',
+        original_text:
+          '**Chữ tín** là niềm tin của con người đối với nhau. **Giữ chữ tín** là coi trọng, giữ gìn niềm tin của mọi người đối với mình. Biểu hiện của giữ chữ tín là biết trọng lời hứa, đúng hẹn, thực hiện tốt **chức trách**, nhiệm vụ của bản thân; trung thực, thống nhất giữa lời nói và việc làm.',
+        feynman_explanation: {
+          dialogue_question:
+            'Thế nào là sống thống nhất giữa lời nói và việc làm trong đời sống học sinh?',
+          dialogue_answer:
+            'Giống như khi con nhận trực nhật hoặc hẹn nộp bài cho cô giáo: đã nói là làm, đúng giờ và làm tròn trách nhiệm chứ không nói cho xong chuyện!',
+          metacognition_modeling:
+            "Ba: 'Khi con giữ lời hứa dù không ai nhắc, chính là con đang tự xây dựng uy tín của mình từng chút một.' — Con: 'Dạ, lời nói đi đôi với việc làm thì người khác mới tin tưởng mình ạ!'",
+        },
+        han_viet_popups: [
+          {
+            term: 'Chữ tín',
+            formula: 'Chữ + Tín (lòng tin, đáng tin cậy)',
+            meaning:
+              'Niềm tin của con người đối với nhau được tạo nên từ sự trung thực và đáng tin cậy.',
+            english_anchor: 'Trust / Credibility',
+          },
+          {
+            term: 'Chức trách',
+            formula: 'Chức (nhiệm vụ, công việc) + Trách (trách nhiệm)',
+            meaning:
+              'Nhiệm vụ và bổn phận mà mỗi người cần thực hiện tốt theo vai trò của mình.',
+            english_anchor: 'Duty / Responsibility',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Chữ tín',
+            formula: 'Chữ + Tín (lòng tin, đáng tin cậy)',
+            meaning:
+              'Niềm tin của con người đối với nhau được tạo nên từ sự trung thực và đáng tin cậy.',
+            english_anchor: 'Trust / Credibility',
+          },
+          {
+            term: 'Chức trách',
+            formula: 'Chức (nhiệm vụ, công việc) + Trách (trách nhiệm)',
+            meaning:
+              'Nhiệm vụ và bổn phận mà mỗi người cần thực hiện tốt theo vai trò của mình.',
+            english_anchor: 'Duty / Responsibility',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-2',
+        order: 2,
+        title: 'Chặng 2: Ý nghĩa của chữ tín',
+        original_text:
+          'Người biết giữ chữ tín sẽ được mọi người **tin tưởng**, tôn trọng, hợp tác, dễ thành công hơn trong công việc và cuộc sống, đồng thời góp phần làm cho các mối quan hệ xã hội trở nên tốt đẹp hơn.',
+        feynman_explanation: {
+          dialogue_question:
+            'Vì sao giữ chữ tín giúp ta dễ hợp tác và thành công hơn?',
+          dialogue_answer:
+            'Khi làm việc nhóm hay kết bạn, ai cũng muốn đồng hành với người đáng tin và giữ lời, nhờ đó mọi việc trôi chảy và tình cảm gắn bó hơn.',
+          metacognition_modeling:
+            "Ba: 'Giữ chữ tín vừa giúp ích cho chính con, vừa làm cho tập thể và các mối quan hệ xung quanh tốt đẹp hơn.' — Con: 'Dạ, giữ chữ tín là nền tảng để bạn bè và thầy cô tin cậy mình!'",
+        },
+        han_viet_popups: [
+          {
+            term: 'Thống nhất',
+            formula: 'Thống (gộp chung, điều khiển) + Nhất (một)',
+            meaning: 'Sự đồng bộ, khớp nhau giữa lời nói và hành động thực tế.',
+            english_anchor: 'Consistency',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Thống nhất',
+            formula: 'Thống (gộp chung, điều khiển) + Nhất (một)',
+            meaning: 'Sự đồng bộ, khớp nhau giữa lời nói và hành động thực tế.',
+            english_anchor: 'Consistency',
+          },
+        ],
+      },
+    ],
+
+    evaluating: {
+      qar_questions: [
+        {
+          type: 'right_there',
+          level_label: 'Nấc 1 — Trực tiếp trong bài',
+          question: 'Chữ tín là gì và giữ chữ tín có những biểu hiện nào?',
+          hint: 'Xem lại Chặng 1: niềm tin của con người đối với nhau; trọng lời hứa, đúng hẹn, làm tốt nhiệm vụ, thống nhất lời nói và việc làm.',
+        },
+        {
+          type: 'think_search',
+          level_label: 'Nấc 2 — Suy ngẫm & Liên kết',
+          question:
+            'Giữ chữ tín mang lại lợi ích gì cho bản thân và cho các mối quan hệ xung quanh?',
+          hint: 'Kết nối Chặng 2: được tin tưởng, tôn trọng, hợp tác, dễ thành công và quan hệ xã hội tốt đẹp hơn.',
+        },
+        {
+          type: 'author_and_me',
+          level_label: 'Nấc 3 — Liên hệ thực tế',
+          question:
+            'Kể một việc làm cụ thể trong tuần này cho thấy con đã giữ chữ tín hoặc cần rèn thêm để giữ lời hứa tốt hơn.',
+          hint: 'Liên hệ việc đúng giờ, làm bài tập hoặc thực hiện nhiệm vụ được giao.',
+        },
+      ],
+      mindmap_matrix: [
+        {
+          category: 'Khái niệm & Biểu hiện',
+          prompt:
+            'Niềm tin giữa người với người; trọng lời hứa, đúng hẹn, làm tốt chức trách, thống nhất lời nói - việc làm.',
+          sample_keywords:
+            'Niềm tin giữa người với người; trọng lời hứa, đúng hẹn, làm tốt chức trách, thống nhất lời nói - việc làm.',
+        },
+        {
+          category: 'Ý nghĩa của giữ chữ tín',
+          prompt:
+            'Được tin tưởng, tôn trọng, hợp tác, dễ thành công và góp phần làm đẹp mối quan hệ xã hội.',
+          sample_keywords:
+            'Được tin tưởng, tôn trọng, hợp tác, dễ thành công và góp phần làm đẹp mối quan hệ xã hội.',
+        },
+      ],
+      reflection_321: {
+        three_learned: [
+          'Chữ tín là niềm tin giữa con người với nhau; giữ chữ tín là trân trọng và giữ gìn niềm tin đó.',
+          'Biểu hiện của giữ chữ tín là trọng lời hứa, đúng hẹn, làm tốt nhiệm vụ và thống nhất lời nói với việc làm.',
+          'Người giữ chữ tín được tin tưởng, tôn trọng, hợp tác và dễ thành công hơn.',
+        ],
+        two_surprises: [
+          'Giữ chữ tín không chỉ giúp bản thân dễ thành công mà còn làm các mối quan hệ xã hội tốt đẹp hơn.',
+          'Sự thống nhất giữa lời nói và việc làm là thước đo rõ ràng của chữ tín.',
+        ],
+        one_traffic_light: {
+          status: 'green',
+          question:
+            'Con sẽ rèn thói quen đúng hẹn, giữ lời hứa và làm tròn nhiệm vụ được giao mỗi ngày.',
+        },
+      },
+      takeaway_sentence:
+        'Giữ chữ tín bằng sự trung thực, đúng hẹn và thống nhất giữa lời nói với việc làm giúp ta được tin tưởng, tôn trọng và gắn kết bền chặt với mọi người.',
+    },
+  },
+
+  // ===========================================================================
+  // ÔN THI HK1 — BÀI 5: BẢO TỒN DI SẢN VĂN HÓA (GDCD LỚP 7)
+  // ===========================================================================
+  {
+    id: 'on-thi-hk1-bai-5-bao-ton-di-san-van-hoa',
+    slug: 'on-thi-hk1-bai-5-bao-ton-di-san-van-hoa',
+    subject: 'Giáo dục công dân',
+    grade: 7,
+    title: 'Ôn thi HK1 — Bài 5: Bảo tồn di sản văn hóa',
+    subtitle:
+      'Ôn tập trọng tâm cuối học kì I môn GDCD 7: Khái niệm, loại hình di sản văn hóa vật thể và phi vật thể, ý nghĩa, quy định pháp luật và trách nhiệm của học sinh.',
+    target_time_minutes: 25,
+    article_type: 'metacognition',
+    category: 'metacognition',
+
+    planning: {
+      active_recall_question:
+        'Con biết những di tích lịch sử, danh thắng hoặc nét văn hóa truyền thống nào của Việt Nam đã từng nghe hoặc đến thăm?',
+      prediction_prompt:
+        'Theo con, việc giữ gìn di sản văn hóa có ý nghĩa thế nào đối với việc hiểu về cội nguồn dân tộc và trách nhiệm của học sinh ra sao?',
+    },
+
+    chunks: [
+      {
+        chunk_id: 'chunk-1',
+        order: 1,
+        title:
+          'Chặng 1: Khái niệm và các loại hình di sản văn hóa của Việt Nam',
+        original_text:
+          '**Di sản văn hóa** là những sản phẩm vật chất, tinh thần có giá trị lịch sử, văn hóa, khoa học, được lưu truyền từ thế hệ này qua thế hệ khác. Di sản văn hóa gồm **di sản văn hóa vật thể** như Thành nhà Hồ, Thánh địa Mỹ Sơn và **di sản văn hóa phi vật thể** như Tín ngưỡng thờ cúng Hùng Vương, Mộc bản Triều Nguyễn, Nghệ thuật Đờn ca tài tử Nam Bộ.',
+        feynman_explanation: {
+          dialogue_question:
+            'Di sản văn hóa vật thể và di sản văn hóa phi vật thể khác nhau thế nào?',
+          dialogue_answer:
+            'Vật thể là những công trình, hiện vật sờ thấy được như Thành nhà Hồ hay Thánh địa Mỹ Sơn; phi vật thể là những giá trị tinh thần, tín ngưỡng, nghệ thuật truyền thống như Đờn ca tài tử hay Tín ngưỡng thờ cúng Hùng Vương.',
+          metacognition_modeling:
+            "Ba: 'Cả hai loại đều mang giá trị lịch sử, văn hóa, khoa học được truyền từ thế hệ này sang thế hệ khác.' — Con: 'Dạ, ví dụ như Mộc bản Triều Nguyễn hay Đờn ca tài tử Nam Bộ là di sản phi vật thể!'",
+        },
+        han_viet_popups: [
+          {
+            term: 'Di sản văn hóa',
+            formula: 'Di sản (tài sản để lại) + Văn hóa',
+            meaning:
+              'Những sản phẩm vật chất, tinh thần có giá trị lịch sử, văn hóa, khoa học được lưu truyền qua các thế hệ.',
+            english_anchor: 'Cultural Heritage',
+          },
+          {
+            term: 'Phi vật thể',
+            formula: 'Phi (không) + Vật thể (vật có hình khối, chất liệu cụ thể)',
+            meaning:
+              'Những giá trị văn hóa tinh thần, phong tục, tín ngưỡng, nghệ thuật trình diễn được lưu truyền.',
+            english_anchor: 'Intangible',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Di sản văn hóa',
+            formula: 'Di sản (tài sản để lại) + Văn hóa',
+            meaning:
+              'Những sản phẩm vật chất, tinh thần có giá trị lịch sử, văn hóa, khoa học được lưu truyền qua các thế hệ.',
+            english_anchor: 'Cultural Heritage',
+          },
+          {
+            term: 'Phi vật thể',
+            formula: 'Phi (không) + Vật thể (vật có hình khối, chất liệu cụ thể)',
+            meaning:
+              'Những giá trị văn hóa tinh thần, phong tục, tín ngưỡng, nghệ thuật trình diễn được lưu truyền.',
+            english_anchor: 'Intangible',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-2',
+        order: 2,
+        title:
+          'Chặng 2: Ý nghĩa của di sản văn hóa đối với con người và xã hội',
+        original_text:
+          'Di sản văn hóa lưu giữ những giá trị lịch sử, văn hóa của dân tộc, góp phần giúp con người hiểu về **cội nguồn**, truyền thống và **bản sắc** dân tộc. Bảo tồn di sản văn hóa góp phần xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc và làm phong phú kho tàng di sản văn hóa thế giới.',
+        feynman_explanation: {
+          dialogue_question:
+            'Giữ gìn di sản văn hóa giúp ích gì cho xã hội hôm nay?',
+          dialogue_answer:
+            'Giúp ta biết mình từ đâu tới, giữ gìn bản sắc dân tộc Việt Nam và đóng góp thêm nét đẹp độc đáo cho kho tàng văn hóa thế giới.',
+          metacognition_modeling:
+            "Ba: 'Hiểu cội nguồn giúp mỗi người thêm trân trọng truyền thống quê hương.' — Con: 'Và góp phần xây dựng văn hóa Việt Nam đậm đà bản sắc dân tộc ạ!'",
+        },
+        han_viet_popups: [
+          {
+            term: 'Bản sắc',
+            formula: 'Bản (gốc, vốn có) + Sắc (màu sắc, nét đặc trưng)',
+            meaning:
+              'Những nét đặc trưng riêng biệt, bền vững tạo nên tính cách riêng của một dân tộc.',
+            english_anchor: 'Identity / Distinctiveness',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Bản sắc',
+            formula: 'Bản (gốc, vốn có) + Sắc (màu sắc, nét đặc trưng)',
+            meaning:
+              'Những nét đặc trưng riêng biệt, bền vững tạo nên tính cách riêng của một dân tộc.',
+            english_anchor: 'Identity / Distinctiveness',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-3',
+        order: 3,
+        title: 'Chặng 3: Quy định của pháp luật và trách nhiệm của học sinh',
+        original_text:
+          'Pháp luật nước ta có những quy định cơ bản về quyền và nghĩa vụ của tổ chức, cá nhân đối với việc bảo vệ di sản văn hóa, thể hiện ở **Luật Di sản văn hóa** năm 2001 (sửa đổi, bổ sung năm 2009). Học sinh có trách nhiệm tìm hiểu, giới thiệu về các di sản văn hóa; giữ gìn các di sản văn hóa; đấu tranh ngăn chặn các hành vi vi phạm pháp luật về **bảo tồn** di sản văn hóa.',
+        feynman_explanation: {
+          dialogue_question:
+            'Học sinh lớp 7 có thể làm gì để bảo tồn di sản văn hóa?',
+          dialogue_answer:
+            'Con có thể tìm hiểu và giới thiệu di sản cho bạn bè, giữ gìn sạch đẹp khi tham quan, và lên tiếng nhắc nhở hoặc ngăn chặn hành vi xâm hại di sản.',
+          metacognition_modeling:
+            "Ba: 'Luật Di sản văn hóa (2001, sửa đổi bổ sung 2009) quy định quyền và nghĩa vụ bảo vệ di sản của tổ chức, cá nhân.' — Con: 'Con sẽ tìm hiểu và giới thiệu các di sản văn hóa Việt Nam thật hay!'",
+        },
+        han_viet_popups: [
+          {
+            term: 'Bảo tồn',
+            formula: 'Bảo (giữ gìn, bảo vệ) + Tồn (tồn tại, giữ cho còn)',
+            meaning:
+              'Giữ gìn, duy trì nguyên vẹn và phát huy giá trị của di sản văn hóa.',
+            english_anchor: 'Conservation / Preservation',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Bảo tồn',
+            formula: 'Bảo (giữ gìn, bảo vệ) + Tồn (tồn tại, giữ cho còn)',
+            meaning:
+              'Giữ gìn, duy trì nguyên vẹn và phát huy giá trị của di sản văn hóa.',
+            english_anchor: 'Conservation / Preservation',
+          },
+        ],
+      },
+    ],
+
+    evaluating: {
+      qar_questions: [
+        {
+          type: 'right_there',
+          level_label: 'Nấc 1 — Trực tiếp trong bài',
+          question:
+            'Di sản văn hóa gồm những loại hình nào và kể tên ví dụ có trong bài học?',
+          hint: 'Vật thể (Thành nhà Hồ, Thánh địa Mỹ Sơn) và phi vật thể (Tín ngưỡng thờ cúng Hùng Vương, Mộc bản Triều Nguyễn, Nghệ thuật Đờn ca tài tử Nam Bộ).',
+        },
+        {
+          type: 'think_search',
+          level_label: 'Nấc 2 — Suy ngẫm & Liên kết',
+          question:
+            'Bảo tồn di sản văn hóa có ý nghĩa gì đối với con người, dân tộc và kho tàng văn hóa thế giới?',
+          hint: 'Giúp hiểu cội nguồn, truyền thống, bản sắc; xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc và làm phong phú di sản thế giới.',
+        },
+        {
+          type: 'author_and_me',
+          level_label: 'Nấc 3 — Liên hệ thực tế',
+          question:
+            'Theo Luật Di sản văn hóa năm 2001 (sửa đổi, bổ sung năm 2009), con sẽ thực hiện trách nhiệm bảo tồn di sản văn hóa bằng hành động cụ thể nào?',
+          hint: 'Tìm hiểu, giới thiệu, giữ gìn di sản và ngăn chặn hành vi vi phạm.',
+        },
+      ],
+      mindmap_matrix: [
+        {
+          category: 'Khái niệm & Loại hình',
+          prompt:
+            'Sản phẩm vật chất, tinh thần có giá trị lịch sử, văn hóa, khoa học; gồm vật thể và phi vật thể.',
+          sample_keywords:
+            'Sản phẩm vật chất, tinh thần có giá trị lịch sử, văn hóa, khoa học; gồm vật thể và phi vật thể.',
+        },
+        {
+          category: 'Ý nghĩa & Pháp luật',
+          prompt:
+            'Hiểu cội nguồn, đậm đà bản sắc dân tộc, phong phú di sản thế giới; gắn với Luật Di sản văn hóa (2001, sửa đổi bổ sung 2009).',
+          sample_keywords:
+            'Hiểu cội nguồn, đậm đà bản sắc dân tộc, phong phú di sản thế giới; gắn với Luật Di sản văn hóa (2001, sửa đổi bổ sung 2009).',
+        },
+        {
+          category: 'Trách nhiệm học sinh',
+          prompt:
+            'Tìm hiểu, giới thiệu, giữ gìn di sản và đấu tranh ngăn chặn hành vi vi phạm.',
+          sample_keywords:
+            'Tìm hiểu, giới thiệu, giữ gìn di sản và đấu tranh ngăn chặn hành vi vi phạm.',
+        },
+      ],
+      reflection_321: {
+        three_learned: [
+          'Di sản văn hóa gồm di sản vật thể và phi vật thể mang giá trị lịch sử, văn hóa, khoa học qua nhiều thế hệ.',
+          'Bảo tồn di sản giúp hiểu cội nguồn, giữ bản sắc dân tộc và làm phong phú di sản thế giới.',
+          'Luật Di sản văn hóa quy định quyền và nghĩa vụ bảo vệ di sản; học sinh cần tìm hiểu, giới thiệu, giữ gìn và ngăn chặn vi phạm.',
+        ],
+        two_surprises: [
+          'Cả di sản vật thể lẫn phi vật thể đều là phần quan trọng làm nên kho tàng văn hóa Việt Nam.',
+          'Mỗi học sinh đều có thể góp phần bảo tồn di sản từ những việc làm thiết thực hằng ngày.',
+        ],
+        one_traffic_light: {
+          status: 'green',
+          question:
+            'Con sẽ chủ động tìm hiểu một di sản văn hóa của Việt Nam và giới thiệu lại cho người thân, bạn bè.',
+        },
+      },
+      takeaway_sentence:
+        'Giữ gìn và phát huy di sản văn hóa là trân trọng cội nguồn, giữ vững bản sắc dân tộc và góp phần làm giàu đẹp thêm kho tàng văn hóa nhân loại.',
+    },
+  },
+
+  // ===========================================================================
+  // ÔN THI HK1 — BÀI 6: ỨNG PHÓ VỚI TÂM LÍ CĂNG THẲNG (GDCD LỚP 7)
+  // ===========================================================================
+  {
+    id: 'on-thi-hk1-bai-6-ung-pho-voi-tam-li-cang-thang',
+    slug: 'on-thi-hk1-bai-6-ung-pho-voi-tam-li-cang-thang',
+    subject: 'Giáo dục công dân',
+    grade: 7,
+    title: 'Ôn thi HK1 — Bài 6: Ứng phó với tâm lí căng thẳng',
+    subtitle:
+      'Ôn tập trọng tâm cuối học kì I môn GDCD 7: Nhận diện tình huống và biểu hiện căng thẳng tâm lí, nguyên nhân, ảnh hưởng và cách ứng phó tích cực.',
+    target_time_minutes: 25,
+    article_type: 'metacognition',
+    category: 'metacognition',
+
+    planning: {
+      active_recall_question:
+        'Khi gặp áp lực học tập hoặc chuyện buồn trong cuộc sống, cơ thể và cảm xúc của con thường có dấu hiệu gì?',
+      prediction_prompt:
+        'Theo con, nếu căng thẳng kéo dài hoặc ở mức độ cao thì sẽ ảnh hưởng thế nào, và ta nên làm gì để ứng phó tích cực?',
+    },
+
+    chunks: [
+      {
+        chunk_id: 'chunk-1',
+        order: 1,
+        title: 'Chặng 1: Tình huống gây căng thẳng và biểu hiện của cơ thể',
+        original_text:
+          '**Căng thẳng tâm lí** là tình trạng mà con người cảm thấy khi phải chịu áp lực về tinh thần, thể chất. Những người trải qua mức độ căng thẳng tâm lí cao hoặc căng thẳng trong một thời gian dài có thể gặp các vấn đề về sức khỏe tinh thần và thể chất. Các tình huống thường gây căng thẳng như: bị tẩy chay, bị bắt nạt, thay đổi chỗ ở, áp lực học tập, thay đổi cơ thể hoặc sức khỏe có vấn đề. Một số biểu hiện của cơ thể khi bị căng thẳng là mệt mỏi, chán ăn, khó ngủ, đau đầu, tim đập nhanh, hoa mắt, chóng mặt, đổ mồ hôi, đau bụng,...',
+        feynman_explanation: {
+          dialogue_question:
+            'Căng thẳng tâm lí có thể thể hiện qua cơ thể như thế nào?',
+          dialogue_answer:
+            'Cơ thể có thể báo hiệu qua nhiều dấu hiệu như mệt mỏi, chán ăn, khó ngủ, đau đầu, tim đập nhanh, hoa mắt, chóng mặt, đổ mồ hôi hoặc đau bụng.',
+          metacognition_modeling:
+            "Ba: 'Khi thấy cơ thể có các dấu hiệu này lúc gặp áp lực, con biết mình đang bị căng thẳng.' — Con: 'Dạ, nhận ra sớm giúp con kịp bình tĩnh xử lý ạ!'",
+        },
+        han_viet_popups: [
+          {
+            term: 'Tâm lí',
+            formula: 'Tâm (tinh thần, suy nghĩ) + Lí (quy luật, lẽ)',
+            meaning:
+              'Những hiện tượng tinh thần, tình cảm, suy nghĩ bên trong đời sống con người.',
+            english_anchor: 'Psychology / Mental State',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Tâm lí',
+            formula: 'Tâm (tinh thần, suy nghĩ) + Lí (quy luật, lẽ)',
+            meaning:
+              'Những hiện tượng tinh thần, tình cảm, suy nghĩ bên trong đời sống con người.',
+            english_anchor: 'Psychology / Mental State',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-2',
+        order: 2,
+        title: 'Chặng 2: Nguyên nhân và ảnh hưởng của tâm lí căng thẳng',
+        original_text:
+          'Nguyên nhân gây ra căng thẳng có thể đến từ những tác động bên ngoài như áp lực học tập, các mối quan hệ bạn bè, kì vọng của gia đình,... hoặc có thể xuất phát từ chính bản thân như tâm lí tự ti, suy nghĩ tiêu cực, lo lắng **thái quá** và các vấn đề về sức khỏe. Tâm lí căng thẳng gây ảnh hưởng tiêu cực đến việc học tập, cuộc sống hằng ngày và sự phát triển của cơ thể. Căng thẳng có thể làm kết quả học tập giảm sút, mất tập trung, gây đau nhức cơ thể, suy giảm trí nhớ, cáu gắt, bạo lực và ảnh hưởng tiêu cực đến các mối quan hệ trong cuộc sống.',
+        feynman_explanation: {
+          dialogue_question: 'Căng thẳng kéo dài có thể gây ra những hậu quả gì?',
+          dialogue_answer:
+            'Có thể làm giảm sút kết quả học tập, mất tập trung, suy giảm trí nhớ, đau nhức cơ thể, dễ cáu gắt hoặc bạo lực và làm xấu đi các mối quan hệ.',
+          metacognition_modeling:
+            "Ba: 'Nguyên nhân có thể từ bên ngoài lẫn từ suy nghĩ bên trong của bản thân.' — Con: 'Dạ, nhận diện đúng nguyên nhân giúp mình tìm cách giải tỏa phù hợp!'",
+        },
+        han_viet_popups: [
+          {
+            term: 'Thái quá',
+            formula: 'Thái (quá mức, rất) + Quá (vượt giới hạn)',
+            meaning: 'Vượt quá mức độ bình thường, hợp lý.',
+            english_anchor: 'Excessive',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Thái quá',
+            formula: 'Thái (quá mức, rất) + Quá (vượt giới hạn)',
+            meaning: 'Vượt quá mức độ bình thường, hợp lý.',
+            english_anchor: 'Excessive',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-3',
+        order: 3,
+        title: 'Chặng 3: Cách ứng phó và thực hành tích cực khi căng thẳng',
+        original_text:
+          'Khi bị căng thẳng, em cần nhận diện những biểu hiện của cơ thể và cảm xúc của bản thân, tìm hiểu nguyên nhân gây ra căng thẳng, sau đó lựa chọn cách **ứng phó** tích cực. Một số cách ứng phó tích cực khi bị căng thẳng là đối mặt và suy nghĩ tích cực, vận động thể chất, tập trung vào hơi thở và yêu thương bản thân. Khi cảm thấy quá căng thẳng hoặc gặp khó khăn, em nên chia sẻ và tìm kiếm sự giúp đỡ từ những người đáng tin cậy như người thân, thầy cô, bạn bè. Học sinh cần tập nhận diện cảm xúc và những biểu hiện của cơ thể khi căng thẳng; luyện cách thay đổi suy nghĩ tiêu cực thành suy nghĩ tích cực; thực hành tập trung vào hơi thở để giúp bản thân bình tĩnh và biết tìm kiếm sự hỗ trợ khi cần thiết.',
+        feynman_explanation: {
+          dialogue_question: 'Khi căng thẳng, con nên làm theo trình tự nào?',
+          dialogue_answer:
+            'Trước hết là nhận diện biểu hiện cơ thể và cảm xúc, tìm nguyên nhân, rồi chọn cách ứng phó tích cực như hít thở, vận động, suy nghĩ tích cực và nhờ người đáng tin cậy hỗ trợ khi cần.',
+          metacognition_modeling:
+            "Ba: 'Đừng giữ căng thẳng một mình khi quá tải; hãy chia sẻ với gia đình, thầy cô hoặc bạn bè đáng tin cậy.' — Con: 'Dạ, tập trung vào hơi thở và chia sẻ kịp thời sẽ giúp con bình tĩnh hơn!'",
+        },
+        han_viet_popups: [
+          {
+            term: 'Ứng phó',
+            formula: 'Ứng (đáp lại, đối diện) + Phó (tùy theo tình huống)',
+            meaning:
+              'Chủ động đối mặt và xử lí phù hợp trước một tình huống hay khó khăn xảy ra.',
+            english_anchor: 'Coping / Responding',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Ứng phó',
+            formula: 'Ứng (đáp lại, đối diện) + Phó (tùy theo tình huống)',
+            meaning:
+              'Chủ động đối mặt và xử lí phù hợp trước một tình huống hay khó khăn xảy ra.',
+            english_anchor: 'Coping / Responding',
+          },
+        ],
+      },
+    ],
+
+    evaluating: {
+      qar_questions: [
+        {
+          type: 'right_there',
+          level_label: 'Nấc 1 — Trực tiếp trong bài',
+          question:
+            'Kể tên một số tình huống gây căng thẳng và biểu hiện của cơ thể khi bị căng thẳng theo bài học.',
+          hint: 'Tình huống: áp lực học tập, bạn bè, kì vọng gia đình, tẩy chay, bắt nạt, thay đổi chỗ ở/cơ thể/sức khỏe. Biểu hiện: mệt mỏi, chán ăn, khó ngủ, đau đầu, tim đập nhanh, hoa mắt, chóng mặt, đổ mồ hôi, đau bụng...',
+        },
+        {
+          type: 'think_search',
+          level_label: 'Nấc 2 — Suy ngẫm & Liên kết',
+          question:
+            'Tâm lí căng thẳng có thể gây ra những ảnh hưởng tiêu cực nào đến học tập, sức khỏe và các mối quan hệ?',
+          hint: 'Giảm kết quả học tập, mất tập trung, suy giảm trí nhớ, đau nhức cơ thể, cáu gắt, bạo lực, ảnh hưởng các mối quan hệ.',
+        },
+        {
+          type: 'author_and_me',
+          level_label: 'Nấc 3 — Liên hệ thực tế',
+          question:
+            'Khi bị căng thẳng, con sẽ thực hành cách ứng phó tích cực nào và tìm kiếm sự giúp đỡ từ ai?',
+          hint: 'Nhận diện biểu hiện & nguyên nhân, suy nghĩ tích cực, vận động thể chất, tập trung hơi thở, yêu bản thân và chia sẻ với người thân, thầy cô, bạn bè đáng tin cậy.',
+        },
+      ],
+      mindmap_matrix: [
+        {
+          category: 'Tình huống & Biểu hiện',
+          prompt:
+            'Áp lực học tập, bạn bè, gia đình, tẩy chay/bắt nạt...; biểu hiện mệt mỏi, khó ngủ, đau đầu, tim đập nhanh, đau bụng...',
+          sample_keywords:
+            'Áp lực học tập, bạn bè, gia đình, tẩy chay/bắt nạt...; biểu hiện mệt mỏi, khó ngủ, đau đầu, tim đập nhanh, đau bụng...',
+        },
+        {
+          category: 'Nguyên nhân & Ảnh hưởng',
+          prompt:
+            'Từ bên ngoài hoặc tự ti, lo lắng thái quá; làm giảm sút học tập, mất tập trung, giảm trí nhớ, cáu gắt, bạo lực...',
+          sample_keywords:
+            'Từ bên ngoài hoặc tự ti, lo lắng thái quá; làm giảm sút học tập, mất tập trung, giảm trí nhớ, cáu gắt, bạo lực...',
+        },
+        {
+          category: 'Ứng phó tích cực',
+          prompt:
+            'Nhận diện biểu hiện & nguyên nhân; suy nghĩ tích cực, vận động, tập trung hơi thở, yêu bản thân, nhờ người tin cậy hỗ trợ.',
+          sample_keywords:
+            'Nhận diện biểu hiện & nguyên nhân; suy nghĩ tích cực, vận động, tập trung hơi thở, yêu bản thân, nhờ người tin cậy hỗ trợ.',
+        },
+      ],
+      reflection_321: {
+        three_learned: [
+          'Căng thẳng tâm lí là trạng thái chịu áp lực tinh thần, thể chất; căng thẳng cao hoặc kéo dài ảnh hưởng sức khỏe và học tập.',
+          'Nguyên nhân có thể từ bên ngoài hoặc từ chính bản thân; căng thẳng dễ gây mất tập trung, giảm trí nhớ, cáu gắt, bạo lực.',
+          'Ứng phó tích cực gồm nhận diện biểu hiện/nguyên nhân, suy nghĩ tích cực, vận động, tập trung hơi thở, yêu thương bản thân và tìm hỗ trợ.',
+        ],
+        two_surprises: [
+          'Căng thẳng kéo dài không chỉ ảnh hưởng đến việc học mà còn tác động đến trí nhớ, cơ thể và các mối quan hệ.',
+          'Tập trung vào hơi thở và chia sẻ với người đáng tin cậy là bước thực hành thiết thực khi căng thẳng.',
+        ],
+        one_traffic_light: {
+          status: 'green',
+          question:
+            'Khi thấy dấu hiệu căng thẳng, con sẽ hít thở sâu, tìm nguyên nhân và chia sẻ với người thân hoặc thầy cô.',
+        },
+      },
+      takeaway_sentence:
+        'Nhận diện sớm căng thẳng, giữ suy nghĩ tích cực, chăm sóc hơi thở và chia sẻ kịp thời giúp ta bảo vệ sức khỏe tinh thần và học tập hiệu quả.',
+    },
+  },
 ];
 
 export const METACOGNITION_ARTICLES_SEED: MetacognitionArticle[] = deepNormalizeVietnamese(
