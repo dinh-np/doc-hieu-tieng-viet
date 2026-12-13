@@ -1,6 +1,7 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useSyncExternalStore } from 'react';
+import { createPortal } from 'react-dom';
 import { Download, Share, PlusSquare, Monitor, Smartphone, X, CheckCircle2 } from 'lucide-react';
 
 interface BeforeInstallPromptEvent extends Event {
@@ -14,56 +15,54 @@ interface BeforeInstallPromptEvent extends Event {
 
 type DeviceType = 'ios' | 'android' | 'desktop';
 
+const emptySubscribe = () => () => {};
+
+function detectDeviceType(): DeviceType {
+  if (typeof window === 'undefined') return 'desktop';
+  const ua = window.navigator.userAgent.toLowerCase();
+  const isIPadOS =
+    window.navigator.platform === 'MacIntel' && window.navigator.maxTouchPoints > 1;
+  if (/iphone|ipad|ipod/.test(ua) || isIPadOS) return 'ios';
+  if (/android/.test(ua)) return 'android';
+  return 'desktop';
+}
+
+function detectStandalone(): boolean {
+  if (typeof window === 'undefined') return false;
+  return (
+    window.matchMedia('(display-mode: standalone)').matches ||
+    window.matchMedia('(display-mode: fullscreen)').matches ||
+    (window.navigator as Navigator & { standalone?: boolean }).standalone === true
+  );
+}
+
 export function InstallAppButton() {
-  const [mounted, setMounted] = useState(false);
-  const [isStandalone, setIsStandalone] = useState(false);
+  const mounted = useSyncExternalStore(
+    emptySubscribe,
+    () => true,
+    () => false
+  );
+  const [installedInSession, setInstalledInSession] = useState(false);
+  const isStandalone = mounted && (installedInSession || detectStandalone());
   const [deferredPrompt, setDeferredPrompt] = useState<BeforeInstallPromptEvent | null>(null);
-  const [deviceType, setDeviceType] = useState<DeviceType>('desktop');
+  const deviceType: DeviceType = mounted ? detectDeviceType() : 'desktop';
   const [showGuideModal, setShowGuideModal] = useState(false);
 
   useEffect(() => {
-    setMounted(true);
-
-    // 1. Kiểm tra trạng thái đã cài đặt (Standalone PWA)
-    const checkStandalone = () => {
-      const isDisplayStandalone =
-        window.matchMedia('(display-mode: standalone)').matches ||
-        window.matchMedia('(display-mode: fullscreen)').matches ||
-        (window.navigator as Navigator & { standalone?: boolean }).standalone === true;
-      setIsStandalone(isDisplayStandalone);
-    };
-
-    checkStandalone();
-
     const mediaQuery = window.matchMedia('(display-mode: standalone)');
     const handleMediaChange = (e: MediaQueryListEvent) => {
-      if (e.matches) setIsStandalone(true);
+      if (e.matches) setInstalledInSession(true);
     };
     mediaQuery.addEventListener?.('change', handleMediaChange);
 
-    // 2. Nhận diện thiết bị (iPhone, iPad, Android, hay Laptop Windows/Mac)
-    const ua = window.navigator.userAgent.toLowerCase();
-    const isIPadOS =
-      window.navigator.platform === 'MacIntel' && window.navigator.maxTouchPoints > 1;
-    const isIOSDevice = /iphone|ipad|ipod/.test(ua) || isIPadOS;
-    const isAndroidDevice = /android/.test(ua);
-
-    if (isIOSDevice) {
-      setDeviceType('ios');
-    } else if (isAndroidDevice) {
-      setDeviceType('android');
-    } else {
-      setDeviceType('desktop');
-    }
-
-    // 3. Lắng nghe sự kiện beforeinstallprompt (Chrome / Edge / Android)
+    // Lắng nghe sự kiện beforeinstallprompt (Chrome / Edge / Android)
     const handleBeforeInstallPrompt = (e: Event) => {
       e.preventDefault();
       setDeferredPrompt(e as BeforeInstallPromptEvent);
     };
 
     const handleAppInstalled = () => {
-      setIsStandalone(true);
+      setInstalledInSession(true);
       setDeferredPrompt(null);
       setShowGuideModal(false);
     };
@@ -78,6 +77,16 @@ export function InstallAppButton() {
     };
   }, []);
 
+  // Đóng modal bằng phím Escape
+  useEffect(() => {
+    if (!showGuideModal) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setShowGuideModal(false);
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [showGuideModal]);
+
   // Ẩn nút nếu ứng dụng đã được cài đặt (chạy ở chế độ Standalone)
   if (mounted && isStandalone) {
     return null;
@@ -89,7 +98,7 @@ export function InstallAppButton() {
         await deferredPrompt.prompt();
         const choiceResult = await deferredPrompt.userChoice;
         if (choiceResult.outcome === 'accepted') {
-          setIsStandalone(true);
+          setInstalledInSession(true);
         }
         setDeferredPrompt(null);
         return;
@@ -113,15 +122,20 @@ export function InstallAppButton() {
         <span>Cài App</span>
       </button>
 
-      {showGuideModal && (
-        <div
-          className="fixed inset-0 z-100 flex items-center justify-center bg-slate-900/50 backdrop-blur-xs p-4 animate-fade-in"
-          onClick={() => setShowGuideModal(false)}
-        >
+      {mounted &&
+        showGuideModal &&
+        createPortal(
           <div
-            className="bg-white rounded-3xl max-w-md w-full p-6 border border-gray-200 shadow-2xl space-y-5 relative"
-            onClick={(e) => e.stopPropagation()}
+            role="dialog"
+            aria-modal="true"
+            aria-label="Hướng dẫn cài đặt ứng dụng Đọc Hiểu Tiếng Việt"
+            className="fixed inset-0 z-[100] flex items-center justify-center bg-slate-900/50 backdrop-blur-xs p-4 animate-fade-in"
+            onClick={() => setShowGuideModal(false)}
           >
+            <div
+              className="bg-white rounded-3xl max-w-md w-full max-h-[90vh] overflow-y-auto p-6 border border-gray-200 shadow-2xl space-y-5 relative"
+              onClick={(e) => e.stopPropagation()}
+            >
             {/* Header Modal */}
             <div className="flex items-start justify-between gap-3">
               <div className="flex items-center gap-3">
@@ -274,7 +288,8 @@ export function InstallAppButton() {
               </button>
             </div>
           </div>
-        </div>
+        </div>,
+        document.body
       )}
     </>
   );
