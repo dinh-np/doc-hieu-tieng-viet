@@ -3044,7 +3044,7 @@ const RAW_METACOGNITION_ARTICLES_SEED: MetacognitionArticle[] = [
   },
 
   // ===========================================================================
-  // ÔN THI HK1 — BÀI 4: GIỮ CHỮ TÍN (GDCD LỚP 7)
+  // ÔN THI HK1 — BÀI 4: GIỮ CHỮ TÍN (GDCD LỚP 7 — ĐẦY ĐỦ 7 CHẶNG TỪ ĐỀ CƯƠNG)
   // ===========================================================================
   {
     id: 'on-thi-hk1-bai-4-giu-chu-tin',
@@ -3053,32 +3053,32 @@ const RAW_METACOGNITION_ARTICLES_SEED: MetacognitionArticle[] = [
     grade: 7,
     title: 'Ôn thi HK1 — Bài 4: Giữ chữ tín',
     subtitle:
-      'Ôn tập trọng tâm cuối học kì I môn GDCD 7: Khái niệm chữ tín, biểu hiện của giữ chữ tín và ý nghĩa của giữ chữ tín đối với bản thân và xã hội.',
-    target_time_minutes: 25,
+      'Ôn tập đầy đủ 6 câu hỏi cơ bản, ví dụ thực tế và bảng tóm tắt 30 giây môn GDCD lớp 7 — Bài 4: Giữ chữ tín (7 chặng đọc sâu).',
+    target_time_minutes: 30,
     article_type: 'metacognition',
     category: 'metacognition',
 
     planning: {
       active_recall_question:
-        'Khi con hứa với ba mẹ hoặc bạn bè sẽ làm một việc gì đó, con thường làm đúng hẹn hay dễ trì hoãn?',
+        'Khi con hứa với bố mẹ hoặc bạn bè sẽ làm một việc gì đó (như tự giác học bài hay đến đúng giờ), con thường thực hiện ngay hay dễ quên?',
       prediction_prompt:
-        'Theo con, nếu một người hay thất hứa hoặc nói một đằng làm một nẻo, điều gì sẽ xảy ra với niềm tin của mọi người dành cho họ?',
+        'Theo con, giữa người "nói được, làm được" và người hay thất hứa, làm ẩu cho xong chuyện, ai sẽ nhận được niềm tin và nhiều cơ hội tốt hơn về lâu dài?',
     },
 
     chunks: [
       {
         chunk_id: 'chunk-1',
         order: 1,
-        title: 'Chặng 1: Chữ tín và biểu hiện của giữ chữ tín',
+        title: 'Chặng 1: Khái niệm Chữ tín & Giữ chữ tín (Câu 1) + Mẹo học nhanh',
         original_text:
-          '**Chữ tín** là niềm tin của con người đối với nhau. **Giữ chữ tín** là coi trọng, giữ gìn niềm tin của mọi người đối với mình. Biểu hiện của giữ chữ tín là biết trọng lời hứa, đúng hẹn, thực hiện tốt **chức trách**, nhiệm vụ của bản thân; trung thực, thống nhất giữa lời nói và việc làm.',
+          'Cách học nhanh: Em chỉ cần nhớ các từ khóa in đậm ở mỗi câu và gắn với 1 ví dụ thực tế quen thuộc là có thể trả lời tốt cả bài kiểm tra miệng lẫn bài viết.\n\n1. Theo em, thế nào là chữ tín?\n• **Chữ tín** là niềm tin của con người đối với nhau.\n• **Giữ chữ tín** là coi trọng và giữ gìn niềm tin của mọi người dành cho mình (**nói được, làm được**).\n→ Ví dụ thực tế: Em hứa với bố mẹ học kì này sẽ cố gắng đạt kết quả tốt và ngày nào cũng tự giác ngồi vào bàn học để thực hiện lời hứa đó.',
         feynman_explanation: {
           dialogue_question:
-            'Thế nào là sống thống nhất giữa lời nói và việc làm trong đời sống học sinh?',
+            '🤔 Tự kiểm tra Chặng 1: Chữ tín là gì và làm sao để nhớ nhanh cả 6 câu hỏi trong bài này?',
           dialogue_answer:
-            'Giống như khi con nhận trực nhật hoặc hẹn nộp bài cho cô giáo: đã nói là làm, đúng giờ và làm tròn trách nhiệm chứ không nói cho xong chuyện!',
+            '💡 Giải thích giản đơn: Chữ tín giống như "tài khoản niềm tin" của con trong lòng mọi người — giữ chữ tín là giữ cho tài khoản đó luôn đầy bằng cách nói được, làm được! Khi ôn thi, con chỉ cần bám các từ khóa in đậm rồi gắn thêm 1 ví dụ thật gần gũi như việc tự giác ngồi vào bàn học mỗi ngày là nhớ ngay.',
           metacognition_modeling:
-            "Ba: 'Khi con giữ lời hứa dù không ai nhắc, chính là con đang tự xây dựng uy tín của mình từng chút một.' — Con: 'Dạ, lời nói đi đôi với việc làm thì người khác mới tin tưởng mình ạ!'",
+            "🧠 Ba làm mẫu (Think-Aloud): Ba gạch dấu [*] vào 2 định nghĩa cốt lõi: Chữ tín = niềm tin giữa người với người; Giữ chữ tín = nói được, làm được. Khi trả lời miệng, con nói gọn định nghĩa rồi nêu luôn ví dụ hứa với bố mẹ và tự giác học bài nhé!",
         },
         han_viet_popups: [
           {
@@ -3089,11 +3089,11 @@ const RAW_METACOGNITION_ARTICLES_SEED: MetacognitionArticle[] = [
             english_anchor: 'Trust / Credibility',
           },
           {
-            term: 'Chức trách',
-            formula: 'Chức (nhiệm vụ, công việc) + Trách (trách nhiệm)',
+            term: 'Giữ chữ tín',
+            formula: 'Giữ (gìn giữ) + Chữ tín (niềm tin)',
             meaning:
-              'Nhiệm vụ và bổn phận mà mỗi người cần thực hiện tốt theo vai trò của mình.',
-            english_anchor: 'Duty / Responsibility',
+              'Coi trọng và giữ gìn niềm tin của mọi người dành cho mình (nói được, làm được).',
+            english_anchor: 'Keeping One’s Word / Trustworthiness',
           },
         ],
         han_viet_Popup: [
@@ -3105,42 +3105,293 @@ const RAW_METACOGNITION_ARTICLES_SEED: MetacognitionArticle[] = [
             english_anchor: 'Trust / Credibility',
           },
           {
-            term: 'Chức trách',
-            formula: 'Chức (nhiệm vụ, công việc) + Trách (trách nhiệm)',
+            term: 'Giữ chữ tín',
+            formula: 'Giữ (gìn giữ) + Chữ tín (niềm tin)',
             meaning:
-              'Nhiệm vụ và bổn phận mà mỗi người cần thực hiện tốt theo vai trò của mình.',
-            english_anchor: 'Duty / Responsibility',
+              'Coi trọng và giữ gìn niềm tin của mọi người dành cho mình (nói được, làm được).',
+            english_anchor: 'Keeping One’s Word / Trustworthiness',
           },
         ],
       },
       {
         chunk_id: 'chunk-2',
         order: 2,
-        title: 'Chặng 2: Ý nghĩa của chữ tín',
+        title: 'Chặng 2: Biểu hiện của người giữ chữ tín (Câu 2)',
         original_text:
-          'Người biết giữ chữ tín sẽ được mọi người **tin tưởng**, tôn trọng, hợp tác, dễ thành công hơn trong công việc và cuộc sống, đồng thời góp phần làm cho các mối quan hệ xã hội trở nên tốt đẹp hơn.',
+          '2. Hãy nêu một số biểu hiện của người giữ chữ tín:\n• **Biết trọng lời hứa**: Đã hứa là cố gắng làm cho bằng được.\n• **Đúng hẹn, đúng giờ**: Hẹn giờ nào là có mặt đúng giờ đó, không để người khác chờ.\n• **Làm tốt nhiệm vụ được giao**: Nhận việc gì thì làm cho trọn vẹn, cẩn thận.\n• **Trung thực, nói đi đôi với làm**: Không nói một đằng làm một nẻo.\n→ Ví dụ thực tế: Hẹn 8 giờ sáng sang nhà bạn ôn bài, dù trời mưa vẫn mặc áo mưa đi đúng giờ; mượn vở hoặc bút của bạn thì giữ cẩn thận và trả đúng ngày đã hẹn; làm lớp trưởng thì hoàn thành tốt nhiệm vụ thầy cô giao.',
         feynman_explanation: {
           dialogue_question:
-            'Vì sao giữ chữ tín giúp ta dễ hợp tác và thành công hơn?',
+            '🤔 Tự kiểm tra Chặng 2: Con hãy nhẩm lại 4 biểu hiện của người giữ chữ tín và thử nêu 1 ví dụ đời thường của chính mình!',
           dialogue_answer:
-            'Khi làm việc nhóm hay kết bạn, ai cũng muốn đồng hành với người đáng tin và giữ lời, nhờ đó mọi việc trôi chảy và tình cảm gắn bó hơn.',
+            '💡 Giải thích giản đơn: Con hãy nhớ 4 "chìa khóa vàng" của người giữ chữ tín: Trọng lời hứa – Đúng hẹn, đúng giờ – Làm tốt nhiệm vụ – Trung thực (nói đi đôi với làm). Dù trời mưa 8 giờ sáng vẫn mặc áo mưa sang nhà bạn ôn bài hay trả vở đúng ngày hẹn đều là bằng chứng sống động của chữ tín!',
           metacognition_modeling:
-            "Ba: 'Giữ chữ tín vừa giúp ích cho chính con, vừa làm cho tập thể và các mối quan hệ xung quanh tốt đẹp hơn.' — Con: 'Dạ, giữ chữ tín là nền tảng để bạn bè và thầy cô tin cậy mình!'",
+            "🧠 Ba làm mẫu (Think-Aloud): Ba gắn dấu [C] (Kết nối đời sống) vào ví dụ mượn bút/vở trả đúng ngày và làm tốt nhiệm vụ lớp trưởng. Mỗi khi con làm tròn một việc nhỏ được giao, uy tín của con lại tăng thêm một bậc!",
         },
         han_viet_popups: [
           {
-            term: 'Thống nhất',
-            formula: 'Thống (gộp chung, điều khiển) + Nhất (một)',
-            meaning: 'Sự đồng bộ, khớp nhau giữa lời nói và hành động thực tế.',
-            english_anchor: 'Consistency',
+            term: 'Trung thực',
+            formula: 'Trung (ngay thẳng, hết lòng) + Thực (chân thật, đúng sự thật)',
+            meaning:
+              'Tôn trọng sự thật, sống ngay thẳng, nói đi đôi với làm, không dối trá.',
+            english_anchor: 'Honesty / Integrity',
+          },
+          {
+            term: 'Nhiệm vụ',
+            formula: 'Nhiệm (gánh vác) + Vụ (công việc)',
+            meaning:
+              'Công việc, bổn phận được giao phó cần hoàn thành trọn vẹn và cẩn thận.',
+            english_anchor: 'Duty / Assigned Task',
           },
         ],
         han_viet_Popup: [
           {
-            term: 'Thống nhất',
-            formula: 'Thống (gộp chung, điều khiển) + Nhất (một)',
-            meaning: 'Sự đồng bộ, khớp nhau giữa lời nói và hành động thực tế.',
-            english_anchor: 'Consistency',
+            term: 'Trung thực',
+            formula: 'Trung (ngay thẳng, hết lòng) + Thực (chân thật, đúng sự thật)',
+            meaning:
+              'Tôn trọng sự thật, sống ngay thẳng, nói đi đôi với làm, không dối trá.',
+            english_anchor: 'Honesty / Integrity',
+          },
+          {
+            term: 'Nhiệm vụ',
+            formula: 'Nhiệm (gánh vác) + Vụ (công việc)',
+            meaning:
+              'Công việc, bổn phận được giao phó cần hoàn thành trọn vẹn và cẩn thận.',
+            english_anchor: 'Duty / Assigned Task',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-3',
+        order: 3,
+        title: 'Chặng 3: Biểu hiện của người không giữ chữ tín (Câu 3)',
+        original_text:
+          '3. Hãy nêu một số biểu hiện của người không giữ chữ tín:\n• **Hay thất hứa**: Hứa cho vui miệng rồi quên, không chịu làm.\n• **Trễ giờ, sai hẹn**: Thường xuyên đến muộn hoặc tự ý bỏ hẹn không báo trước.\n• **Mượn đồ không trả**: Vay tiền, mượn sách, truyện, đồ dùng học tập của bạn rồi "quên" trả hoặc trả trễ.\n• **Gian dối, làm ẩu**: Làm việc qua loa cho xong chuyện vì nghĩ không ai biết.\n→ Ví dụ thực tế: Hẹn đi đá bóng hoặc làm bài nhóm nhưng giờ chót bỏ đi chơi game; bán đồ ăn không rõ nguồn gốc nhưng lại quảng cáo là đồ sạch; trồng cây cho trường nhưng lười tháo bọc ni lông vì nghĩ lấp đất rồi không ai thấy.',
+        feynman_explanation: {
+          dialogue_question:
+            '🤔 Tự kiểm tra Chặng 3: Vì sao hành động "trồng cây nhưng lười tháo bọc ni lông vì nghĩ lấp đất không ai thấy" lại là biểu hiện không giữ chữ tín?',
+          dialogue_answer:
+            '💡 Giải thích giản đơn: Vì đó là làm ẩu và gian dối! Dù lúc lấp đất chẳng ai thấy ngay, nhưng vài tuần sau cây không bén rễ được sẽ héo chết — sự thật sẽ lộ ra. Tương tự, bỏ hẹn làm bài nhóm để đi chơi game hay quảng cáo đồ ăn không rõ nguồn gốc là đồ sạch đều phá hỏng chữ tín.',
+          metacognition_modeling:
+            "🧠 Ba làm mẫu (Think-Aloud): Ba gắn ký hiệu [!] (Cảnh báo) vào 4 biểu hiện trái ngược với Chặng 2: Hay thất hứa – Trễ giờ, sai hẹn – Mượn đồ không trả – Gian dối, làm ẩu. Nhớ theo cặp đối lập với Chặng 2 sẽ giúp con thuộc cực nhanh!",
+        },
+        han_viet_popups: [
+          {
+            term: 'Thất hứa',
+            formula: 'Thất (mất đi, bỏ lỡ) + Hứa (lời cam kết)',
+            meaning:
+              'Không thực hiện điều mình đã hứa, hứa cho vui miệng rồi quên.',
+            english_anchor: 'Break a Promise',
+          },
+          {
+            term: 'Gian dối',
+            formula: 'Gian (dối trá, không ngay thẳng) + Dối (lừa gạt)',
+            meaning:
+              'Lừa lọc, làm việc qua loa, nói sai sự thật để che giấu lỗi hoặc trục lợi.',
+            english_anchor: 'Dishonesty / Deceit',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Thất hứa',
+            formula: 'Thất (mất đi, bỏ lỡ) + Hứa (lời cam kết)',
+            meaning:
+              'Không thực hiện điều mình đã hứa, hứa cho vui miệng rồi quên.',
+            english_anchor: 'Break a Promise',
+          },
+          {
+            term: 'Gian dối',
+            formula: 'Gian (dối trá, không ngay thẳng) + Dối (lừa gạt)',
+            meaning:
+              'Lừa lọc, làm việc qua loa, nói sai sự thật để che giấu lỗi hoặc trục lợi.',
+            english_anchor: 'Dishonesty / Deceit',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-4',
+        order: 4,
+        title: 'Chặng 4: Vì sao chúng ta cần giữ chữ tín? (Câu 4)',
+        original_text:
+          '4. Vì sao chúng ta cần giữ chữ tín?\n• **Vì chữ tín là phẩm chất quý giá**, giống như sợi dây gắn kết mọi người lại với nhau.\n• **Để không bị mất niềm tin**: Nếu hay thất hứa, thầy cô, bạn bè và người thân sẽ không còn tin tưởng mình nữa.\n• **Để học tập và làm việc tốt hơn**: Có chữ tín thì mọi người mới yên tâm giao việc và giúp đỡ mình.\n→ Ví dụ thực tế: Trong nhóm học tập, bạn nào luôn nộp phần việc đúng hạn sẽ được cả nhóm tin tưởng bầu làm nhóm trưởng hoặc rủ làm chung ở các dự án sau.',
+        feynman_explanation: {
+          dialogue_question:
+            '🤔 Tự kiểm tra Chặng 4: Kể đủ 3 lí do vì sao chúng ta cần giữ chữ tín và liên hệ ví dụ trong nhóm học tập!',
+          dialogue_answer:
+            '💡 Giải thích giản đơn: Hãy tưởng tượng chữ tín giống như sợi dây thừng nối các nhà leo núi lại với nhau! Có sợi dây tin cậy ấy, mọi người mới yên tâm giao việc cho nhau, hỗ trợ nhau vượt dốc — giống bạn nộp bài nhóm đúng hạn luôn được tin tưởng bầu làm nhóm trưởng.',
+          metacognition_modeling:
+            "🧠 Ba làm mẫu (Think-Aloud): Ba đánh dấu [*] vào 3 ý trả lời cho câu hỏi 'Vì sao?': (1) Phẩm chất quý giá gắn kết mọi người; (2) Để không mất niềm tin; (3) Để học tập và làm việc tốt hơn.",
+        },
+        han_viet_popups: [
+          {
+            term: 'Phẩm chất',
+            formula: 'Phẩm (giá trị đạo đức) + Chất (bản chất tốt đẹp bên trong)',
+            meaning:
+              'Những nét đạo đức, tính cách tốt đẹp tạo nên giá trị của một con người.',
+            english_anchor: 'Moral Quality / Character',
+          },
+          {
+            term: 'Quý giá',
+            formula: 'Quý (đáng trân trọng) + Giá (giá trị)',
+            meaning:
+              'Có giá trị rất lớn, cần được nâng niu và gìn giữ cẩn thận.',
+            english_anchor: 'Precious / Valuable',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Phẩm chất',
+            formula: 'Phẩm (giá trị đạo đức) + Chất (bản chất tốt đẹp bên trong)',
+            meaning:
+              'Những nét đạo đức, tính cách tốt đẹp tạo nên giá trị của một con người.',
+            english_anchor: 'Moral Quality / Character',
+          },
+          {
+            term: 'Quý giá',
+            formula: 'Quý (đáng trân trọng) + Giá (giá trị)',
+            meaning:
+              'Có giá trị rất lớn, cần được nâng niu và gìn giữ cẩn thận.',
+            english_anchor: 'Precious / Valuable',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-5',
+        order: 5,
+        title: 'Chặng 5: Hậu quả của việc không giữ chữ tín (Câu 5)',
+        original_text:
+          '5. Hậu quả của việc không giữ chữ tín là gì?\n• **Mất niềm tin**: Bố mẹ, thầy cô và bạn bè không còn tin lời em nói nữa.\n• **Ảnh hưởng xấu đến các mối quan hệ**: Bạn bè dần xa lánh, khi cần nhờ vả hay mượn đồ sẽ không ai dám giúp.\n• **Khó thành công**: Có thể được lợi nhỏ trước mắt (như làm ẩu cho nhanh, nói dối để trốn việc) nhưng về lâu dài sẽ chịu thiệt thòi, khó thành công trong học tập và cuộc sống.\n→ Ví dụ thực tế: Một bạn từng vay tiền bạn bè để chơi điện tử và không trả đúng hẹn thì lần sau khi quên mang tiền ăn sáng, hỏi mượn cũng không ai dám cho vay.',
+        feynman_explanation: {
+          dialogue_question:
+            '🤔 Tự kiểm tra Chặng 5: Không giữ chữ tín có thể mang lại "lợi nhỏ trước mắt" nào, nhưng hậu quả lâu dài ra sao?',
+          dialogue_answer:
+            '💡 Giải thích giản đơn: Làm ẩu cho nhanh hay nói dối để trốn việc chỉ giúp con "khỏe" được vài phút trước mắt, nhưng lại làm vỡ mất bình gốm niềm tin! Giống bạn vay tiền chơi điện tử rồi không trả đúng hẹn: đến lúc thật sự quên tiền ăn sáng, chẳng ai còn dám cho mượn nữa.',
+          metacognition_modeling:
+            "🧠 Ba làm mẫu (Think-Aloud): Ba gắn dấu [!] vào 3 hậu quả nối tiếp nhau như hiệu ứng domino: Mất niềm tin ➔ Bạn bè xa lánh, quan hệ xấu đi ➔ Thiệt thòi lâu dài, khó thành công.",
+        },
+        han_viet_popups: [
+          {
+            term: 'Hậu quả',
+            formula: 'Hậu (phía sau, về sau) + Quả (kết quả sinh ra)',
+            meaning:
+              'Kết quả xấu, thiệt hại xảy ra sau một hành động sai trái hoặc thiếu trách nhiệm.',
+            english_anchor: 'Consequence',
+          },
+          {
+            term: 'Ảnh hưởng',
+            formula: 'Ảnh (cái bóng) + Hưởng (tiếng vang)',
+            meaning:
+              'Sự tác động lan tỏa từ một việc làm tới những người và mối quan hệ xung quanh.',
+            english_anchor: 'Impact / Influence',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Hậu quả',
+            formula: 'Hậu (phía sau, về sau) + Quả (kết quả sinh ra)',
+            meaning:
+              'Kết quả xấu, thiệt hại xảy ra sau một hành động sai trái hoặc thiếu trách nhiệm.',
+            english_anchor: 'Consequence',
+          },
+          {
+            term: 'Ảnh hưởng',
+            formula: 'Ảnh (cái bóng) + Hưởng (tiếng vang)',
+            meaning:
+              'Sự tác động lan tỏa từ một việc làm tới những người và mối quan hệ xung quanh.',
+            english_anchor: 'Impact / Influence',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-6',
+        order: 6,
+        title: 'Chặng 6: Lợi ích của việc giữ chữ tín (Câu 6)',
+        original_text:
+          '6. Việc giữ chữ tín đem lại những lợi ích gì?\n• **Được mọi người tin tưởng và tôn trọng**: Ai cũng quý mến, yên tâm khi chơi và làm việc cùng mình.\n• **Dễ được hợp tác và giúp đỡ**: Khi mình gặp khó khăn, mọi người sẵn sàng hỗ trợ.\n• **Dễ thành công hơn**: Giúp bản thân tiến bộ trong học tập, công việc và cuộc sống.\n• **Xã hội tốt đẹp hơn**: Các mối quan hệ gia đình, bạn bè ngày càng gắn bó, bền vững.\n→ Ví dụ thực tế: Cửa hàng bán đồ ăn sạch giữ đúng cam kết chất lượng tuy lãi ít hơn hàng trôi nổi nhưng khách hàng tin tưởng quay lại mua lâu dài; học sinh giữ lời hứa với bố mẹ, thầy cô luôn được yêu quý và giao nhiều cơ hội tốt.',
+        feynman_explanation: {
+          dialogue_question:
+            '🤔 Tự kiểm tra Chặng 6: Giữ chữ tín đem lại 4 lợi ích lớn nào cho cá nhân và cho xã hội?',
+          dialogue_answer:
+            '💡 Giải thích giản đơn: Giữ chữ tín giống như mở một cửa hàng đồ ăn sạch đúng cam kết: dù ban đầu lãi ít hơn hàng trôi nổi, nhưng khách tin tưởng quay lại mãi mãi! Với học sinh cũng vậy: con được tin tưởng – tôn trọng, dễ được hợp tác – giúp đỡ, dễ thành công hơn và giúp mối quan hệ gia đình, bạn bè gắn bó bền vững.',
+          metacognition_modeling:
+            "🧠 Ba làm mẫu (Think-Aloud): Ba đánh dấu [*] vào 4 lợi ích đi từ bản thân mở rộng ra cộng đồng: (1) Tin tưởng & tôn trọng ➔ (2) Hợp tác & giúp đỡ ➔ (3) Dễ thành công ➔ (4) Xã hội tốt đẹp, gắn bó bền vững.",
+        },
+        han_viet_popups: [
+          {
+            term: 'Hợp tác',
+            formula: 'Hợp (chung sức, gộp lại) + Tác (cùng làm việc)',
+            meaning:
+              'Cùng nhau phối hợp, hỗ trợ để hoàn thành mục tiêu chung hiệu quả hơn.',
+            english_anchor: 'Cooperation / Collaboration',
+          },
+          {
+            term: 'Bền vững',
+            formula: 'Bền (lâu dài, chắc chắn) + Vững (ổn định, không lung lay)',
+            meaning:
+              'Gắn kết chắc chắn, duy trì tốt đẹp lâu dài theo thời gian.',
+            english_anchor: 'Sustainable / Lasting',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Hợp tác',
+            formula: 'Hợp (chung sức, gộp lại) + Tác (cùng làm việc)',
+            meaning:
+              'Cùng nhau phối hợp, hỗ trợ để hoàn thành mục tiêu chung hiệu quả hơn.',
+            english_anchor: 'Cooperation / Collaboration',
+          },
+          {
+            term: 'Bền vững',
+            formula: 'Bền (lâu dài, chắc chắn) + Vững (ổn định, không lung lay)',
+            meaning:
+              'Gắn kết chắc chắn, duy trì tốt đẹp lâu dài theo thời gian.',
+            english_anchor: 'Sustainable / Lasting',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-7',
+        order: 7,
+        title: 'Chặng 7: Tóm tắt nhanh để nhớ trong 30 giây',
+        original_text:
+          'BẢNG TÓM TẮT NHANH ĐỂ NHỚ TRONG 30 GIÂY:\n• **Chữ tín là gì?** → Là niềm tin. Giữ chữ tín là giữ niềm tin của mọi người với mình.\n• **Biểu hiện của giữ chữ tín:** → **Đúng hẹn – Trọng lời hứa – Làm tốt nhiệm vụ – Trung thực (nói đi đôi với làm)**.\n• **Ý nghĩa (Lợi ích / Hậu quả):**\n  + Giữ chữ tín: được tin tưởng, tôn trọng, hợp tác, dễ thành công.\n  + Không giữ chữ tín: mất niềm tin, bị xa lánh, khó thành công.',
+        feynman_explanation: {
+          dialogue_question:
+            '🤔 Thử thách 30 giây (Self-Check): Không nhìn màn hình, con có thể đọc trôi chảy đủ 3 gạch đầu dòng cốt lõi của Bài 4 không?',
+          dialogue_answer:
+            '💡 Giải thích giản đơn: Trước giờ vào phòng thi, con chỉ cần nhẩm 3 dòng bảng tóm tắt này trong 30 giây: (1) Định nghĩa = Niềm tin; (2) 4 biểu hiện = Đúng hẹn – Trọng lời hứa – Làm tốt nhiệm vụ – Trung thực; (3) Hai mặt ý nghĩa = Giữ (tin tưởng, tôn trọng, hợp tác, thành công) vs Không giữ (mất niềm tin, xa lánh, khó thành công).',
+          metacognition_modeling:
+            "🧠 Ba làm mẫu (Think-Aloud): Ký hiệu [KL] (Kết luận): Ba con mình cùng kiểm tra chéo 30 giây nhé — ba đọc tên mục 'Nội dung cần nhớ', con bật nhanh 'Từ khóa cốt lõi' kèm 1 ví dụ thực tế!",
+        },
+        han_viet_popups: [
+          {
+            term: 'Cốt lõi',
+            formula: 'Cốt (phần xương, nền tảng) + Lõi (phần trung tâm bên trong)',
+            meaning:
+              'Những ý chính quan trọng nhất, cô đọng nhất cần ghi nhớ của bài học.',
+            english_anchor: 'Core / Key Takeaways',
+          },
+          {
+            term: 'Uy tín',
+            formula: 'Uy (sự nể phục) + Tín (lòng tin)',
+            meaning:
+              'Sự tin tưởng và tôn trọng mà mọi người dành cho người biết giữ chữ tín.',
+            english_anchor: 'Credibility / Prestige',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Cốt lõi',
+            formula: 'Cốt (phần xương, nền tảng) + Lõi (phần trung tâm bên trong)',
+            meaning:
+              'Những ý chính quan trọng nhất, cô đọng nhất cần ghi nhớ của bài học.',
+            english_anchor: 'Core / Key Takeaways',
+          },
+          {
+            term: 'Uy tín',
+            formula: 'Uy (sự nể phục) + Tín (lòng tin)',
+            meaning:
+              'Sự tin tưởng và tôn trọng mà mọi người dành cho người biết giữ chữ tín.',
+            english_anchor: 'Credibility / Prestige',
           },
         ],
       },
@@ -3150,59 +3401,67 @@ const RAW_METACOGNITION_ARTICLES_SEED: MetacognitionArticle[] = [
       qar_questions: [
         {
           type: 'right_there',
-          level_label: 'Nấc 1 — Trực tiếp trong bài',
-          question: 'Chữ tín là gì và giữ chữ tín có những biểu hiện nào?',
-          hint: 'Xem lại Chặng 1: niềm tin của con người đối với nhau; trọng lời hứa, đúng hẹn, làm tốt nhiệm vụ, thống nhất lời nói và việc làm.',
+          level_label: 'Nấc 1 — Trực tiếp trong bài (Câu 1, 2, 3)',
+          question:
+            'Chữ tín là gì? Hãy nêu đủ 4 biểu hiện của người giữ chữ tín và 4 biểu hiện trái ngược của người không giữ chữ tín.',
+          hint: 'Xem Chặng 1–3: Giữ chữ tín (trọng lời hứa; đúng hẹn, đúng giờ; làm tốt nhiệm vụ; trung thực, nói đi đôi với làm) vs Không giữ chữ tín (hay thất hứa; trễ giờ, sai hẹn; mượn đồ không trả; gian dối, làm ẩu).',
         },
         {
           type: 'think_search',
-          level_label: 'Nấc 2 — Suy ngẫm & Liên kết',
+          level_label: 'Nấc 2 — Suy ngẫm & Liên kết (Câu 4, 5, 6)',
           question:
-            'Giữ chữ tín mang lại lợi ích gì cho bản thân và cho các mối quan hệ xung quanh?',
-          hint: 'Kết nối Chặng 2: được tin tưởng, tôn trọng, hợp tác, dễ thành công và quan hệ xã hội tốt đẹp hơn.',
+            'So sánh hậu quả của việc không giữ chữ tín với lợi ích của việc giữ chữ tín. Vì sao cửa hàng bán đồ ăn sạch dù lãi trước mắt ít hơn hàng trôi nổi nhưng vẫn thành công lâu dài?',
+          hint: 'Kết nối Chặng 4–6: Không giữ chữ tín chỉ được lợi nhỏ trước mắt nhưng mất niềm tin, bị xa lánh, khó thành công; giữ chữ tín được tin tưởng, tôn trọng, hợp tác, giúp đỡ và khách hàng/mọi người gắn bó lâu dài.',
         },
         {
           type: 'author_and_me',
-          level_label: 'Nấc 3 — Liên hệ thực tế',
+          level_label: 'Nấc 3 — Liên hệ thực tế & Tự đánh giá',
           question:
-            'Kể một việc làm cụ thể trong tuần này cho thấy con đã giữ chữ tín hoặc cần rèn thêm để giữ lời hứa tốt hơn.',
-          hint: 'Liên hệ việc đúng giờ, làm bài tập hoặc thực hiện nhiệm vụ được giao.',
+            'Hãy kể 1 tình huống thực tế ở lớp hoặc ở nhà (mượn đồ, làm bài nhóm, giờ giấc học bài...) và cho biết con sẽ làm gì để giữ trọn chữ tín trong tình huống đó?',
+          hint: 'Áp dụng công thức Mẹo học nhanh: Nêu rõ 1 từ khóa biểu hiện + 1 hành động cụ thể con cam kết thực hiện.',
         },
       ],
       mindmap_matrix: [
         {
-          category: 'Khái niệm & Biểu hiện',
+          category: 'Chữ tín là gì?',
           prompt:
-            'Niềm tin giữa người với người; trọng lời hứa, đúng hẹn, làm tốt chức trách, thống nhất lời nói - việc làm.',
+            'Là niềm tin của con người đối với nhau. Giữ chữ tín là coi trọng, giữ gìn niềm tin của mọi người với mình (nói được, làm được).',
           sample_keywords:
-            'Niềm tin giữa người với người; trọng lời hứa, đúng hẹn, làm tốt chức trách, thống nhất lời nói - việc làm.',
+            'Là niềm tin. Giữ chữ tín là giữ niềm tin của mọi người với mình (nói được, làm được).',
         },
         {
-          category: 'Ý nghĩa của giữ chữ tín',
+          category: 'Biểu hiện (Giữ vs Không giữ)',
           prompt:
-            'Được tin tưởng, tôn trọng, hợp tác, dễ thành công và góp phần làm đẹp mối quan hệ xã hội.',
+            'Giữ: Đúng hẹn – Trọng lời hứa – Làm tốt nhiệm vụ – Trung thực. Không giữ: Thất hứa – Trễ giờ – Mượn không trả – Gian dối, làm ẩu.',
           sample_keywords:
-            'Được tin tưởng, tôn trọng, hợp tác, dễ thành công và góp phần làm đẹp mối quan hệ xã hội.',
+            'Đúng hẹn – Trọng lời hứa – Làm tốt nhiệm vụ – Trung thực (nói đi đôi với làm).',
+        },
+        {
+          category: 'Ý nghĩa (Lợi ích / Hậu quả)',
+          prompt:
+            'Giữ: được tin tưởng, tôn trọng, hợp tác, dễ thành công, xã hội tốt đẹp. Không giữ: mất niềm tin, bị xa lánh, khó thành công.',
+          sample_keywords:
+            'Giữ chữ tín: được tin tưởng, tôn trọng, hợp tác, dễ thành công. Không giữ chữ tín: mất niềm tin, bị xa lánh, khó thành công.',
         },
       ],
       reflection_321: {
         three_learned: [
-          'Chữ tín là niềm tin giữa con người với nhau; giữ chữ tín là trân trọng và giữ gìn niềm tin đó.',
-          'Biểu hiện của giữ chữ tín là trọng lời hứa, đúng hẹn, làm tốt nhiệm vụ và thống nhất lời nói với việc làm.',
-          'Người giữ chữ tín được tin tưởng, tôn trọng, hợp tác và dễ thành công hơn.',
+          'Chữ tín là niềm tin giữa con người với nhau; giữ chữ tín là coi trọng, giữ gìn niềm tin đó (nói được, làm được).',
+          '4 biểu hiện giữ chữ tín (trọng lời hứa, đúng hẹn, làm tốt nhiệm vụ, trung thực) và 4 biểu hiện trái ngược (thất hứa, trễ giờ, mượn đồ không trả, gian dối làm ẩu).',
+          'Giữ chữ tín giúp được tin tưởng, tôn trọng, hợp tác, dễ thành công và xã hội tốt đẹp; không giữ chữ tín dẫn tới mất niềm tin, bị xa lánh và thiệt thòi lâu dài.',
         ],
         two_surprises: [
-          'Giữ chữ tín không chỉ giúp bản thân dễ thành công mà còn làm các mối quan hệ xã hội tốt đẹp hơn.',
-          'Sự thống nhất giữa lời nói và việc làm là thước đo rõ ràng của chữ tín.',
+          'Làm ẩu cho nhanh (như trồng cây không tháo bọc ni lông) chỉ được lợi nhỏ trước mắt nhưng gây hậu quả lâu dài và đánh mất niềm tin.',
+          'Chỉ cần nắm vững bảng tóm tắt 30 giây và gắn mỗi ý với 1 ví dụ thực tế quen thuộc là có thể trả lời trọn vẹn cả bài kiểm tra miệng lẫn bài viết.',
         ],
         one_traffic_light: {
           status: 'green',
           question:
-            'Con sẽ rèn thói quen đúng hẹn, giữ lời hứa và làm tròn nhiệm vụ được giao mỗi ngày.',
+            'Con sẽ rèn giữ trọn 4 biểu hiện: Đúng hẹn – Trọng lời hứa – Làm tốt nhiệm vụ – Trung thực trong mọi việc hằng ngày.',
         },
       },
       takeaway_sentence:
-        'Giữ chữ tín bằng sự trung thực, đúng hẹn và thống nhất giữa lời nói với việc làm giúp ta được tin tưởng, tôn trọng và gắn kết bền chặt với mọi người.',
+        'Chữ tín là niềm tin quý giá gắn kết con người: hãy sống đúng hẹn, trọng lời hứa, làm tốt nhiệm vụ và trung thực để được tin tưởng, hợp tác và thành công bền vững!',
     },
   },
 

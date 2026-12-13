@@ -423,10 +423,9 @@ export function MetacognitionReaderClient({ article: rawArticle }: Metacognition
           <tbody>
             ${article.chunks
               .map((chunk) => {
-                const cleanText = chunk.original_text.replace(
-                  /\*\*(.*?)\*\*/g,
-                  '<strong>$1</strong>'
-                );
+                const cleanText = chunk.original_text
+                  .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+                  .replace(/\n/g, '<br/>');
                 const syms = (chunkSymbols[chunk.chunk_id] || []).map((s) => `[${s}]`).join(' ');
                 const note = chunkNotes[chunk.chunk_id] || '';
                 const glossaryHtml = (chunk.han_viet_Popup || [])
@@ -916,7 +915,7 @@ export function MetacognitionReaderClient({ article: rawArticle }: Metacognition
                           data-selection-chunk-id={chunk.chunk_id}
                           onMouseUp={() => handleTextSelectionInChunk(chunk.chunk_id)}
                           onTouchEnd={() => handleTextSelectionInChunk(chunk.chunk_id)}
-                          className="text-base sm:text-lg leading-[1.85] text-slate-800 font-reading select-text bg-slate-50/70 p-5 rounded-2xl border border-slate-200/90"
+                          className="text-base sm:text-lg leading-[1.85] text-slate-800 font-reading select-text whitespace-pre-line bg-slate-50/70 p-5 rounded-2xl border border-slate-200/90"
                         >
                           {renderFormattedChunkText(chunk)}
                         </div>
@@ -1536,7 +1535,7 @@ export function MetacognitionReaderClient({ article: rawArticle }: Metacognition
               <tr key={chunk.chunk_id}>
                 <td className="border border-black p-2 align-top">
                   <p className="font-bold mb-1">{chunk.title}</p>
-                  <p className="mb-2">{chunk.original_text.replace(/\*\*(.*?)\*\*/g, '$1')}</p>
+                  <p className="mb-2 whitespace-pre-line">{chunk.original_text.replace(/\*\*(.*?)\*\*/g, '$1')}</p>
                   {chunk.han_viet_Popup && chunk.han_viet_Popup.length > 0 && (
                     <div className="text-[9pt] border-t border-dashed border-gray-400 pt-1">
                       <strong>🔑 Từ Hán-Việt: </strong>
