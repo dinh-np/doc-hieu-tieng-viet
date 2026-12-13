@@ -3901,7 +3901,7 @@ const RAW_METACOGNITION_ARTICLES_SEED: MetacognitionArticle[] = [
   },
 
   // ===========================================================================
-  // ÔN THI HK1 — BÀI 6: ỨNG PHÓ VỚI TÂM LÍ CĂNG THẲNG (GDCD LỚP 7)
+  // ÔN THI HK1 — BÀI 6: ỨNG PHÓ VỚI TÂM LÍ CĂNG THẲNG (GDCD LỚP 7 — FULL 7 CHẶNG)
   // ===========================================================================
   {
     id: 'on-thi-hk1-bai-6-ung-pho-voi-tam-li-cang-thang',
@@ -3910,111 +3910,352 @@ const RAW_METACOGNITION_ARTICLES_SEED: MetacognitionArticle[] = [
     grade: 7,
     title: 'Ôn thi HK1 — Bài 6: Ứng phó với tâm lí căng thẳng',
     subtitle:
-      'Ôn tập trọng tâm cuối học kì I môn GDCD 7: Nhận diện tình huống và biểu hiện căng thẳng tâm lí, nguyên nhân, ảnh hưởng và cách ứng phó tích cực.',
-    target_time_minutes: 25,
+      'Ôn tập trọng tâm cuối học kì I môn GDCD 7 (7 chặng đọc sâu): Khái niệm & 4 nhóm tình huống gây căng thẳng, biểu hiện cơ thể & cảm xúc, nguyên nhân & ảnh hưởng, 5 cách ứng phó tích cực, 4 bước thực hành bài tập thở 3–5 phút, bảng phân biệt Tích cực – Tiêu cực và công thức 3 bước làm bài Tự luận.',
+    target_time_minutes: 30,
     article_type: 'metacognition',
     category: 'metacognition',
 
     planning: {
       active_recall_question:
-        'Khi gặp áp lực học tập hoặc chuyện buồn trong cuộc sống, cơ thể và cảm xúc của con thường có dấu hiệu gì?',
+        'Trước một kì thi quan trọng hoặc khi gặp chuyện buồn với bạn bè, cơ thể (tim, đầu, bụng, giấc ngủ...) và cảm xúc của con thường phát ra những tín hiệu gì?',
       prediction_prompt:
-        'Theo con, nếu căng thẳng kéo dài hoặc ở mức độ cao thì sẽ ảnh hưởng thế nào, và ta nên làm gì để ứng phó tích cực?',
+        'Theo con, khi đang quá căng thẳng, giữa việc vùi đầu chơi game thâu đêm để quên đi và việc thực hành bài tập thở 3–5 phút rồi tâm sự với người thân, cách nào thực sự giúp giải quyết tận gốc vấn đề?',
     },
 
     chunks: [
       {
         chunk_id: 'chunk-1',
         order: 1,
-        title: 'Chặng 1: Tình huống gây căng thẳng và biểu hiện của cơ thể',
+        title:
+          'Chặng 1: Khái niệm Căng thẳng tâm lí & Các tình huống thường gặp (Phần A — Câu 1)',
         original_text:
-          '**Căng thẳng tâm lí** là tình trạng mà con người cảm thấy khi phải chịu áp lực về tinh thần, thể chất. Những người trải qua mức độ căng thẳng tâm lí cao hoặc căng thẳng trong một thời gian dài có thể gặp các vấn đề về sức khỏe tinh thần và thể chất. Các tình huống thường gây căng thẳng như: bị tẩy chay, bị bắt nạt, thay đổi chỗ ở, áp lực học tập, thay đổi cơ thể hoặc sức khỏe có vấn đề. Một số biểu hiện của cơ thể khi bị căng thẳng là mệt mỏi, chán ăn, khó ngủ, đau đầu, tim đập nhanh, hoa mắt, chóng mặt, đổ mồ hôi, đau bụng,...',
+          '• **Căng thẳng tâm lí là gì?**: Là tình trạng con người cảm thấy bị **áp lực** về tinh thần và thể chất. Nếu căng thẳng **tâm lí** ở mức độ cao hoặc kéo dài sẽ ảnh hưởng xấu đến sức khỏe.\n• **4 nhóm tình huống dễ gây căng thẳng cho học sinh hiện nay**:\n  + Áp lực học tập, thi cử (lịch học dày đặc, sợ bị điểm kém).\n  + Bị bạn bè tẩy chay, bắt nạt hoặc nhận tin nhắn đe dọa, nói xấu trên mạng xã hội.\n  + Thay đổi môi trường sống (chuyển nhà, chuyển trường mới) hoặc gia đình bất hòa.\n  + Thay đổi cơ thể tuổi dậy thì hoặc gặp vấn đề về sức khỏe.',
         feynman_explanation: {
           dialogue_question:
-            'Căng thẳng tâm lí có thể thể hiện qua cơ thể như thế nào?',
+            '🤔 Câu hỏi tự kiểm tra (Self-Check): Không nhìn bài, con hãy nêu khái niệm căng thẳng tâm lí và kể đủ 4 nhóm tình huống dễ khiến học sinh lớp 7 bị căng thẳng nhé!',
           dialogue_answer:
-            'Cơ thể có thể báo hiệu qua nhiều dấu hiệu như mệt mỏi, chán ăn, khó ngủ, đau đầu, tim đập nhanh, hoa mắt, chóng mặt, đổ mồ hôi hoặc đau bụng.',
+            '💡 Giải thích giản đơn: Hãy tưởng tượng tâm trí mình như một sợi dây chun: khi chịu áp lực về cả tinh thần lẫn thể chất, dây chun bị kéo căng ra; nếu kéo quá mạnh (mức độ cao) hoặc kéo mãi không thả (kéo dài) thì dây sẽ giãn hỏng — tức là hại sức khỏe! Học sinh hay gặp 4 nhóm tình huống kéo căng sợi dây ấy: (1) Học tập, thi cử; (2) Bạn bè tẩy chay, bắt nạt, nói xấu/đe dọa trên mạng; (3) Chuyển nhà/chuyển trường, gia đình bất hòa; (4) Thay đổi tuổi dậy thì hoặc sức khỏe.',
           metacognition_modeling:
-            "Ba: 'Khi thấy cơ thể có các dấu hiệu này lúc gặp áp lực, con biết mình đang bị căng thẳng.' — Con: 'Dạ, nhận ra sớm giúp con kịp bình tĩnh xử lý ạ!'",
+            "🧠 Ba làm mẫu (Think-Aloud): Ký hiệu [*] (Cốt lõi): Để nhớ trọn 4 nhóm tình huống không sót ý nào khi làm bài kiểm tra, ba gom thành 4 chữ quen thuộc: 'Học tập – Bạn bè/Mạng – Chỗ ở/Gia đình – Cơ thể/Sức khỏe'!",
         },
         han_viet_popups: [
           {
             term: 'Tâm lí',
-            formula: 'Tâm (tinh thần, suy nghĩ) + Lí (quy luật, lẽ)',
+            formula: 'Tâm (tinh thần, cảm xúc, suy nghĩ) + Lí (quy luật bên trong)',
             meaning:
-              'Những hiện tượng tinh thần, tình cảm, suy nghĩ bên trong đời sống con người.',
+              'Toàn bộ đời sống tinh thần, cảm xúc và suy nghĩ bên trong của con người trước các sự việc xung quanh.',
             english_anchor: 'Psychology / Mental State',
+          },
+          {
+            term: 'Áp lực',
+            formula: 'Áp (đè nén, ép xuống) + Lực (sức mạnh tác động)',
+            meaning:
+              'Sức ép về mặt tinh thần hoặc thể chất khiến con người cảm thấy nặng nề, lo âu và mệt mỏi.',
+            english_anchor: 'Pressure / Stress',
           },
         ],
         han_viet_Popup: [
           {
             term: 'Tâm lí',
-            formula: 'Tâm (tinh thần, suy nghĩ) + Lí (quy luật, lẽ)',
+            formula: 'Tâm (tinh thần, cảm xúc, suy nghĩ) + Lí (quy luật bên trong)',
             meaning:
-              'Những hiện tượng tinh thần, tình cảm, suy nghĩ bên trong đời sống con người.',
+              'Toàn bộ đời sống tinh thần, cảm xúc và suy nghĩ bên trong của con người trước các sự việc xung quanh.',
             english_anchor: 'Psychology / Mental State',
+          },
+          {
+            term: 'Áp lực',
+            formula: 'Áp (đè nén, ép xuống) + Lực (sức mạnh tác động)',
+            meaning:
+              'Sức ép về mặt tinh thần hoặc thể chất khiến con người cảm thấy nặng nề, lo âu và mệt mỏi.',
+            english_anchor: 'Pressure / Stress',
           },
         ],
       },
       {
         chunk_id: 'chunk-2',
         order: 2,
-        title: 'Chặng 2: Nguyên nhân và ảnh hưởng của tâm lí căng thẳng',
+        title:
+          'Chặng 2: Biểu hiện khi cơ thể bị căng thẳng tâm lí (Phần A — Câu 2)',
         original_text:
-          'Nguyên nhân gây ra căng thẳng có thể đến từ những tác động bên ngoài như áp lực học tập, các mối quan hệ bạn bè, kì vọng của gia đình,... hoặc có thể xuất phát từ chính bản thân như tâm lí tự ti, suy nghĩ tiêu cực, lo lắng **thái quá** và các vấn đề về sức khỏe. Tâm lí căng thẳng gây ảnh hưởng tiêu cực đến việc học tập, cuộc sống hằng ngày và sự phát triển của cơ thể. Căng thẳng có thể làm kết quả học tập giảm sút, mất tập trung, gây đau nhức cơ thể, suy giảm trí nhớ, cáu gắt, bạo lực và ảnh hưởng tiêu cực đến các mối quan hệ trong cuộc sống.',
+          'Khi bị căng thẳng tâm lí, cơ thể và tinh thần phát ra 2 nhóm **biểu hiện** rõ rệt:\n• **Về cơ thể (thể chất)**: Mệt mỏi, chán ăn, khó ngủ (hoặc ngủ hay giật mình), đau đầu, đau bụng, tim đập nhanh, đổ mồ hôi tay, hoa mắt, chóng mặt.\n• **Về cảm xúc và hành vi**: Lo âu, sợ hãi, mất tập trung, dễ cáu gắt vô cớ, hoặc buồn bã, thu mình không muốn nói chuyện với ai.\n→ Ghi nhớ nhanh: **Thể chất** báo động từ đầu đến tim, bụng, giấc ngủ; còn cảm xúc & hành vi báo động qua lo âu, cáu gắt hoặc thu mình.',
         feynman_explanation: {
-          dialogue_question: 'Căng thẳng kéo dài có thể gây ra những hậu quả gì?',
+          dialogue_question:
+            '🤔 Câu hỏi tự kiểm tra (Self-Check): Nếu đề bài miêu tả một bạn "hay đau đầu, tim đập nhanh, đổ mồ hôi tay, mất tập trung và dễ cáu gắt vô cớ", con hãy xếp từng dấu hiệu đó vào đúng 2 nhóm biểu hiện!',
           dialogue_answer:
-            'Có thể làm giảm sút kết quả học tập, mất tập trung, suy giảm trí nhớ, đau nhức cơ thể, dễ cáu gắt hoặc bạo lực và làm xấu đi các mối quan hệ.',
+            '💡 Giải thích giản đơn: Cơ thể giống như bảng đồng hồ báo hiệu trên xe máy vậy! Khi căng thẳng, đèn báo sáng ở 2 cụm: Cụm 1 — Cơ thể (thể chất): đau đầu, tim đập nhanh, đổ mồ hôi tay (cộng thêm mệt mỏi, chán ăn, khó ngủ/hay giật mình, đau bụng, hoa mắt, chóng mặt). Cụm 2 — Cảm xúc & hành vi: mất tập trung, dễ cáu gắt vô cớ (cộng thêm lo âu, sợ hãi, buồn bã, thu mình không muốn nói chuyện với ai).',
           metacognition_modeling:
-            "Ba: 'Nguyên nhân có thể từ bên ngoài lẫn từ suy nghĩ bên trong của bản thân.' — Con: 'Dạ, nhận diện đúng nguyên nhân giúp mình tìm cách giải tỏa phù hợp!'",
+            "🧠 Ba làm mẫu (Think-Aloud): Ký hiệu [C] (Kết nối đời sống): Mẹo nhớ biểu hiện thể chất cực dễ là quét cơ thể từ trên xuống dưới: Đầu (đau đầu, hoa mắt, chóng mặt, khó ngủ) → Tim (đập nhanh) → Bụng (đau bụng, chán ăn) → Tay & toàn thân (đổ mồ hôi tay, mệt mỏi)!",
         },
         han_viet_popups: [
           {
-            term: 'Thái quá',
-            formula: 'Thái (quá mức, rất) + Quá (vượt giới hạn)',
-            meaning: 'Vượt quá mức độ bình thường, hợp lý.',
-            english_anchor: 'Excessive',
+            term: 'Thể chất',
+            formula: 'Thể (cơ thể, thân xác) + Chất (chất lượng, tình trạng sức khỏe)',
+            meaning:
+              'Tình trạng sức khỏe và hoạt động sinh học của cơ thể con người (ăn, ngủ, tim mạch, thần kinh...).',
+            english_anchor: 'Physical Health / Body',
+          },
+          {
+            term: 'Biểu hiện',
+            formula: 'Biểu (bày tỏ ra ngoài) + Hiện (hiện rõ để nhìn thấy)',
+            meaning:
+              'Những dấu hiệu cụ thể bộc lộ ra bên ngoài qua cơ thể, cảm xúc hoặc hành vi giúp ta nhận ra trạng thái bên trong.',
+            english_anchor: 'Symptom / Manifestation',
           },
         ],
         han_viet_Popup: [
           {
-            term: 'Thái quá',
-            formula: 'Thái (quá mức, rất) + Quá (vượt giới hạn)',
-            meaning: 'Vượt quá mức độ bình thường, hợp lý.',
-            english_anchor: 'Excessive',
+            term: 'Thể chất',
+            formula: 'Thể (cơ thể, thân xác) + Chất (chất lượng, tình trạng sức khỏe)',
+            meaning:
+              'Tình trạng sức khỏe và hoạt động sinh học của cơ thể con người (ăn, ngủ, tim mạch, thần kinh...).',
+            english_anchor: 'Physical Health / Body',
+          },
+          {
+            term: 'Biểu hiện',
+            formula: 'Biểu (bày tỏ ra ngoài) + Hiện (hiện rõ để nhìn thấy)',
+            meaning:
+              'Những dấu hiệu cụ thể bộc lộ ra bên ngoài qua cơ thể, cảm xúc hoặc hành vi giúp ta nhận ra trạng thái bên trong.',
+            english_anchor: 'Symptom / Manifestation',
           },
         ],
       },
       {
         chunk_id: 'chunk-3',
         order: 3,
-        title: 'Chặng 3: Cách ứng phó và thực hành tích cực khi căng thẳng',
+        title:
+          'Chặng 3: Nguyên nhân gây căng thẳng & Ảnh hưởng tiêu cực (Phần A — Câu 3)',
         original_text:
-          'Khi bị căng thẳng, em cần nhận diện những biểu hiện của cơ thể và cảm xúc của bản thân, tìm hiểu nguyên nhân gây ra căng thẳng, sau đó lựa chọn cách **ứng phó** tích cực. Một số cách ứng phó tích cực khi bị căng thẳng là đối mặt và suy nghĩ tích cực, vận động thể chất, tập trung vào hơi thở và yêu thương bản thân. Khi cảm thấy quá căng thẳng hoặc gặp khó khăn, em nên chia sẻ và tìm kiếm sự giúp đỡ từ những người đáng tin cậy như người thân, thầy cô, bạn bè. Học sinh cần tập nhận diện cảm xúc và những biểu hiện của cơ thể khi căng thẳng; luyện cách thay đổi suy nghĩ tiêu cực thành suy nghĩ tích cực; thực hành tập trung vào hơi thở để giúp bản thân bình tĩnh và biết tìm kiếm sự hỗ trợ khi cần thiết.',
+          '• **Nguyên nhân gây ra căng thẳng (có 2 nhóm)**:\n  + **Từ bên ngoài**: Áp lực bài vở, lịch học thêm; kì vọng quá cao từ bố mẹ; mâu thuẫn với bạn bè hoặc bị bắt nạt.\n  + **Từ chính bản thân**: Tâm lí **tự ti**, suy nghĩ tiêu cực, tự trách mình, lo lắng thái quá hoặc sức khỏe yếu.\n• **Ảnh hưởng tiêu cực của căng thẳng (2 mặt)**:\n  + **Việc học tập**: Mất tập trung, suy giảm trí nhớ, kết quả học tập giảm sút.\n  + **Sức khỏe & cuộc sống**: Đau nhức cơ thể, **suy nhược**; dễ cáu gắt, có hành vi bạo lực và làm xấu đi mối quan hệ với bố mẹ, bạn bè.',
         feynman_explanation: {
-          dialogue_question: 'Khi căng thẳng, con nên làm theo trình tự nào?',
+          dialogue_question:
+            '🤔 Câu hỏi tự kiểm tra (Self-Check): Hãy phân biệt 2 nhóm nguyên nhân gây căng thẳng (bên ngoài vs chính bản thân) và nêu đủ 2 mặt ảnh hưởng tiêu cực của căng thẳng kéo dài!',
           dialogue_answer:
-            'Trước hết là nhận diện biểu hiện cơ thể và cảm xúc, tìm nguyên nhân, rồi chọn cách ứng phó tích cực như hít thở, vận động, suy nghĩ tích cực và nhờ người đáng tin cậy hỗ trợ khi cần.',
+            '💡 Giải thích giản đơn: Nguyên nhân đến từ 2 hướng: "Ngoài gõ vào" (bài vở, lịch học thêm, kì vọng quá cao của bố mẹ, mâu thuẫn/bắt nạt từ bạn bè) và "Trong tự nghĩ ra" (tâm lí tự ti, suy nghĩ tiêu cực, tự trách mình, lo lắng thái quá, sức khỏe yếu). Nếu không xử lí, nó đánh gục cả 2 mặt: Học tập (mất tập trung, giảm trí nhớ, điểm tụt dốc) và Sức khỏe – Cuộc sống (đau nhức, suy nhược, dễ cáu gắt, có hành vi bạo lực và làm rạn nứt quan hệ với bố mẹ, bạn bè).',
           metacognition_modeling:
-            "Ba: 'Đừng giữ căng thẳng một mình khi quá tải; hãy chia sẻ với gia đình, thầy cô hoặc bạn bè đáng tin cậy.' — Con: 'Dạ, tập trung vào hơi thở và chia sẻ kịp thời sẽ giúp con bình tĩnh hơn!'",
+            "🧠 Ba làm mẫu (Think-Aloud): Ký hiệu [!] (Bất ngờ): Nhiều khi không ai mắng mình cả, nhưng chính suy nghĩ tiêu cực, tự ti và lo lắng thái quá bên trong lại là nguyên nhân khiến ta kiệt sức nhất. Nhận diện được cả 2 nhóm nguyên nhân sẽ giúp con ghi trọn điểm Bước 2 của câu Tự luận!",
+        },
+        han_viet_popups: [
+          {
+            term: 'Tự ti',
+            formula: 'Tự (chính mình) + Ti (thấp kém, hạ thấp)',
+            meaning:
+              'Tâm lí tự đánh giá thấp bản thân, thiếu tự tin và luôn nghĩ mình kém cỏi hơn người khác.',
+            english_anchor: 'Inferiority Complex / Low Self-Esteem',
+          },
+          {
+            term: 'Suy nhược',
+            formula: 'Suy (giảm sút, yếu đi) + Nhược (mềm yếu, kiệt sức)',
+            meaning:
+              'Tình trạng cơ thể hoặc tinh thần bị kiệt sức, mệt mỏi kéo dài do áp lực quá lớn.',
+            english_anchor: 'Exhaustion / Debilitation',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Tự ti',
+            formula: 'Tự (chính mình) + Ti (thấp kém, hạ thấp)',
+            meaning:
+              'Tâm lí tự đánh giá thấp bản thân, thiếu tự tin và luôn nghĩ mình kém cỏi hơn người khác.',
+            english_anchor: 'Inferiority Complex / Low Self-Esteem',
+          },
+          {
+            term: 'Suy nhược',
+            formula: 'Suy (giảm sút, yếu đi) + Nhược (mềm yếu, kiệt sức)',
+            meaning:
+              'Tình trạng cơ thể hoặc tinh thần bị kiệt sức, mệt mỏi kéo dài do áp lực quá lớn.',
+            english_anchor: 'Exhaustion / Debilitation',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-4',
+        order: 4,
+        title:
+          'Chặng 4: 5 Cách ứng phó tích cực khi bị căng thẳng (Phần A — Câu 4)',
+        original_text:
+          'Ghi nhớ ngắn gọn 5 việc nên làm để **ứng phó** thật **tích cực** sau khi đã nhận ra mình đang căng thẳng và tìm hiểu nguyên nhân:\n1. **Đối mặt và suy nghĩ tích cực**: Bình tĩnh nhìn nhận vấn đề (ví dụ: điểm kém thì rút kinh nghiệm, lần sau cố gắng).\n2. **Tập trung vào hơi thở**: Hít thở sâu và chậm để tim đập đều lại, giúp đầu óc tỉnh táo.\n3. **Vận động thể chất**: Chạy bộ, đá bóng, đi dạo, tập thể dục để giải tỏa năng lượng xấu.\n4. **Yêu thương bản thân**: Ăn ngủ đúng giờ, nghe nhạc, nghỉ ngơi hợp lí.\n5. **Tìm kiếm sự giúp đỡ**: Chia sẻ ngay với bố mẹ, thầy cô, bạn bè thân hoặc phòng tư vấn tâm lí của trường khi mối lo quá lớn (như bị bắt nạt, đe dọa).',
+        feynman_explanation: {
+          dialogue_question:
+            '🤔 Câu hỏi tự kiểm tra (Self-Check): Đếm trên 5 ngón tay, con hãy kể đủ 5 cách ứng phó tích cực khi bị căng thẳng và cho biết khi gặp mối lo quá lớn như bị bắt nạt, đe dọa thì phải làm gì ngay?',
+          dialogue_answer:
+            '💡 Giải thích giản đơn: Nhớ bằng "Bàn tay 5 ngón chống Stress": Ngón 1 — Nghĩ tích cực (đối mặt, rút kinh nghiệm); Ngón 2 — Hơi thở (hít sâu thở chậm cho tim đều, đầu tỉnh); Ngón 3 — Vận động (chạy bộ, đá bóng, đi dạo, tập thể dục xả năng lượng xấu); Ngón 4 — Yêu bản thân (ăn ngủ đúng giờ, nghe nhạc, nghỉ ngơi hợp lí); Ngón 5 — Tìm giúp đỡ (chia sẻ ngay với bố mẹ, thầy cô, bạn thân hoặc phòng tư vấn tâm lí của trường, đặc biệt khi bị bắt nạt hay đe dọa!).',
+          metacognition_modeling:
+            "🧠 Ba làm mẫu (Think-Aloud): Ký hiệu [C] (Kết nối đời sống): Đừng quên 2 bước mở đầu trước khi chọn 5 cách này nhé: luôn phải (a) Nhận ra mình đang căng thẳng và (b) Tìm hiểu nguyên nhân trước, rồi mới kích hoạt 'Bàn tay 5 ngón'!",
         },
         han_viet_popups: [
           {
             term: 'Ứng phó',
-            formula: 'Ứng (đáp lại, đối diện) + Phó (tùy theo tình huống)',
+            formula: 'Ứng (đối diện, đáp lại) + Phó (xử lí tùy theo hoàn cảnh)',
             meaning:
-              'Chủ động đối mặt và xử lí phù hợp trước một tình huống hay khó khăn xảy ra.',
+              'Chủ động đối mặt và lựa chọn cách xử lí phù hợp, lành mạnh khi gặp áp lực hay tình huống khó khăn.',
             english_anchor: 'Coping / Responding',
+          },
+          {
+            term: 'Tích cực',
+            formula: 'Tích (tích lũy, xây dựng) + Cực (hướng lên tốt đẹp)',
+            meaning:
+              'Thái độ và hành động lạc quan, chủ động, lành mạnh giúp giải quyết vấn đề và bảo vệ sức khỏe.',
+            english_anchor: 'Positive / Constructive',
           },
         ],
         han_viet_Popup: [
           {
             term: 'Ứng phó',
-            formula: 'Ứng (đáp lại, đối diện) + Phó (tùy theo tình huống)',
+            formula: 'Ứng (đối diện, đáp lại) + Phó (xử lí tùy theo hoàn cảnh)',
             meaning:
-              'Chủ động đối mặt và xử lí phù hợp trước một tình huống hay khó khăn xảy ra.',
+              'Chủ động đối mặt và lựa chọn cách xử lí phù hợp, lành mạnh khi gặp áp lực hay tình huống khó khăn.',
             english_anchor: 'Coping / Responding',
+          },
+          {
+            term: 'Tích cực',
+            formula: 'Tích (tích lũy, xây dựng) + Cực (hướng lên tốt đẹp)',
+            meaning:
+              'Thái độ và hành động lạc quan, chủ động, lành mạnh giúp giải quyết vấn đề và bảo vệ sức khỏe.',
+            english_anchor: 'Positive / Constructive',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-5',
+        order: 5,
+        title:
+          'Chặng 5: 4 Bước thực hành ứng phó & Bài tập thở 3–5 phút (Phần A — Câu 5)',
+        original_text:
+          'Quy trình 4 bước thực hành ứng phó với tâm lí căng thẳng ngay tại chỗ:\n• **Bước 1 – Nhận diện**: Tự kiểm tra xem cơ thể và cảm xúc của mình có đang mệt mỏi, hồi hộp hay lo âu không.\n• **Bước 2 – Đổi suy nghĩ tiêu cực thành tích cực**: Thay vì nghĩ "Mình học thế này thì trượt mất" hoặc "Mình làm gì cũng thất bại", hãy tự nhủ: "Mình chỉ cần ôn từng phần là sẽ làm tốt" hoặc "Ai cũng có lúc sai, lần sau mình sẽ làm tốt hơn".\n• **Bước 3 – Thực hành bài tập thở (3 – 5 phút)**: Ngồi thẳng lưng, thả lỏng vai → Hít vào bằng mũi (đếm 1, 2) → Thở ra từ từ bằng miệng như thổi sáo (đếm 1, 2, 3, 4) (thời gian thở ra dài gấp đôi hít vào).\n• **Bước 4 – Nhờ hỗ trợ kịp thời**: Nói ra khó khăn với người lớn đáng tin cậy để cùng giải quyết.',
+        feynman_explanation: {
+          dialogue_question:
+            '🤔 Câu hỏi tự kiểm tra (Self-Check): Trong Bước 3 (Bài tập thở 3 – 5 phút), tư thế ngồi và nhịp đếm hít vào – thở ra chính xác là bao nhiêu? Vì sao thời gian thở ra lại dài gấp đôi hít vào?',
+          dialogue_answer:
+            '💡 Giải thích giản đơn: Nhớ công thức "Ngồi thẳng – Thả vai – Hít mũi 1-2 – Thở miệng như thổi sáo 1-2-3-4" trong 3 đến 5 phút! Nhịp thở ra dài gấp đôi hít vào giống như nhấn nút "phanh dịu" cho nhịp tim, gửi tín hiệu an toàn lên não để tim đập đều lại và đầu óc sáng suốt. Và ở Bước 2, cứ thấy câu tự trách bi quan ("trượt mất", "luôn thất bại") là lập tức đổi sang câu chủ động ("ôn từng phần sẽ làm tốt", "ai cũng có lúc sai, lần sau làm tốt hơn")!',
+          metacognition_modeling:
+            "🧠 Ba làm mẫu (Think-Aloud): Ký hiệu [C] (Thực hành ngay): Ba con mình thử tập ngay 2 nhịp tại bàn học nhé! Thẳng lưng, thả lỏng vai: Hít mũi 1, 2... Thở miệng chậm như thổi sáo 1, 2, 3, 4! Thấy vai nhẹ hẳn và đầu tỉnh táo hơn chưa nào?",
+        },
+        han_viet_popups: [
+          {
+            term: 'Nhận diện',
+            formula: 'Nhận (nhận biết, gọi tên) + Diện (bộ mặt, hình dáng rõ ràng)',
+            meaning:
+              'Tự quan sát và nhận ra đúng các dấu hiệu căng thẳng đang diễn ra trên cơ thể và cảm xúc của mình.',
+            english_anchor: 'Identify / Recognize',
+          },
+          {
+            term: 'Thực hành',
+            formula: 'Thực (làm thật) + Hành (hành động, áp dụng)',
+            meaning:
+              'Áp dụng kiến thức và kĩ năng (như đổi suy nghĩ, tập thở 1-2 / 1-2-3-4) vào thực tế đời sống.',
+            english_anchor: 'Practice / Apply',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Nhận diện',
+            formula: 'Nhận (nhận biết, gọi tên) + Diện (bộ mặt, hình dáng rõ ràng)',
+            meaning:
+              'Tự quan sát và nhận ra đúng các dấu hiệu căng thẳng đang diễn ra trên cơ thể và cảm xúc của mình.',
+            english_anchor: 'Identify / Recognize',
+          },
+          {
+            term: 'Thực hành',
+            formula: 'Thực (làm thật) + Hành (hành động, áp dụng)',
+            meaning:
+              'Áp dụng kiến thức và kĩ năng (như đổi suy nghĩ, tập thở 1-2 / 1-2-3-4) vào thực tế đời sống.',
+            english_anchor: 'Practice / Apply',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-6',
+        order: 6,
+        title:
+          'Chặng 6: Phân biệt Cách ứng phó Tích cực & Tiêu cực + Bẫy trắc nghiệm (Phần B — Câu 6)',
+        original_text:
+          'Đề thi trắc nghiệm rất hay yêu cầu phân biệt **CÁCH ỨNG PHÓ TÍCH CỰC (NÊN LÀM)** với cách ứng phó **tiêu cực** (cần tránh — thường rơi vào **trốn tránh** hoặc bạo lực). Hãy nắm chắc 4 cặp đối chiếu sau:\n• **Cặp 1 (Thư giãn cơ thể)**: Hít thở sâu, tập thể dục, chạy bộ, nghe nhạc nhẹ  ↔  Vùi đầu chơi game, xem phim thâu đêm để trốn tránh.\n• **Cặp 2 (Trước áp lực học tập)**: Tự nhủ cố gắng, lập lại kế hoạch ôn tập hợp lí  ↔  Thức trắng đêm học nhồi nhét hoặc bỏ luôn không học.\n• **Cặp 3 (Chia sẻ cảm xúc)**: Tâm sự với bố mẹ, thầy cô, bạn thân hoặc chuyên gia tâm lí  ↔  Thu mình trong phòng, khóc một mình, không nói với ai.\n• **Cặp 4 (Khi bị đe dọa, bắt nạt)**: Báo ngay cho người lớn nếu bị đe dọa, bắt nạt  ↔  Sợ hãi im lặng, hoặc rủ bạn đánh trả để giải quyết.',
+        feynman_explanation: {
+          dialogue_question:
+            '🤔 Câu hỏi tự kiểm tra (Self-Check): Nếu đề trắc nghiệm hỏi "Khi áp lực thi cử, bạn A thức trắng đêm học nhồi nhét còn bạn B vùi đầu chơi game thâu đêm để quên mệt" — hai cách này thuộc loại ứng phó nào? Nên đổi thành cách tích cực nào tương ứng?',
+          dialogue_answer:
+            '💡 Giải thích giản đơn: Cả hai cách của bạn A và bạn B đều là CÁCH ỨNG PHÓ TIÊU CỰC (CẦN TRÁNH)! Thức trắng đêm học nhồi nhét làm cơ thể suy nhược, suy giảm trí nhớ (nên đổi thành: tự nhủ cố gắng, lập lại kế hoạch ôn tập hợp lí); chơi game/xem phim thâu đêm chỉ là trốn tránh nhất thời (nên đổi thành: hít thở sâu, tập thể dục, chạy bộ, nghe nhạc nhẹ). Và đặc biệt cảnh giác bẫy: khi bị bắt nạt, cả "sợ hãi im lặng" lẫn "rủ bạn đánh trả" đều là tiêu cực — đúng nhất là báo ngay cho người lớn!',
+          metacognition_modeling:
+            "🧠 Ba làm mẫu (Think-Aloud): Ký hiệu [!] (Chống bẫy trắc nghiệm): Gặp câu trắc nghiệm hỏi cách ứng phó đúng, ba luôn quét tìm 4 từ khóa báo động đỏ của ứng phó tiêu cực: 'chơi game/xem phim thâu đêm', 'thức trắng đêm nhồi nhét/bỏ học', 'thu mình không nói ai', 'im lặng chịu đựng hoặc đánh trả' để loại bỏ ngay lập tức!",
+        },
+        han_viet_popups: [
+          {
+            term: 'Tiêu cực',
+            formula: 'Tiêu (làm mất đi, hao mòn) + Cực (chiều hướng xấu)',
+            meaning:
+              'Cách phản ứng bi quan, trốn tránh hoặc bạo lực không những không hết căng thẳng mà còn gây hại thêm cho sức khỏe và quan hệ.',
+            english_anchor: 'Negative / Counterproductive',
+          },
+          {
+            term: 'Trốn tránh',
+            formula: 'Trốn (lẩn đi, né tránh) + Tránh (không dám đối diện)',
+            meaning:
+              'Cố tình né tránh vấn đề bằng cách chơi game, xem phim thâu đêm hay bỏ học thay vì bình tĩnh tìm cách giải quyết.',
+            english_anchor: 'Avoidance / Escapism',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Tiêu cực',
+            formula: 'Tiêu (làm mất đi, hao mòn) + Cực (chiều hướng xấu)',
+            meaning:
+              'Cách phản ứng bi quan, trốn tránh hoặc bạo lực không những không hết căng thẳng mà còn gây hại thêm cho sức khỏe và quan hệ.',
+            english_anchor: 'Negative / Counterproductive',
+          },
+          {
+            term: 'Trốn tránh',
+            formula: 'Trốn (lẩn đi, né tránh) + Tránh (không dám đối diện)',
+            meaning:
+              'Cố tình né tránh vấn đề bằng cách chơi game, xem phim thâu đêm hay bỏ học thay vì bình tĩnh tìm cách giải quyết.',
+            english_anchor: 'Avoidance / Escapism',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-7',
+        order: 7,
+        title:
+          'Chặng 7: Công thức 3 bước làm bài Tự luận Xử lí tình huống & Tổng kết 30 giây (Phần B — Câu 7)',
+        original_text:
+          '• **CÔNG THỨC 3 BƯỚC XỬ LÍ TÌNH HUỐNG ĂN TRỌN 1,5 – 2,0 ĐIỂM TỰ LUẬN**:\n  + **Bước 1 – Chỉ ra biểu hiện**: Tìm ngay trong đề bài xem bạn đó bị gì (ví dụ: đau đầu, mất ngủ, chán ăn, tim đập nhanh, đổ mồ hôi tay, cáu gắt...).\n  + **Bước 2 – Nêu nguyên nhân**: Nói rõ do bên ngoài (áp lực điểm số, kì vọng của bố mẹ, bị bạn bè bắt nạt...) hay do bên trong (tự ti, suy nghĩ tiêu cực...).\n  + **Bước 3 – Đề xuất cách ứng phó tích cực**: Hít thở sâu + Vận động nhẹ nhàng để **giải tỏa** → Suy nghĩ tích cực, sắp xếp lại lịch học/nghỉ ngơi → Chia sẻ, nhờ bố mẹ, thầy cô hoặc phòng tư vấn tâm lí giúp đỡ.\n• **TÓM TẮT NHANH TOÀN BÀI 6 TRONG 30 GIÂY**:\n  + **1. Khái niệm & 4 tình huống**: Áp lực tinh thần + thể chất; 4 **tình huống** (Học tập/thi cử – Tẩy chay/bắt nạt/mạng XH – Chuyển chỗ ở/gia đình bất hòa – Tuổi dậy thì/sức khỏe).\n  + **2. Biểu hiện (2 mặt)**: Cơ thể (mệt, chán ăn, khó ngủ, đau đầu/bụng, tim nhanh, đổ mồ hôi tay, hoa mắt, chóng mặt) & Cảm xúc/hành vi (lo âu, sợ hãi, mất tập trung, cáu gắt vô cớ, buồn bã, thu mình).\n  + **3. Nguyên nhân & Ảnh hưởng**: 2 nguyên nhân (Bên ngoài vs Bản thân) → Hại Học tập (giảm tập trung, trí nhớ, điểm) & Sức khỏe/cuộc sống (đau nhức, suy nhược, cáu gắt, bạo lực, xấu quan hệ).\n  + **4. 5 Cách ứng phó & 4 Bước thực hành**: Nghĩ tích cực – Thở (hít mũi 1-2, thở miệng 1-2-3-4 trong 3–5 phút) – Vận động – Yêu bản thân – Tìm giúp đỡ; tránh 4 bẫy tiêu cực & thuộc lòng Công thức 3 bước Tự luận!',
+        feynman_explanation: {
+          dialogue_question:
+            '🤔 Thử thách 30 giây (Self-Check): Không nhìn màn hình, con hãy đọc trôi chảy Công thức 3 bước làm câu Tự luận xử lí tình huống và nhắc lại tỷ lệ nhịp thở đúng trong bài tập thở 3–5 phút nhé!',
+          dialogue_answer:
+            '💡 Giải thích giản đơn: Gặp câu Tự luận 1,5 – 2,0 điểm về căng thẳng tâm lí, con cứ viết đúng 3 gạch đầu dòng là không bao giờ sót ý: (1) Chỉ ra biểu hiện trích ngay từ đề bài; (2) Nêu nguyên nhân (phân rõ bên ngoài hay bên trong); (3) Đề xuất cách ứng phó tích cực đủ 3 lớp (Hít thở sâu + Vận động nhẹ → Suy nghĩ tích cực, sắp xếp lịch học/nghỉ ngơi → Chia sẻ, nhờ bố mẹ, thầy cô hoặc phòng tư vấn tâm lí giúp đỡ). Còn bài tập thở là: hít mũi đếm 1-2, thở miệng như thổi sáo đếm 1-2-3-4 (gấp đôi)!',
+          metacognition_modeling:
+            "🧠 Ba làm mẫu (Think-Aloud): Ký hiệu [KL] (Kết luận): Ba con mình cùng kiểm tra chéo 30 giây nhé — ba đọc một tình huống ngắn (ví dụ: bạn Minh sắp thi nên đau bụng, mất ngủ, tự trách mình kém), con áp ngay Công thức 3 bước để trả lời trọn vẹn 2 điểm!",
+        },
+        han_viet_popups: [
+          {
+            term: 'Tình huống',
+            formula: 'Tình (tình hình, sự việc) + Huống (hoàn cảnh cụ thể)',
+            meaning:
+              'Hoàn cảnh, sự việc cụ thể xảy ra trong thực tế hoặc trong đề thi đòi hỏi ta phân tích và đưa ra cách xử lí phù hợp.',
+            english_anchor: 'Situation / Scenario',
+          },
+          {
+            term: 'Giải tỏa',
+            formula: 'Giải (cởi bỏ, tháo gỡ) + Tỏa (sự bó buộc, dồn nén)',
+            meaning:
+              'Xả bỏ những áp lực, năng lượng xấu và cảm xúc căng thẳng bị dồn nén để tâm trí nhẹ nhõm, bình tĩnh trở lại.',
+            english_anchor: 'Release / Relieve Stress',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Tình huống',
+            formula: 'Tình (tình hình, sự việc) + Huống (hoàn cảnh cụ thể)',
+            meaning:
+              'Hoàn cảnh, sự việc cụ thể xảy ra trong thực tế hoặc trong đề thi đòi hỏi ta phân tích và đưa ra cách xử lí phù hợp.',
+            english_anchor: 'Situation / Scenario',
+          },
+          {
+            term: 'Giải tỏa',
+            formula: 'Giải (cởi bỏ, tháo gỡ) + Tỏa (sự bó buộc, dồn nén)',
+            meaning:
+              'Xả bỏ những áp lực, năng lượng xấu và cảm xúc căng thẳng bị dồn nén để tâm trí nhẹ nhõm, bình tĩnh trở lại.',
+            english_anchor: 'Release / Relieve Stress',
           },
         ],
       },
@@ -4024,67 +4265,74 @@ const RAW_METACOGNITION_ARTICLES_SEED: MetacognitionArticle[] = [
       qar_questions: [
         {
           type: 'right_there',
-          level_label: 'Nấc 1 — Trực tiếp trong bài',
+          level_label: 'Nấc 1 — Trực tiếp trong bài (Câu 1, 2, 3, 4)',
           question:
-            'Kể tên một số tình huống gây căng thẳng và biểu hiện của cơ thể khi bị căng thẳng theo bài học.',
-          hint: 'Tình huống: áp lực học tập, bạn bè, kì vọng gia đình, tẩy chay, bắt nạt, thay đổi chỗ ở/cơ thể/sức khỏe. Biểu hiện: mệt mỏi, chán ăn, khó ngủ, đau đầu, tim đập nhanh, hoa mắt, chóng mặt, đổ mồ hôi, đau bụng...',
+            'Căng thẳng tâm lí là gì? Hãy nêu 2 nhóm biểu hiện (cơ thể & cảm xúc/hành vi), 2 nhóm nguyên nhân và 5 cách ứng phó tích cực khi bị căng thẳng.',
+          hint: 'Xem Chặng 1–4: Cơ thể (mệt mỏi, chán ăn, khó ngủ, đau đầu/bụng, tim nhanh, đổ mồ hôi tay, hoa mắt, chóng mặt) & Cảm xúc/hành vi (lo âu, sợ hãi, mất tập trung, cáu gắt vô cớ, buồn bã, thu mình); 2 nguyên nhân (bên ngoài vs bản thân); 5 cách (suy nghĩ tích cực, tập trung hơi thở, vận động thể chất, yêu thương bản thân, tìm kiếm sự giúp đỡ).',
         },
         {
           type: 'think_search',
-          level_label: 'Nấc 2 — Suy ngẫm & Liên kết',
+          level_label: 'Nấc 2 — Suy ngẫm & Phân biệt (Câu 5 & Câu 6)',
           question:
-            'Tâm lí căng thẳng có thể gây ra những ảnh hưởng tiêu cực nào đến học tập, sức khỏe và các mối quan hệ?',
-          hint: 'Giảm kết quả học tập, mất tập trung, suy giảm trí nhớ, đau nhức cơ thể, cáu gắt, bạo lực, ảnh hưởng các mối quan hệ.',
+            'Hãy trình bày 4 bước thực hành ứng phó (nêu rõ nhịp bài tập thở 3–5 phút) và giải thích vì sao thức trắng đêm học nhồi nhét, chơi game thâu đêm hay im lặng/đánh trả khi bị bắt nạt đều là cách ứng phó tiêu cực?',
+          hint: 'Xem Chặng 5–6: 4 bước (Nhận diện → Đổi suy nghĩ tiêu cực thành tích cực → Bài tập thở hít mũi 1-2, thở miệng như thổi sáo 1-2-3-4 trong 3–5 phút → Nhờ hỗ trợ kịp thời); ứng phó tiêu cực chỉ trốn tránh hoặc làm suy nhược cơ thể, gây nguy hiểm chứ không giải quyết được nguyên nhân.',
         },
         {
           type: 'author_and_me',
-          level_label: 'Nấc 3 — Liên hệ thực tế',
+          level_label: 'Nấc 3 — Áp dụng Công thức 3 bước Tự luận (Câu 7)',
           question:
-            'Khi bị căng thẳng, con sẽ thực hành cách ứng phó tích cực nào và tìm kiếm sự giúp đỡ từ ai?',
-          hint: 'Nhận diện biểu hiện & nguyên nhân, suy nghĩ tích cực, vận động thể chất, tập trung hơi thở, yêu bản thân và chia sẻ với người thân, thầy cô, bạn bè đáng tin cậy.',
+            'Tình huống: Trước kì thi cuối kì, Lan chịu kì vọng rất cao từ bố mẹ và thường tự trách "Mình làm gì cũng thất bại", khiến bạn đau đầu, khó ngủ, tim đập nhanh và hay cáu gắt. Hãy áp dụng Công thức 3 bước để phân tích và khuyên Lan cách ứng phó tích cực!',
+          hint: 'Xem Chặng 7: Bước 1 Biểu hiện (đau đầu, khó ngủ, tim đập nhanh, cáu gắt); Bước 2 Nguyên nhân (bên ngoài: áp lực thi cử, kì vọng cao từ bố mẹ; bên trong: tự ti, suy nghĩ tiêu cực, tự trách mình); Bước 3 Ứng phó tích cực (tập thở sâu 1-2/1-2-3-4 + vận động nhẹ → đổi suy nghĩ tích cực, lập kế hoạch ôn tập hợp lí → tâm sự với bố mẹ, thầy cô hoặc phòng tư vấn tâm lí).',
         },
       ],
       mindmap_matrix: [
         {
-          category: 'Tình huống & Biểu hiện',
+          category: 'Khái niệm, Tình huống & Biểu hiện',
           prompt:
-            'Áp lực học tập, bạn bè, gia đình, tẩy chay/bắt nạt...; biểu hiện mệt mỏi, khó ngủ, đau đầu, tim đập nhanh, đau bụng...',
+            'Áp lực tinh thần & thể chất; 4 nhóm tình huống hay gặp ở học sinh; 2 nhóm biểu hiện cơ thể và cảm xúc/hành vi.',
           sample_keywords:
-            'Áp lực học tập, bạn bè, gia đình, tẩy chay/bắt nạt...; biểu hiện mệt mỏi, khó ngủ, đau đầu, tim đập nhanh, đau bụng...',
+            '4 tình huống (Học tập – Tẩy chay/bắt nạt/mạng XH – Chuyển chỗ ở/gia đình – Tuổi dậy thì/sức khỏe); Biểu hiện cơ thể (đau đầu/bụng, tim nhanh, đổ mồ hôi tay, khó ngủ...) & cảm xúc (lo âu, cáu gắt, thu mình).',
         },
         {
           category: 'Nguyên nhân & Ảnh hưởng',
           prompt:
-            'Từ bên ngoài hoặc tự ti, lo lắng thái quá; làm giảm sút học tập, mất tập trung, giảm trí nhớ, cáu gắt, bạo lực...',
+            '2 nhóm nguyên nhân (Bên ngoài vs Bản thân) và 2 mặt ảnh hưởng tiêu cực (Học tập & Sức khỏe/cuộc sống).',
           sample_keywords:
-            'Từ bên ngoài hoặc tự ti, lo lắng thái quá; làm giảm sút học tập, mất tập trung, giảm trí nhớ, cáu gắt, bạo lực...',
+            'Ngoài (bài vở, kì vọng bố mẹ, bắt nạt) & Trong (tự ti, tiêu cực, lo thái quá); Hại học tập (giảm tập trung, trí nhớ, kết quả) & sức khỏe/quan hệ (suy nhược, cáu gắt, bạo lực).',
         },
         {
-          category: 'Ứng phó tích cực',
+          category: '5 Cách ứng phó & 4 Bước thực hành',
           prompt:
-            'Nhận diện biểu hiện & nguyên nhân; suy nghĩ tích cực, vận động, tập trung hơi thở, yêu bản thân, nhờ người tin cậy hỗ trợ.',
+            '5 việc nên làm khi căng thẳng và quy trình 4 bước thực hành kèm bài tập thở 3–5 phút.',
           sample_keywords:
-            'Nhận diện biểu hiện & nguyên nhân; suy nghĩ tích cực, vận động, tập trung hơi thở, yêu bản thân, nhờ người tin cậy hỗ trợ.',
+            '5 cách (Nghĩ tích cực – Hơi thở – Vận động – Yêu bản thân – Tìm giúp đỡ); 4 bước: Nhận diện → Đổi suy nghĩ → Thở 3–5 phút (hít mũi 1-2, thở miệng 1-2-3-4) → Nhờ người lớn hỗ trợ.',
+        },
+        {
+          category: 'Tích cực vs Tiêu cực & Công thức 3 bước',
+          prompt:
+            '4 cặp đối chiếu Tích cực – Tiêu cực cho Trắc nghiệm và Công thức 3 bước làm bài Tự luận 1,5–2,0 điểm.',
+          sample_keywords:
+            'Tránh: game thâu đêm, học nhồi nhét/bỏ học, thu mình khóc, im lặng/đánh trả. Tự luận 3 bước: B1 Chỉ biểu hiện → B2 Nêu nguyên nhân (ngoài/trong) → B3 Đề xuất ứng phó tích cực 3 lớp.',
         },
       ],
       reflection_321: {
         three_learned: [
-          'Căng thẳng tâm lí là trạng thái chịu áp lực tinh thần, thể chất; căng thẳng cao hoặc kéo dài ảnh hưởng sức khỏe và học tập.',
-          'Nguyên nhân có thể từ bên ngoài hoặc từ chính bản thân; căng thẳng dễ gây mất tập trung, giảm trí nhớ, cáu gắt, bạo lực.',
-          'Ứng phó tích cực gồm nhận diện biểu hiện/nguyên nhân, suy nghĩ tích cực, vận động, tập trung hơi thở, yêu thương bản thân và tìm hỗ trợ.',
+          'Nhận diện sớm căng thẳng tâm lí qua 2 nhóm biểu hiện (cơ thể & cảm xúc/hành vi) và phân biệt rõ nguyên nhân từ bên ngoài với từ chính bản thân.',
+          'Thuộc 5 cách ứng phó tích cực, 4 bước thực hành (đặc biệt bài tập thở 3–5 phút: hít mũi đếm 1-2, thở miệng như thổi sáo đếm 1-2-3-4) và phân biệt 4 cặp Tích cực – Tiêu cực.',
+          'Nắm chắc Công thức 3 bước (Biểu hiện → Nguyên nhân → Ứng phó tích cực) để ăn trọn 1,5 – 2,0 điểm câu Tự luận xử lí tình huống.',
         ],
         two_surprises: [
-          'Căng thẳng kéo dài không chỉ ảnh hưởng đến việc học mà còn tác động đến trí nhớ, cơ thể và các mối quan hệ.',
-          'Tập trung vào hơi thở và chia sẻ với người đáng tin cậy là bước thực hành thiết thực khi căng thẳng.',
+          'Trong bài tập thở 3–5 phút, thời gian thở ra bằng miệng như thổi sáo (đếm 1, 2, 3, 4) phải dài gấp đôi thời gian hít vào bằng mũi (đếm 1, 2).',
+          'Khi bị đe dọa hoặc bắt nạt, cả việc sợ hãi im lặng lẫn rủ bạn đánh trả đều là ứng phó tiêu cực — cách đúng nhất là báo ngay cho người lớn đáng tin cậy hoặc phòng tư vấn tâm lí.',
         ],
         one_traffic_light: {
           status: 'green',
           question:
-            'Khi thấy dấu hiệu căng thẳng, con sẽ hít thở sâu, tìm nguyên nhân và chia sẻ với người thân hoặc thầy cô.',
+            'Con đã nắm trọn 7 chặng Bài 6 và sẽ áp dụng bài tập thở 1-2 / 1-2-3-4 cùng suy nghĩ tích cực mỗi khi gặp áp lực học tập hay thi cử!',
         },
       },
       takeaway_sentence:
-        'Nhận diện sớm căng thẳng, giữ suy nghĩ tích cực, chăm sóc hơi thở và chia sẻ kịp thời giúp ta bảo vệ sức khỏe tinh thần và học tập hiệu quả.',
+        'Hiểu rõ biểu hiện và nguyên nhân căng thẳng để chủ động thực hành 5 cách ứng phó tích cực, bài tập thở 3–5 phút, nói không với cách ứng phó tiêu cực và chia sẻ kịp thời với người đáng tin cậy!',
     },
   },
 ];
