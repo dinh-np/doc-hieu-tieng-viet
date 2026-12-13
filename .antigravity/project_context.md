@@ -29,9 +29,9 @@
 
 ## 4. Long-form Reading Module (`/read-pages`)
 * Parallel catalog and reading experience for multi-page articles (e.g., "1 Trang").
-* Utilizes Supabase table `one_page_articles` filtered strictly to `article_type = 'one_page'` (excluding `metacognition` articles so `/read-pages` and `/metacognition-read` never overlap).
-* Seeded via dedicated python script `data_input/import_1page_articles.py`.
-* Utilizes the same 5-step engine but optimized for extensive immersion.
+* Utilizes Supabase table `one_page_articles` filtered strictly to `article_type = 'one_page'` (excluding `metacognition` articles so `/read-pages` and `/metacognition-read` never overlap). Currently hosts **3 published articles**: `hai-luu-ky-bi-nhiet-cau` (`khoa-hoc`), `phan-tich-nhan-vat-nguoi-bo-vua-nham-mat-vua-mo-cua-so` (`ngu_van_7`), and `van-7-pho-ga-vu-bang` (*Phở gà — Tản văn của Vũ Bằng*, `ngu_van_7`, 10 paragraphs, 628 words).
+* Supports offline `.docx` ingestion (including scanned image `.docx`) via `scripts/ocr_docx_to_text.py` (`easyocr.Reader(['vi'])` + NFC normalization) and per-article seed scripts (`scripts/seed_one_page_nguoi_bo.ts`, `scripts/seed_one_page_pho_ga.ts` reading `data_input/van-7-pho-ga-vu-bang.txt`).
+* Utilizes the same 6-step (0–5) reading engine optimized for extensive immersion.
 
 ## 5. Dual Dictionary & Gamification Module (`/dictionary` & `/games`)
 * **Sino-Vietnamese Etymology (`Từ điển Hán - Việt`):**
@@ -120,7 +120,7 @@
 ## 10. 5-Source Hybrid RAG Deep Dive Q&A (`🦉 Hỏi - Đáp` & `/ask`)
 * **Unified `pgvector` Knowledge Base (`supabase/migrations/create_knowledge_rag.sql`):**
   * `public.knowledge_embeddings` (`vector(768)` with HNSW cosine index and `UNIQUE(source_type, source_id)`) + RPC `match_knowledge_chunks(query_embedding, match_threshold, match_count, priority_article_id)`.
-  * **Embedding & Sync (`src/lib/rag/embedding.ts`, `scripts/sync_knowledge_embeddings.ts`, `npm run sync:rag`):** Uses `gemini-embedding-001` (`outputDimensionality: 768`, fallback `text-embedding-004`) to index **903+ chunks** from all 5 sources (`reading_articles`, `one_page`, `metacognition` [81], `han_viet_compounds` [413], `thuan_viet_dictionary` [348], `proverbs` [54]).
+  * **Embedding & Sync (`src/lib/rag/embedding.ts`, `scripts/sync_knowledge_embeddings.ts`, `npm run sync:rag`):** Uses `gemini-embedding-001` (`outputDimensionality: 768`, fallback `text-embedding-004`) to index **909+ chunks** from all 5 sources (`reading_articles`, `one_page` [incl. `van-7-pho-ga-vu-bang` 6 chunks], `metacognition` [81], `han_viet_compounds` [413], `thuan_viet_dictionary` [348], `proverbs` [54]).
 * **RAG API (`src/app/api/qa-rag/route.ts`):** `POST /api/qa-rag` embeds the student's question, retrieves priority-boosted chunks via `match_knowledge_chunks` (plus optional `fullArticleContent` and `mode: 'default' | 'mindmap'`), and generates answers as **"Thầy Cú Feynman"** via Gemini (`gemini-3.1-flash-lite` with fallback) across 4 specialized modes (1: Lê Văn Đức / Hoàng Phê dictionary entry; 2: Diệp Quang Ban / SGK grammar breakdown; 3: Everyday Feynman analogy; 4: Full-article **Indented Mindmap** `# 🎯`, `## 📌`, `- **...**` without the 100–150 word cap), returning NFC-normalized `{ answer, sources, mode }`.
 * **Frontend UI (`DeepDiveChatPanel.tsx`, `DeepDiveDrawer.tsx`, `TextSelectionToolbar.tsx`, `/ask`):**
   * `src/components/rag/DeepDiveChatPanel.tsx`: **Thầy Cú Feynman** chat panel featuring optional **`🌳 Tóm tắt bài đọc thành sơ đồ tư duy dạng thụt lề`** action (`showMindmapAction`), nested indented Mindmap renderer (`border-l-2 border-amber-200 pl-3` + **`📋 Copy Mindmap`**), a pinned **`✂️ ĐOẠN VĂN ĐANG PHÂN TÍCH:`** bar below the subheader (persisting across the full conversation, non-truncated, `max-h-28` scrollable), 6 quick prompts (including Dictionary lookup #1 & Grammar analysis #6), expandable citations (`sources`), and `sessionStorage` persistence per article.
