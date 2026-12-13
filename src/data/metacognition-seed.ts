@@ -3466,7 +3466,7 @@ const RAW_METACOGNITION_ARTICLES_SEED: MetacognitionArticle[] = [
   },
 
   // ===========================================================================
-  // ÔN THI HK1 — BÀI 5: BẢO TỒN DI SẢN VĂN HÓA (GDCD LỚP 7)
+  // ÔN THI HK1 — BÀI 5: BẢO TỒN DI SẢN VĂN HÓA (GDCD LỚP 7 — FULL 7 CHẶNG)
   // ===========================================================================
   {
     id: 'on-thi-hk1-bai-5-bao-ton-di-san-van-hoa',
@@ -3475,16 +3475,16 @@ const RAW_METACOGNITION_ARTICLES_SEED: MetacognitionArticle[] = [
     grade: 7,
     title: 'Ôn thi HK1 — Bài 5: Bảo tồn di sản văn hóa',
     subtitle:
-      'Ôn tập trọng tâm cuối học kì I môn GDCD 7: Khái niệm, loại hình di sản văn hóa vật thể và phi vật thể, ý nghĩa, quy định pháp luật và trách nhiệm của học sinh.',
-    target_time_minutes: 25,
+      'Ôn tập trọng tâm cuối học kì I môn GDCD 7 (7 chặng đọc sâu): Khái niệm & 2 loại di sản văn hóa, ý nghĩa, quy định Điều 14 Luật Di sản văn hóa, trách nhiệm học sinh, bảng phân biệt & 2 bẫy đề thi, công thức 2 bước xử lí tình huống và tóm tắt nhanh 30 giây.',
+    target_time_minutes: 30,
     article_type: 'metacognition',
     category: 'metacognition',
 
     planning: {
       active_recall_question:
-        'Con biết những di tích lịch sử, danh thắng hoặc nét văn hóa truyền thống nào của Việt Nam đã từng nghe hoặc đến thăm?',
+        'Con hãy kể tên 2 di sản văn hóa của Việt Nam mà con từng nghe hoặc đến thăm (1 công trình/cảnh đẹp nhìn thấy được và 1 làn điệu dân ca hoặc lễ hội truyền thống)?',
       prediction_prompt:
-        'Theo con, việc giữ gìn di sản văn hóa có ý nghĩa thế nào đối với việc hiểu về cội nguồn dân tộc và trách nhiệm của học sinh ra sao?',
+        'Theo con, công trình hiện đại mới xây như Cầu Cần Thơ có phải là di sản văn hóa không? Và nếu thấy ai đó vẽ bậy lên tường di tích hoặc lấy trộm cổ vật, học sinh nên xử lí theo các bước nào?',
     },
 
     chunks: [
@@ -3492,46 +3492,46 @@ const RAW_METACOGNITION_ARTICLES_SEED: MetacognitionArticle[] = [
         chunk_id: 'chunk-1',
         order: 1,
         title:
-          'Chặng 1: Khái niệm và các loại hình di sản văn hóa của Việt Nam',
+          'Chặng 1: Khái niệm & Phân loại Di sản văn hóa (Phần A — Câu 1)',
         original_text:
-          '**Di sản văn hóa** là những sản phẩm vật chất, tinh thần có giá trị lịch sử, văn hóa, khoa học, được lưu truyền từ thế hệ này qua thế hệ khác. Di sản văn hóa gồm **di sản văn hóa vật thể** như Thành nhà Hồ, Thánh địa Mỹ Sơn và **di sản văn hóa phi vật thể** như Tín ngưỡng thờ cúng Hùng Vương, Mộc bản Triều Nguyễn, Nghệ thuật Đờn ca tài tử Nam Bộ.',
+          '• **Khái niệm**: **Di sản** văn hóa là những sản phẩm vật chất và tinh thần có giá trị lịch sử, văn hóa, khoa học, được truyền từ thế hệ này sang thế hệ khác.\n• **Cách nhớ nhanh**: Là những thứ quý giá của ông cha để lại (cả cái nhìn thấy được và cái không cầm nắm được).\n• **Các di sản văn hóa tiêu biểu ở Việt Nam (2 loại)**:\n  + **Di sản vật thể** (nhìn thấy, chạm vào được): Thành nhà Hồ (Thanh Hóa), Thánh địa Mỹ Sơn và Phố cổ Hội An (Quảng Nam), Hồ Gươm (Hà Nội), Tháp Chăm (Ninh Thuận), Vịnh Hạ Long (Quảng Ninh).\n  + **Di sản phi vật thể** (tinh thần, truyền miệng/biểu diễn): Tín ngưỡng thờ cúng Hùng Vương, Mộc bản Triều Nguyễn, Đờn ca tài tử Nam Bộ, Nhã nhạc cung đình Huế, Cồng chiêng Tây Nguyên, Dân ca quan họ, Dân ca Ví, Giặm Nghệ Tĩnh.',
         feynman_explanation: {
           dialogue_question:
-            'Di sản văn hóa vật thể và di sản văn hóa phi vật thể khác nhau thế nào?',
+            '🤔 Câu hỏi tự kiểm tra (Self-Check): Không nhìn lại bài, con hãy nêu khái niệm Di sản văn hóa (đủ 3 giá trị cốt lõi) và kể ít nhất 3 di sản vật thể + 3 di sản phi vật thể của Việt Nam nhé!',
           dialogue_answer:
-            'Vật thể là những công trình, hiện vật sờ thấy được như Thành nhà Hồ hay Thánh địa Mỹ Sơn; phi vật thể là những giá trị tinh thần, tín ngưỡng, nghệ thuật truyền thống như Đờn ca tài tử hay Tín ngưỡng thờ cúng Hùng Vương.',
+            '💡 Giải thích giản đơn: Hãy hình dung di sản văn hóa giống như "chiếc rương báu vật" ông cha truyền lại qua nhiều đời, chứa đủ 3 giá trị (lịch sử – văn hóa – khoa học). Rương báu này có 2 ngăn: ngăn Vật thể (sờ chạm, ngắm tận mắt như Hồ Gươm, Vịnh Hạ Long, Thành nhà Hồ, Thánh địa Mỹ Sơn, Phố cổ Hội An, Tháp Chăm) và ngăn Phi vật thể (nghe, cảm nhận bằng tâm hồn như Đờn ca tài tử, Nhã nhạc cung đình Huế, Cồng chiêng Tây Nguyên, Dân ca quan họ, Dân ca Ví, Giặm Nghệ Tĩnh, Tín ngưỡng thờ cúng Hùng Vương, Mộc bản Triều Nguyễn).',
           metacognition_modeling:
-            "Ba: 'Cả hai loại đều mang giá trị lịch sử, văn hóa, khoa học được truyền từ thế hệ này sang thế hệ khác.' — Con: 'Dạ, ví dụ như Mộc bản Triều Nguyễn hay Đờn ca tài tử Nam Bộ là di sản phi vật thể!'",
+            "🧠 Ba làm mẫu (Think-Aloud): Ký hiệu [*] (Cốt lõi): Để khỏi lẫn giữa 2 loại di sản khi làm bài kiểm tra, ba luôn tự hỏi 1 câu: 'Cái này có chạm tay vào công trình/cảnh quan được không?' — chạm được là Vật thể, còn là lời hát, điệu múa, tín ngưỡng thì là Phi vật thể!",
         },
         han_viet_popups: [
           {
-            term: 'Di sản văn hóa',
-            formula: 'Di sản (tài sản để lại) + Văn hóa',
+            term: 'Di sản',
+            formula: 'Di (để lại cho đời sau) + Sản (tài sản, của cải quý giá)',
             meaning:
-              'Những sản phẩm vật chất, tinh thần có giá trị lịch sử, văn hóa, khoa học được lưu truyền qua các thế hệ.',
-            english_anchor: 'Cultural Heritage',
+              'Những tài sản vật chất và tinh thần quý giá mà thế hệ trước lưu truyền lại cho thế hệ sau.',
+            english_anchor: 'Heritage / Legacy',
           },
           {
             term: 'Phi vật thể',
-            formula: 'Phi (không) + Vật thể (vật có hình khối, chất liệu cụ thể)',
+            formula: 'Phi (không) + Vật thể (vật có hình khối cụ thể)',
             meaning:
-              'Những giá trị văn hóa tinh thần, phong tục, tín ngưỡng, nghệ thuật trình diễn được lưu truyền.',
+              'Những giá trị văn hóa thuộc về tinh thần, truyền miệng, lễ hội, tín ngưỡng và nghệ thuật trình diễn.',
             english_anchor: 'Intangible',
           },
         ],
         han_viet_Popup: [
           {
-            term: 'Di sản văn hóa',
-            formula: 'Di sản (tài sản để lại) + Văn hóa',
+            term: 'Di sản',
+            formula: 'Di (để lại cho đời sau) + Sản (tài sản, của cải quý giá)',
             meaning:
-              'Những sản phẩm vật chất, tinh thần có giá trị lịch sử, văn hóa, khoa học được lưu truyền qua các thế hệ.',
-            english_anchor: 'Cultural Heritage',
+              'Những tài sản vật chất và tinh thần quý giá mà thế hệ trước lưu truyền lại cho thế hệ sau.',
+            english_anchor: 'Heritage / Legacy',
           },
           {
             term: 'Phi vật thể',
-            formula: 'Phi (không) + Vật thể (vật có hình khối, chất liệu cụ thể)',
+            formula: 'Phi (không) + Vật thể (vật có hình khối cụ thể)',
             meaning:
-              'Những giá trị văn hóa tinh thần, phong tục, tín ngưỡng, nghệ thuật trình diễn được lưu truyền.',
+              'Những giá trị văn hóa thuộc về tinh thần, truyền miệng, lễ hội, tín ngưỡng và nghệ thuật trình diễn.',
             english_anchor: 'Intangible',
           },
         ],
@@ -3540,66 +3540,286 @@ const RAW_METACOGNITION_ARTICLES_SEED: MetacognitionArticle[] = [
         chunk_id: 'chunk-2',
         order: 2,
         title:
-          'Chặng 2: Ý nghĩa của di sản văn hóa đối với con người và xã hội',
+          'Chặng 2: Ý nghĩa của Di sản văn hóa đối với con người và xã hội (Phần A — Câu 2)',
         original_text:
-          'Di sản văn hóa lưu giữ những giá trị lịch sử, văn hóa của dân tộc, góp phần giúp con người hiểu về **cội nguồn**, truyền thống và **bản sắc** dân tộc. Bảo tồn di sản văn hóa góp phần xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc và làm phong phú kho tàng di sản văn hóa thế giới.',
+          'Di sản văn hóa có 3 ý nghĩa to lớn đối với con người và xã hội:\n• **Giúp hiểu về cội nguồn**: Lưu giữ giá trị lịch sử, văn hóa để thế hệ sau biết truyền thống, **bản sắc** dân tộc và biết ơn tổ tiên.\n• **Phát triển kinh tế - du lịch**: Thu hút khách tham quan, tạo việc làm và thu nhập cho người dân (ví dụ: Phố cổ Hội An, Vịnh Hạ Long).\n• **Làm giàu nền văn hóa**: Xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc và làm phong phú kho tàng văn hóa thế giới.',
         feynman_explanation: {
           dialogue_question:
-            'Giữ gìn di sản văn hóa giúp ích gì cho xã hội hôm nay?',
+            '🤔 Câu hỏi tự kiểm tra (Self-Check): Nếu đề thi hỏi "Di sản văn hóa mang lại những lợi ích gì cho con người và xã hội?", con cần nêu đủ 3 ý lớn nào và gắn ví dụ gì cho ý kinh tế - du lịch?',
           dialogue_answer:
-            'Giúp ta biết mình từ đâu tới, giữ gìn bản sắc dân tộc Việt Nam và đóng góp thêm nét đẹp độc đáo cho kho tàng văn hóa thế giới.',
+            '💡 Giải thích giản đơn: Con chỉ cần nhớ bộ 3 chữ "Gốc – Tiền – Đẹp": (1) Gốc = Hiểu cội nguồn, truyền thống, bản sắc, biết ơn tổ tiên; (2) Tiền = Phát triển kinh tế - du lịch, tạo việc làm và thu nhập (ví dụ: Phố cổ Hội An, Vịnh Hạ Long đón hàng triệu du khách); (3) Đẹp = Làm giàu nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc và làm phong phú kho tàng văn hóa thế giới.',
           metacognition_modeling:
-            "Ba: 'Hiểu cội nguồn giúp mỗi người thêm trân trọng truyền thống quê hương.' — Con: 'Và góp phần xây dựng văn hóa Việt Nam đậm đà bản sắc dân tộc ạ!'",
+            "🧠 Ba làm mẫu (Think-Aloud): Ký hiệu [C] (Kết nối đời sống): Mỗi khi cả nhà đi du lịch Hội An hay Vịnh Hạ Long, con thấy người dân địa phương bán hàng, làm hướng dẫn viên, lái thuyền... Đó chính là minh chứng sống động nhất cho ý 'Phát triển kinh tế - du lịch' đấy!",
         },
         han_viet_popups: [
           {
-            term: 'Bản sắc',
-            formula: 'Bản (gốc, vốn có) + Sắc (màu sắc, nét đặc trưng)',
+            term: 'Cội nguồn',
+            formula: 'Cội (gốc rễ cây) + Nguồn (nơi khởi phát dòng nước)',
             meaning:
-              'Những nét đặc trưng riêng biệt, bền vững tạo nên tính cách riêng của một dân tộc.',
-            english_anchor: 'Identity / Distinctiveness',
+              'Gốc tích, lịch sử truyền thống và tổ tiên nơi một dân tộc hay gia đình sinh ra và lớn lên.',
+            english_anchor: 'Roots / Origin',
+          },
+          {
+            term: 'Bản sắc',
+            formula: 'Bản (vốn có, gốc rễ) + Sắc (vẻ riêng, nét đặc trưng)',
+            meaning:
+              'Những nét văn hóa đặc trưng riêng biệt, bền vững tạo nên dấu ấn không thể trộn lẫn của một dân tộc.',
+            english_anchor: 'Cultural Identity',
           },
         ],
         han_viet_Popup: [
           {
-            term: 'Bản sắc',
-            formula: 'Bản (gốc, vốn có) + Sắc (màu sắc, nét đặc trưng)',
+            term: 'Cội nguồn',
+            formula: 'Cội (gốc rễ cây) + Nguồn (nơi khởi phát dòng nước)',
             meaning:
-              'Những nét đặc trưng riêng biệt, bền vững tạo nên tính cách riêng của một dân tộc.',
-            english_anchor: 'Identity / Distinctiveness',
+              'Gốc tích, lịch sử truyền thống và tổ tiên nơi một dân tộc hay gia đình sinh ra và lớn lên.',
+            english_anchor: 'Roots / Origin',
+          },
+          {
+            term: 'Bản sắc',
+            formula: 'Bản (vốn có, gốc rễ) + Sắc (vẻ riêng, nét đặc trưng)',
+            meaning:
+              'Những nét văn hóa đặc trưng riêng biệt, bền vững tạo nên dấu ấn không thể trộn lẫn của một dân tộc.',
+            english_anchor: 'Cultural Identity',
           },
         ],
       },
       {
         chunk_id: 'chunk-3',
         order: 3,
-        title: 'Chặng 3: Quy định của pháp luật và trách nhiệm của học sinh',
+        title:
+          'Chặng 3: Quy định cơ bản của pháp luật về bảo vệ di sản văn hóa (Phần A — Câu 3)',
         original_text:
-          'Pháp luật nước ta có những quy định cơ bản về quyền và nghĩa vụ của tổ chức, cá nhân đối với việc bảo vệ di sản văn hóa, thể hiện ở **Luật Di sản văn hóa** năm 2001 (sửa đổi, bổ sung năm 2009). Học sinh có trách nhiệm tìm hiểu, giới thiệu về các di sản văn hóa; giữ gìn các di sản văn hóa; đấu tranh ngăn chặn các hành vi vi phạm pháp luật về **bảo tồn** di sản văn hóa.',
+          'Theo **Điều 14 Luật Di sản văn hóa năm 2001 (sửa đổi, bổ sung năm 2009)**, mọi tổ chức và cá nhân có 4 quyền và nghĩa vụ chính sau:\n• **Được phép**: Sở hữu hợp pháp, tham quan và nghiên cứu di sản văn hóa.\n• **Phải tôn trọng và bảo vệ**: Giữ gìn, không làm hư hại và phát huy giá trị di sản.\n• **Phải báo và giao nộp**: Khi nhặt hoặc đào được **di vật**, **cổ vật** phải báo ngay và giao nộp cho cơ quan nhà nước gần nhất (không được giấu hay tự ý bán).\n• **Ngăn chặn vi phạm**: Ngăn chặn hoặc báo cơ quan chức năng xử lí hành vi phá hoại, trộm cắp, sử dụng trái phép di sản.',
         feynman_explanation: {
           dialogue_question:
-            'Học sinh lớp 7 có thể làm gì để bảo tồn di sản văn hóa?',
+            '🤔 Câu hỏi tự kiểm tra (Self-Check): Nếu một người đi làm vườn vô tình đào được chiếc bình gốm cổ rất quý, theo Điều 14 Luật Di sản văn hóa họ có được giữ lại đem bán không? Họ phải làm gì?',
           dialogue_answer:
-            'Con có thể tìm hiểu và giới thiệu di sản cho bạn bè, giữ gìn sạch đẹp khi tham quan, và lên tiếng nhắc nhở hoặc ngăn chặn hành vi xâm hại di sản.',
+            '💡 Giải thích giản đơn: Tuyệt đối KHÔNG được giấu hay tự ý bán! Theo Điều 14 Luật Di sản văn hóa năm 2001 (sửa đổi, bổ sung năm 2009), khi nhặt hoặc đào được di vật, cổ vật phải báo ngay và giao nộp cho cơ quan nhà nước gần nhất. Để nhớ trọn 4 ý của luật, con nhớ quy tắc "1 Được + 3 Phải": (1) Được phép sở hữu hợp pháp, tham quan, nghiên cứu; (2) Phải tôn trọng, bảo vệ; (3) Phải báo và giao nộp di vật, cổ vật; (4) Phải ngăn chặn hoặc báo cơ quan chức năng khi thấy vi phạm.',
           metacognition_modeling:
-            "Ba: 'Luật Di sản văn hóa (2001, sửa đổi bổ sung 2009) quy định quyền và nghĩa vụ bảo vệ di sản của tổ chức, cá nhân.' — Con: 'Con sẽ tìm hiểu và giới thiệu các di sản văn hóa Việt Nam thật hay!'",
+            "🧠 Ba làm mẫu (Think-Aloud): Ký hiệu [!] (Bất ngờ): Nhiều bạn hay nghĩ 'mình đào được trên đất nhà mình thì là của mình', nhưng luật quy định rất rõ: di vật, cổ vật thuộc di sản văn hóa chung nên phải báo ngay và giao nộp cho cơ quan nhà nước gần nhất!",
         },
         han_viet_popups: [
           {
-            term: 'Bảo tồn',
-            formula: 'Bảo (giữ gìn, bảo vệ) + Tồn (tồn tại, giữ cho còn)',
+            term: 'Di vật',
+            formula: 'Di (để lại từ quá khứ) + Vật (đồ vật, hiện vật)',
             meaning:
-              'Giữ gìn, duy trì nguyên vẹn và phát huy giá trị của di sản văn hóa.',
-            english_anchor: 'Conservation / Preservation',
+              'Hiện vật được lưu truyền lại từ quá khứ, mang giá trị lịch sử, văn hóa, khoa học.',
+            english_anchor: 'Relic / Artifact',
+          },
+          {
+            term: 'Cổ vật',
+            formula: 'Cổ (xưa cũ, lâu đời) + Vật (đồ vật)',
+            meaning:
+              'Hiện vật quý hiếm có giá trị lịch sử, văn hóa, khoa học tiêu biểu và có tuổi đời từ 100 năm trở lên.',
+            english_anchor: 'Antique',
           },
         ],
         han_viet_Popup: [
           {
-            term: 'Bảo tồn',
-            formula: 'Bảo (giữ gìn, bảo vệ) + Tồn (tồn tại, giữ cho còn)',
+            term: 'Di vật',
+            formula: 'Di (để lại từ quá khứ) + Vật (đồ vật, hiện vật)',
             meaning:
-              'Giữ gìn, duy trì nguyên vẹn và phát huy giá trị của di sản văn hóa.',
-            english_anchor: 'Conservation / Preservation',
+              'Hiện vật được lưu truyền lại từ quá khứ, mang giá trị lịch sử, văn hóa, khoa học.',
+            english_anchor: 'Relic / Artifact',
+          },
+          {
+            term: 'Cổ vật',
+            formula: 'Cổ (xưa cũ, lâu đời) + Vật (đồ vật)',
+            meaning:
+              'Hiện vật quý hiếm có giá trị lịch sử, văn hóa, khoa học tiêu biểu và có tuổi đời từ 100 năm trở lên.',
+            english_anchor: 'Antique',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-4',
+        order: 4,
+        title:
+          'Chặng 4: Trách nhiệm của học sinh trong việc gìn giữ di sản văn hóa (Phần A — Câu 4)',
+        original_text:
+          'Học sinh lớp 7 cần thực hiện 3 nhóm hành động cụ thể để góp phần **bảo tồn** di sản văn hóa:\n• **Tìm hiểu và giới thiệu**: Đọc sách, tham quan **di tích**; giới thiệu cảnh đẹp, làn điệu dân ca quê hương với bạn bè, khách du lịch.\n• **Giữ gìn, bảo vệ hằng ngày**: Không vứt rác, không vẽ bậy hay khắc tên lên tường cổ/tượng đài; không chăn thả gia súc trong khu di tích; tham gia quét dọn khu di tích ở địa phương.\n• **Đấu tranh, ngăn chặn việc sai**: Nhắc nhở bạn bè không phá hoại di tích; báo ngay cho thầy cô, người lớn hoặc công an khi thấy hành vi trộm cắp cổ vật, vẽ bậy, lấn chiếm đất di tích.',
+        feynman_explanation: {
+          dialogue_question:
+            '🤔 Câu hỏi tự kiểm tra (Self-Check): Hãy nêu 3 nhóm việc làm của học sinh để gìn giữ di sản văn hóa và lấy ít nhất 2 hành động cụ thể trong mục "Giữ gìn, bảo vệ hằng ngày".',
+          dialogue_answer:
+            '💡 Giải thích giản đơn: Con hãy nhớ 3 động từ hành động của học sinh: "HIỂU & KỂ – GIỮ SẠCH – NGĂN SAI". (1) Hiểu & Kể: đọc sách, tham quan, giới thiệu cảnh đẹp/dân ca quê hương; (2) Giữ sạch: không vứt rác, không vẽ bậy/khắc tên lên tường cổ hay tượng đài, không chăn thả gia súc trong khu di tích, tham gia quét dọn khu di tích ở địa phương; (3) Ngăn sai: nhắc nhở bạn bè và báo ngay cho thầy cô, người lớn hoặc công an khi thấy trộm cắp cổ vật, vẽ bậy, lấn chiếm đất di tích.',
+          metacognition_modeling:
+            "🧠 Ba làm mẫu (Think-Aloud): Ký hiệu [C] (Kết nối đời sống): Khi trường con tổ chức đi ngoại khóa tham quan bảo tàng hay đình chùa, chỉ cần con không vứt rác, không chạm tay vẽ bậy và kể lại câu chuyện di tích đó cho em nhỏ nghe là con đã làm trọn 2/3 trách nhiệm rồi!",
+        },
+        han_viet_popups: [
+          {
+            term: 'Di tích',
+            formula: 'Di (lưu giữ lại) + Tích (dấu vết của quá khứ)',
+            meaning:
+              'Công trình xây dựng, địa điểm lịch sử, văn hóa còn lưu giữ dấu vết của các sự kiện hoặc thời đại xưa.',
+            english_anchor: 'Historical Site / Monument',
+          },
+          {
+            term: 'Bảo tồn',
+            formula: 'Bảo (bảo vệ, giữ gìn) + Tồn (duy trì cho còn mãi)',
+            meaning:
+              'Giữ gìn nguyên vẹn, tránh hư hại và tiếp tục phát huy giá trị của di sản văn hóa qua nhiều thế hệ.',
+            english_anchor: 'Preservation / Conservation',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Di tích',
+            formula: 'Di (lưu giữ lại) + Tích (dấu vết của quá khứ)',
+            meaning:
+              'Công trình xây dựng, địa điểm lịch sử, văn hóa còn lưu giữ dấu vết của các sự kiện hoặc thời đại xưa.',
+            english_anchor: 'Historical Site / Monument',
+          },
+          {
+            term: 'Bảo tồn',
+            formula: 'Bảo (bảo vệ, giữ gìn) + Tồn (duy trì cho còn mãi)',
+            meaning:
+              'Giữ gìn nguyên vẹn, tránh hư hại và tiếp tục phát huy giá trị của di sản văn hóa qua nhiều thế hệ.',
+            english_anchor: 'Preservation / Conservation',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-5',
+        order: 5,
+        title:
+          'Chặng 5: Phân biệt Di sản vật thể & Phi vật thể + 2 Bẫy đề thi cực kỳ quan trọng (Phần B — Câu 5)',
+        original_text:
+          'Đề thi trắc nghiệm rất hay hỏi phân loại. Chỉ cần nhớ bảng mẹo phân biệt ngắn gọn:\n• **Di sản vật thể**: Là đồ vật, công trình, cảnh đẹp có hình khối (nhìn thấy, sờ được).\n  → Ví dụ hay ra thi: Hồ Gươm, Vịnh Hạ Long, Thành nhà Hồ, Thánh địa Mỹ Sơn, Tháp Chăm.\n• **Di sản phi vật thể**: Là tinh thần, lời hát, điệu múa, lễ hội, phong tục (nghe, cảm nhận).\n  → Ví dụ hay ra thi: Đờn ca tài tử, Nhã nhạc cung đình Huế, Cồng chiêng Tây Nguyên, Giỗ Tổ Hùng Vương.\n⚠️ **LƯU Ý 2 BẪY ĐỀ THI CỰC KỲ QUAN TRỌNG**:\n• **Bẫy 1 (Công trình hiện đại)**: Các công trình **hiện đại** mới xây dựng (như Cầu Cần Thơ, tòa nhà cao tầng mới) **KHÔNG** phải là di sản văn hóa.\n• **Bẫy 2 (Phạm vi bảo vệ)**: **KHÔNG** phải chỉ di sản được UNESCO công nhận hay Nhà nước xếp hạng mới cần bảo vệ, mà **mọi di sản văn hóa** đều cần được giữ gìn.',
+        feynman_explanation: {
+          dialogue_question:
+            '🤔 Câu hỏi tự kiểm tra (Self-Check): Nếu đề trắc nghiệm hỏi: (1) Cầu Cần Thơ có phải di sản văn hóa vật thể không? (2) Chỉ cần bảo vệ những di sản đã được UNESCO công nhận — Đúng hay Sai? Giải thích nhanh!',
+          dialogue_answer:
+            '💡 Giải thích giản đơn: Cả 2 câu đều là BẪY ĐỀ THI kinh điển! (1) Cầu Cần Thơ hay các tòa nhà cao tầng mới là công trình hiện đại mới xây dựng nên KHÔNG phải di sản văn hóa. (2) Phát biểu đó là SAI, vì không phải chỉ di sản được UNESCO công nhận hay Nhà nước xếp hạng mới cần bảo vệ — mọi di sản văn hóa (kể cả ngôi đình cổ hay làn điệu dân ca ở quê hương mình) đều cần được giữ gìn!',
+          metacognition_modeling:
+            "🧠 Ba làm mẫu (Think-Aloud): Ký hiệu [!] (Bất ngờ — Chống bẫy thi): Gặp câu trắc nghiệm có các từ tuyệt đối như 'chỉ bảo vệ di sản UNESCO' hoặc chèn tên 'Cầu Cần Thơ / tòa nhà chọc trời mới', ba bật ngay đèn đỏ cảnh báo bẫy để chọn đáp án chuẩn xác 100%!",
+        },
+        han_viet_popups: [
+          {
+            term: 'Vật thể',
+            formula: 'Vật (đồ vật, vật chất) + Thể (hình khối, cấu tạo)',
+            meaning:
+              'Những công trình kiến trúc, hiện vật hoặc danh lam thắng cảnh có hình khối cụ thể, có thể nhìn thấy và chạm vào được.',
+            english_anchor: 'Tangible / Physical Object',
+          },
+          {
+            term: 'Hiện đại',
+            formula: 'Hiện (hiện nay, bây giờ) + Đại (thời đại)',
+            meaning:
+              'Thuộc về thời đại ngày nay, mới được xây dựng gần đây chứ không phải công trình cổ mang giá trị lịch sử truyền qua nhiều thế hệ.',
+            english_anchor: 'Modern / Contemporary',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Vật thể',
+            formula: 'Vật (đồ vật, vật chất) + Thể (hình khối, cấu tạo)',
+            meaning:
+              'Những công trình kiến trúc, hiện vật hoặc danh lam thắng cảnh có hình khối cụ thể, có thể nhìn thấy và chạm vào được.',
+            english_anchor: 'Tangible / Physical Object',
+          },
+          {
+            term: 'Hiện đại',
+            formula: 'Hiện (hiện nay, bây giờ) + Đại (thời đại)',
+            meaning:
+              'Thuộc về thời đại ngày nay, mới được xây dựng gần đây chứ không phải công trình cổ mang giá trị lịch sử truyền qua nhiều thế hệ.',
+            english_anchor: 'Modern / Contemporary',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-6',
+        order: 6,
+        title:
+          'Chặng 6: Hành vi vi phạm thường gặp & Công thức 2 bước xử lí tình huống ăn điểm tuyệt đối (Phần B — Câu 6)',
+        original_text:
+          '• Các hành vi **vi phạm**, **xâm hại** di sản hay gặp trong đề thi:\n  + Khắc tên hoặc vẽ bậy lên tường di tích.\n  + Nhặt/đào được cổ vật rồi giấu đi bán.\n  + Lấn chiếm đất khu di tích.\n  + Lấy trộm đồ thờ cúng ở đình, chùa.\n  + Sờ/xoa tay lên tượng Phật, gõ chuông bừa bãi.\n• **CÔNG THỨC 2 BƯỚC TRẢ LỜI TÌNH HUỐNG ĂN ĐIỂM TUYỆT ĐỐI**:\n  + **Bước 1 (Thái độ)**: Không đồng tình với hành vi sai trái, tuyệt đối không làm theo hoặc bao che.\n  + **Bước 2 (Hành động)**:\n    - Nếu là bạn bè vẽ bậy hoặc đùa nghịch → Nhẹ nhàng khuyên ngăn, giải thích.\n    - Nếu là kẻ xấu nguy hiểm (như lấy trộm cổ vật) → Giữ khoảng cách an toàn, nhanh chóng báo cho người lớn, thầy cô, ban quản lí di tích hoặc công an xử lí.',
+        feynman_explanation: {
+          dialogue_question:
+            '🤔 Câu hỏi tự kiểm tra (Self-Check): Khi đi tham quan đình cổ, con thấy (a) bạn cùng lớp rút bút định khắc tên lên cột gỗ và (b) một người lạ đang lén lấy trộm đồ thờ cúng. Con sẽ xử lí 2 tình huống này khác nhau thế nào?',
+          dialogue_answer:
+            '💡 Giải thích giản đơn: Áp dụng đúng Công thức 2 bước! Bước 1 (Thái độ chung cho cả hai): Không đồng tình, tuyệt đối không làm theo hay bao che. Bước 2 (Hành động phân loại theo độ nguy hiểm): Với bạn cùng lớp khắc tên/vẽ bậy → nhẹ nhàng khuyên ngăn, giải thích tác hại; còn với kẻ xấu lấy trộm đồ thờ cúng → TUYỆT ĐỐI không tự lao vào giằng co mà giữ khoảng cách an toàn, báo ngay cho người lớn, thầy cô, ban quản lí di tích hoặc công an xử lí!',
+          metacognition_modeling:
+            "🧠 Ba làm mẫu (Think-Aloud): Ký hiệu [P] (Dự đoán câu tự luận): Đề thi GDCD lớp 7 gần như chắc chắn có 1 câu xử lí tình huống! Nhớ tách rõ 2 bước 'Thái độ → Hành động' và ưu tiên 'Giữ khoảng cách an toàn' khi gặp kẻ xấu là con sẽ ăn trọn điểm tuyệt đối!",
+        },
+        han_viet_popups: [
+          {
+            term: 'Vi phạm',
+            formula: 'Vi (làm trái lại) + Phạm (mắc lỗi, vượt qua giới hạn)',
+            meaning:
+              'Hành động làm trái với quy định của pháp luật hoặc nội quy bảo vệ di sản văn hóa.',
+            english_anchor: 'Violation / Infringement',
+          },
+          {
+            term: 'Xâm hại',
+            formula: 'Xâm (lấn chiếm, tác động trái phép) + Hại (gây tổn thương, hư hỏng)',
+            meaning:
+              'Làm hư hỏng, hủy hoại, lấn chiếm hoặc lấy cắp làm tổn hại đến giá trị nguyên vẹn của di sản.',
+            english_anchor: 'Damage / Encroachment',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Vi phạm',
+            formula: 'Vi (làm trái lại) + Phạm (mắc lỗi, vượt qua giới hạn)',
+            meaning:
+              'Hành động làm trái với quy định của pháp luật hoặc nội quy bảo vệ di sản văn hóa.',
+            english_anchor: 'Violation / Infringement',
+          },
+          {
+            term: 'Xâm hại',
+            formula: 'Xâm (lấn chiếm, tác động trái phép) + Hại (gây tổn thương, hư hỏng)',
+            meaning:
+              'Làm hư hỏng, hủy hoại, lấn chiếm hoặc lấy cắp làm tổn hại đến giá trị nguyên vẹn của di sản.',
+            english_anchor: 'Damage / Encroachment',
+          },
+        ],
+      },
+      {
+        chunk_id: 'chunk-7',
+        order: 7,
+        title: 'Chặng 7: Tổng kết & Ghi nhớ nhanh toàn bài trong 30 giây',
+        original_text:
+          'BẢNG TÓM TẮT NHANH TOÀN BÀI 5 TRONG 30 GIÂY:\n• **1. Khái niệm & 2 loại di sản**: Sản phẩm vật chất + tinh thần có giá trị lịch sử, văn hóa, khoa học truyền qua các thế hệ → **Vật thể** (nhìn, sờ được: Hồ Gươm, Vịnh Hạ Long, Thành nhà Hồ, Mỹ Sơn, Hội An, Tháp Chăm) & **Phi vật thể** (nghe, cảm nhận: Đờn ca tài tử, Nhã nhạc Huế, Cồng chiêng Tây Nguyên, Giỗ Tổ Hùng Vương, Quan họ, Ví Giặm, Mộc bản Triều Nguyễn).\n• **2. Ý nghĩa (3 ý)**: Hiểu cội nguồn & bản sắc – Phát triển kinh tế, du lịch – Làm giàu, **phát huy** văn hóa Việt Nam & thế giới.\n• **3. Pháp luật (Điều 14 Luật DSVH 2001, sửa đổi bổ sung 2009)**: Được sở hữu hợp pháp, tham quan, nghiên cứu – Phải tôn trọng, bảo vệ – Nhặt/đào được di vật, cổ vật phải báo & giao nộp – Ngăn chặn/báo cơ quan chức năng xử lí vi phạm.\n• **4. Trách nhiệm học sinh & Xử lí tình huống**: 3 việc làm (Tìm hiểu, giới thiệu – Giữ gìn hằng ngày – Đấu tranh ngăn chặn) + Công thức 2 bước (Bước 1: Không đồng tình, không bao che; Bước 2: Bạn bè → khuyên ngăn; Kẻ xấu → giữ an toàn & báo người lớn/công an).\n• **⚠️ 2 Bẫy đề thi**: Công trình hiện đại mới xây (Cầu Cần Thơ, tòa nhà mới) KHÔNG phải di sản; MỌI di sản văn hóa đều cần bảo vệ (không chỉ di sản UNESCO hay đã xếp hạng).',
+        feynman_explanation: {
+          dialogue_question:
+            '🤔 Thử thách 30 giây (Self-Check): Không nhìn màn hình, con có thể đọc trôi chảy đủ 4 trụ cột cốt lõi và 2 bẫy đề thi của Bài 5 trong vòng 30 giây không?',
+          dialogue_answer:
+            '💡 Giải thích giản đơn: Trước giờ vào phòng thi, con chỉ cần nhẩm khung 4 trụ + 2 bẫy: (1) Định nghĩa & 2 loại Vật thể/Phi vật thể; (2) 3 Ý nghĩa (Gốc – Du lịch – Làm giàu văn hóa); (3) Luật Điều 14 (1 Được + 3 Phải, nhớ giao nộp cổ vật); (4) Trách nhiệm HS (3 việc làm) & 2 Bước xử lí tình huống (Thái độ → Hành động an toàn); cộng thêm 2 Bẫy (Công trình hiện đại KHÔNG phải di sản + Mọi di sản đều cần bảo vệ)!',
+          metacognition_modeling:
+            "🧠 Ba làm mẫu (Think-Aloud): Ký hiệu [KL] (Kết luận): Ba con mình cùng kiểm tra chéo 30 giây nhé — ba đọc tên một di sản bất kỳ hoặc một tình huống, con bật nhanh đó là 'Vật thể / Phi vật thể / Công trình hiện đại' và cách xử lí theo công thức 2 bước!",
+        },
+        han_viet_popups: [
+          {
+            term: 'Phát huy',
+            formula: 'Phát (mở rộng, lan tỏa) + Huy (làm rạng rỡ, sáng đẹp thêm)',
+            meaning:
+              'Làm cho những giá trị tốt đẹp của di sản văn hóa ngày càng lan tỏa, tỏa sáng và hữu ích trong đời sống hôm nay.',
+            english_anchor: 'Promote / Enhance',
+          },
+          {
+            term: 'Trách nhiệm',
+            formula: 'Trách (bổn phận phải làm) + Nhiệm (việc được giao phó)',
+            meaning:
+              'Bổn phận, nghĩa vụ mà mỗi học sinh và công dân cần tự giác thực hiện để gìn giữ di sản văn hóa.',
+            english_anchor: 'Responsibility / Duty',
+          },
+        ],
+        han_viet_Popup: [
+          {
+            term: 'Phát huy',
+            formula: 'Phát (mở rộng, lan tỏa) + Huy (làm rạng rỡ, sáng đẹp thêm)',
+            meaning:
+              'Làm cho những giá trị tốt đẹp của di sản văn hóa ngày càng lan tỏa, tỏa sáng và hữu ích trong đời sống hôm nay.',
+            english_anchor: 'Promote / Enhance',
+          },
+          {
+            term: 'Trách nhiệm',
+            formula: 'Trách (bổn phận phải làm) + Nhiệm (việc được giao phó)',
+            meaning:
+              'Bổn phận, nghĩa vụ mà mỗi học sinh và công dân cần tự giác thực hiện để gìn giữ di sản văn hóa.',
+            english_anchor: 'Responsibility / Duty',
           },
         ],
       },
@@ -3609,67 +3829,74 @@ const RAW_METACOGNITION_ARTICLES_SEED: MetacognitionArticle[] = [
       qar_questions: [
         {
           type: 'right_there',
-          level_label: 'Nấc 1 — Trực tiếp trong bài',
+          level_label: 'Nấc 1 — Trực tiếp trong bài (Câu 1, 2, 3, 4)',
           question:
-            'Di sản văn hóa gồm những loại hình nào và kể tên ví dụ có trong bài học?',
-          hint: 'Vật thể (Thành nhà Hồ, Thánh địa Mỹ Sơn) và phi vật thể (Tín ngưỡng thờ cúng Hùng Vương, Mộc bản Triều Nguyễn, Nghệ thuật Đờn ca tài tử Nam Bộ).',
+            'Di sản văn hóa là gì? Hãy phân biệt di sản vật thể và phi vật thể (kèm ví dụ tiêu biểu), nêu 3 ý nghĩa và 4 quyền/nghĩa vụ theo Điều 14 Luật Di sản văn hóa năm 2001 (sửa đổi, bổ sung năm 2009).',
+          hint: 'Xem Chặng 1–3: Vật thể (nhìn, sờ được: Hồ Gươm, Vịnh Hạ Long, Thành nhà Hồ, Mỹ Sơn, Hội An, Tháp Chăm) vs Phi vật thể (tinh thần: Đờn ca tài tử, Nhã nhạc Huế, Cồng chiêng, Hùng Vương, Mộc bản, Quan họ, Ví Giặm); 3 ý nghĩa (cội nguồn, kinh tế-du lịch, làm giàu văn hóa); Điều 14 (được phép, tôn trọng bảo vệ, báo & giao nộp di vật/cổ vật, ngăn chặn vi phạm).',
         },
         {
           type: 'think_search',
-          level_label: 'Nấc 2 — Suy ngẫm & Liên kết',
+          level_label: 'Nấc 2 — Suy ngẫm & Né bẫy đề thi (Câu 5)',
           question:
-            'Bảo tồn di sản văn hóa có ý nghĩa gì đối với con người, dân tộc và kho tàng văn hóa thế giới?',
-          hint: 'Giúp hiểu cội nguồn, truyền thống, bản sắc; xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc và làm phong phú di sản thế giới.',
+            'Vì sao Cầu Cần Thơ hay các tòa nhà cao tầng mới xây không phải là di sản văn hóa? Và nhận định "Chỉ cần bảo vệ các di sản đã được UNESCO công nhận" đúng hay sai? Giải thích.',
+          hint: 'Kết nối Chặng 1 và Chặng 5 (2 bẫy đề thi): Di sản văn hóa phải được truyền từ thế hệ này sang thế hệ khác và có giá trị lịch sử, văn hóa, khoa học — công trình hiện đại mới xây không phải di sản; mọi di sản văn hóa (dù chưa được UNESCO công nhận hay xếp hạng) đều cần được giữ gìn.',
         },
         {
           type: 'author_and_me',
-          level_label: 'Nấc 3 — Liên hệ thực tế',
+          level_label: 'Nấc 3 — Xử lí tình huống thực tế (Câu 4 & Câu 6)',
           question:
-            'Theo Luật Di sản văn hóa năm 2001 (sửa đổi, bổ sung năm 2009), con sẽ thực hiện trách nhiệm bảo tồn di sản văn hóa bằng hành động cụ thể nào?',
-          hint: 'Tìm hiểu, giới thiệu, giữ gìn di sản và ngăn chặn hành vi vi phạm.',
+            'Trong chuyến tham quan di tích lịch sử ở địa phương, nếu con thấy một bạn đang khắc tên lên tường cổ hoặc phát hiện kẻ gian đang lấy trộm đồ thờ cúng, con sẽ áp dụng công thức 2 bước để xử lí thế nào?',
+          hint: 'Xem Chặng 6: Bước 1 (Thái độ): Không đồng tình, không làm theo hay bao che. Bước 2 (Hành động): Bạn bè vẽ bậy → nhẹ nhàng khuyên ngăn, giải thích; Kẻ xấu lấy trộm → giữ khoảng cách an toàn và báo ngay cho người lớn, thầy cô, ban quản lí di tích hoặc công an xử lí.',
         },
       ],
       mindmap_matrix: [
         {
-          category: 'Khái niệm & Loại hình',
+          category: 'Khái niệm & 2 loại di sản',
           prompt:
-            'Sản phẩm vật chất, tinh thần có giá trị lịch sử, văn hóa, khoa học; gồm vật thể và phi vật thể.',
+            'Sản phẩm vật chất + tinh thần có giá trị lịch sử, văn hóa, khoa học truyền qua các thế hệ. Gồm Vật thể (nhìn, sờ được) và Phi vật thể (nghe, cảm nhận).',
           sample_keywords:
-            'Sản phẩm vật chất, tinh thần có giá trị lịch sử, văn hóa, khoa học; gồm vật thể và phi vật thể.',
+            'Vật thể (Hồ Gươm, Vịnh Hạ Long, Thành nhà Hồ, Mỹ Sơn, Hội An, Tháp Chăm) & Phi vật thể (Đờn ca tài tử, Nhã nhạc Huế, Cồng chiêng, Hùng Vương, Mộc bản, Quan họ, Ví Giặm).',
         },
         {
-          category: 'Ý nghĩa & Pháp luật',
+          category: 'Ý nghĩa & Luật Điều 14',
           prompt:
-            'Hiểu cội nguồn, đậm đà bản sắc dân tộc, phong phú di sản thế giới; gắn với Luật Di sản văn hóa (2001, sửa đổi bổ sung 2009).',
+            '3 ý nghĩa (cội nguồn & bản sắc, kinh tế - du lịch, làm giàu văn hóa) và 4 quyền/nghĩa vụ theo Điều 14 Luật DSVH 2001 (sửa đổi, bổ sung 2009).',
           sample_keywords:
-            'Hiểu cội nguồn, đậm đà bản sắc dân tộc, phong phú di sản thế giới; gắn với Luật Di sản văn hóa (2001, sửa đổi bổ sung 2009).',
+            'Cội nguồn – Kinh tế du lịch – Làm giàu văn hóa; Điều 14: Được sở hữu/tham quan/nghiên cứu – Tôn trọng bảo vệ – Báo & giao nộp di vật, cổ vật – Ngăn chặn vi phạm.',
         },
         {
-          category: 'Trách nhiệm học sinh',
+          category: 'Trách nhiệm HS & Hành vi sai',
           prompt:
-            'Tìm hiểu, giới thiệu, giữ gìn di sản và đấu tranh ngăn chặn hành vi vi phạm.',
+            '3 nhóm việc làm của học sinh và 5 hành vi vi phạm thường gặp trong đề thi.',
           sample_keywords:
-            'Tìm hiểu, giới thiệu, giữ gìn di sản và đấu tranh ngăn chặn hành vi vi phạm.',
+            'Tìm hiểu, giới thiệu – Giữ gìn hằng ngày (không vứt rác, vẽ bậy, chăn thả gia súc) – Đấu tranh ngăn chặn. Sai: khắc tên/vẽ bậy, giấu bán cổ vật, lấn chiếm đất, trộm đồ thờ, sờ tượng/gõ chuông bừa bãi.',
+        },
+        {
+          category: '2 Bẫy đề thi & Công thức 2 bước',
+          prompt:
+            'Ghi nhớ 2 bẫy trắc nghiệm kinh điển và công thức 2 bước trả lời tình huống tự luận.',
+          sample_keywords:
+            'Bẫy: Công trình hiện đại KHÔNG phải di sản; MỌI di sản đều cần bảo vệ. Xử lí 2 bước: B1 Thái độ (không đồng tình, không bao che) → B2 Hành động (bạn bè khuyên ngăn; kẻ xấu giữ an toàn & báo người lớn/công an).',
         },
       ],
       reflection_321: {
         three_learned: [
-          'Di sản văn hóa gồm di sản vật thể và phi vật thể mang giá trị lịch sử, văn hóa, khoa học qua nhiều thế hệ.',
-          'Bảo tồn di sản giúp hiểu cội nguồn, giữ bản sắc dân tộc và làm phong phú di sản thế giới.',
-          'Luật Di sản văn hóa quy định quyền và nghĩa vụ bảo vệ di sản; học sinh cần tìm hiểu, giới thiệu, giữ gìn và ngăn chặn vi phạm.',
+          'Phân biệt rạch ròi Di sản vật thể (có hình khối, nhìn sờ được) với Di sản phi vật thể (tinh thần, lời hát, lễ hội) cùng đầy đủ ví dụ tiêu biểu ở Việt Nam.',
+          'Nắm vững 3 ý nghĩa của di sản văn hóa, 4 quyền và nghĩa vụ tại Điều 14 Luật Di sản văn hóa năm 2001 (sửa đổi, bổ sung năm 2009) và 3 trách nhiệm của học sinh.',
+          'Thuộc lòng 2 bẫy đề thi (công trình hiện đại mới xây không phải di sản; mọi di sản đều cần bảo vệ) và Công thức 2 bước xử lí tình huống ăn điểm tuyệt đối.',
         ],
         two_surprises: [
-          'Cả di sản vật thể lẫn phi vật thể đều là phần quan trọng làm nên kho tàng văn hóa Việt Nam.',
-          'Mỗi học sinh đều có thể góp phần bảo tồn di sản từ những việc làm thiết thực hằng ngày.',
+          'Khi nhặt hoặc đào được di vật, cổ vật, pháp luật bắt buộc phải báo ngay và giao nộp cho cơ quan nhà nước gần nhất chứ không được giữ lại hay tự ý đem bán.',
+          'Khi gặp kẻ xấu nguy hiểm như trộm cổ vật, điều quan trọng nhất ở Bước 2 là giữ khoảng cách an toàn rồi báo ngay cho người lớn, thầy cô, ban quản lí di tích hoặc công an xử lí.',
         ],
         one_traffic_light: {
           status: 'green',
           question:
-            'Con sẽ chủ động tìm hiểu một di sản văn hóa của Việt Nam và giới thiệu lại cho người thân, bạn bè.',
+            'Con đã nắm vững 7 chặng Bài 5 và sẵn sàng tìm hiểu, giới thiệu, giữ gìn di sản văn hóa quê hương cũng như áp dụng đúng công thức 2 bước khi làm bài thi!',
         },
       },
       takeaway_sentence:
-        'Giữ gìn và phát huy di sản văn hóa là trân trọng cội nguồn, giữ vững bản sắc dân tộc và góp phần làm giàu đẹp thêm kho tàng văn hóa nhân loại.',
+        'Bảo tồn di sản văn hóa là gìn giữ cội nguồn, bản sắc dân tộc và làm giàu văn hóa nhân loại: mỗi học sinh hãy chủ động tìm hiểu, giữ gìn hằng ngày, tuân thủ Điều 14 Luật Di sản văn hóa và xử lí tình huống đúng cách, an toàn!',
     },
   },
 
