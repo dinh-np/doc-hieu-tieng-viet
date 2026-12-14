@@ -103,7 +103,34 @@ def extract_plain_text_and_image_order(docx_path: Path) -> tuple[list[str], list
     return paragraphs, ordered_images
 
 
-def group_ocr_lines_into_paragraphs(results: list, page_width: int) -> str:
+def estimate_image_skew_deg(img) -> float:
+    """Estimate page tilt angle (-6..+6 deg) by maximizing horizontal dark-pixel row variance."""
+    import numpy as np
+    from PIL import Image
+
+    gray = img.convert("L")
+    # Downscale for speed
+    w, h = gray.size
+    if w > 800:
+        gray = gray.resize((800, int(h * 800 / w)), Image.BILINEAR)
+
+    best_angle = 0.0
+    best_score = -1.0
+    for step in range(-24, 25):  # -6.0 to +6.0 deg in 0.25 deg increments
+        angle = step * 0.25
+        rot = gray.rotate(angle, resample=Image.BILINEAR, fillcolor=255)
+        arr = np.array(rot)
+        # Ink mask (dark pixels)
+        ink = (arr < 180).astype(np.float32)
+        row_sums = ink.sum(axis=1)
+        score = float(np.var(row_sums))
+        if score > best_score:
+            best_score = score
+            best_angle = angle
+    return best_angle
+
+
+def group_ocr_lines_into_paragraphs(results: list, page_width: int, page_height: int = 1000) -> str:
     """
     Sort EasyOCR detections top-to-bottom, merge detections on the same visual line,
     and detect paragraph breaks via vertical gaps or first-line indentation.
@@ -143,13 +170,13 @@ def group_ocr_lines_into_paragraphs(results: list, page_width: int) -> str:
     # Sort roughly by y_mid then x_min
     items.sort(key=lambda it: (it["y_mid"], it["x_min"]))
 
-    # Cluster into visual lines
+    # Cluster into visual lines (tightened y tolerance after pixel deskew)
     lines: list[list[dict]] = []
     for it in items:
         placed = False
         for line in reversed(lines[-5:]):
             avg_y = sum(x["y_mid"] for x in line) / len(line)
-            if abs(it["y_mid"] - avg_y) <= med_h * 0.65:
+            if abs(it["y_mid"] - avg_y) <= med_h * 0.50:
                 line.append(it)
                 placed = True
                 break
@@ -185,7 +212,7 @@ def group_ocr_lines_into_paragraphs(results: list, page_width: int) -> str:
         is_new_para = False
         if prev_line is not None:
             v_gap = rec["y_min"] - prev_line["y_max"]
-            indented = (rec["x_min"] - left_margin) > (med_h * 1.1)
+            indented = (rec["x_min"] - left_margin) > (med_h * 0.95)
             prev_short = (prev_line["x_max"] < page_width * 0.78) and prev_line["text"].endswith(
                 (".", "?", "!", '"', "”", "…")
             )
@@ -226,9 +253,14 @@ def run_offline_ocr(docx_path: Path, image_paths: list[str], dump_dir: Path | No
                 img.save(out_img)
                 print(f"[OCR] Dumped image -> {out_img}", file=sys.stderr)
 
+            skew = estimate_image_skew_deg(img)
+            if abs(skew) >= 0.5:
+                print(f"[OCR] Auto-deskewing {zip_img} by {skew:+.2f} deg...", file=sys.stderr)
+                img = img.rotate(skew, resample=Image.BICUBIC, expand=True, fillcolor=(255, 255, 255))
+
             print(f"[OCR] Running EasyOCR on {zip_img} ({img.width}x{img.height})...", file=sys.stderr)
             results = reader.readtext(np.array(img), detail=1, paragraph=False)
-            page_text = group_ocr_lines_into_paragraphs(results, img.width)
+            page_text = group_ocr_lines_into_paragraphs(results, img.width, img.height)
             page_texts.append(f"<!-- PAGE {idx}: {Path(zip_img).name} -->\n{page_text}")
 
     return normalize_nfc("\n\n".join(page_texts))
