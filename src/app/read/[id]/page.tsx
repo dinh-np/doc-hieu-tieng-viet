@@ -13,7 +13,7 @@ import {
 } from '@/components/reading/TextSelectionToolbar';
 import { Step0BookImmersion } from '@/components/reading-engine/Step0BookImmersion';
 import { Step1ThinkAloud } from '@/components/reading-engine/Step1ThinkAloud';
-import { Step2GraphicOrganizer } from '@/components/reading-engine/Step2GraphicOrganizer';
+import { Step2GraphicOrganizer, type Step2TrayState } from '@/components/reading-engine/Step2GraphicOrganizer';
 import { Step3ReciprocalCards } from '@/components/reading-engine/Step3ReciprocalCards';
 import { Step4QARDetection } from '@/components/reading-engine/Step4QARDetection';
 import { Step5ReadingLog } from '@/components/reading-engine/Step5ReadingLog';
@@ -44,6 +44,10 @@ export default function ReadArticlePage({ params }: { params: Promise<{ id: stri
   const [showQR, setShowQR] = useState(false);
   const [isDeepDiveOpen, setIsDeepDiveOpen] = useState(false);
   const [deepDiveSelectedText, setDeepDiveSelectedText] = useState<string | undefined>(undefined);
+  const [step2TrayState, setStep2TrayState] = useState<Step2TrayState>({
+    visible: false,
+    expanded: false,
+  });
   const [article, setArticleState] = useState<ReadingArticle | null>(null);
   const [loading, setLoading] = useState(true);
   const readingAreaRef = useRef<HTMLDivElement>(null);
@@ -172,12 +176,27 @@ export default function ReadArticlePage({ params }: { params: Promise<{ id: stri
   }
 
   const parentUrl = `${typeof window !== 'undefined' ? window.location.origin : ''}/read/${id}/parent?session=${sessionId}`;
+  const isStep2TrayShowing = activeStep === 2 && step2TrayState.visible;
+  const qrPositionClass = isStep2TrayShowing
+    ? step2TrayState.expanded
+      ? 'bottom-52 sm:bottom-56 right-4 sm:right-6'
+      : 'bottom-16 right-4 sm:right-6'
+    : 'bottom-6 right-4 sm:right-6';
+  const deepDivePositionClass = isStep2TrayShowing
+    ? step2TrayState.expanded
+      ? 'bottom-[268px] sm:bottom-[284px] right-4 sm:right-6'
+      : 'bottom-[120px] right-4 sm:right-6'
+    : 'bottom-20 right-4 sm:right-6';
 
   return (
     <div className="min-h-screen" style={{ background: 'var(--gradient-hero)' }}>
       <Header />
 
-      <main className="max-w-3xl mx-auto px-4 py-8 pb-24">
+      <main
+        className={`max-w-3xl mx-auto px-4 py-8 ${
+          activeStep === 2 ? 'pb-48 sm:pb-52' : 'pb-24'
+        }`}
+      >
         {/* Article title */}
         <div className="mb-6">
           <h1 className="text-2xl font-black gradient-text">{article.title}</h1>
@@ -246,6 +265,7 @@ export default function ReadArticlePage({ params }: { params: Promise<{ id: stri
             <Step2GraphicOrganizer
               data={data.step_2_graphic_organizer}
               onSlotMatched={handleCardMatched}
+              onTrayStateChange={setStep2TrayState}
               onComplete={() => handleStepComplete(2)}
             />
           )}
@@ -296,7 +316,9 @@ export default function ReadArticlePage({ params }: { params: Promise<{ id: stri
       )}
 
       {/* Floating QR button */}
-      <div className="fixed bottom-6 right-6 z-40 flex flex-col items-end gap-3">
+      <div
+        className={`fixed ${qrPositionClass} z-40 flex flex-col items-end gap-3 transition-all duration-200`}
+      >
         {parentConnected && (
           <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white shadow-sm border border-gray-200 border border-emerald-300 text-xs text-emerald-400">
             <Users className="w-3 h-3" />
@@ -352,7 +374,7 @@ export default function ReadArticlePage({ params }: { params: Promise<{ id: stri
         onOpenChange={setIsDeepDiveOpen}
         selectedText={deepDiveSelectedText}
         onClearSelectedText={() => setDeepDiveSelectedText(undefined)}
-        buttonPositionClass="bottom-20 right-6"
+        buttonPositionClass={deepDivePositionClass}
       />
     </div>
   );
