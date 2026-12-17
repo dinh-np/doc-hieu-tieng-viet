@@ -25,7 +25,7 @@ export function PrintableWorksheetA4({ article, backHref }: PrintableWorksheetA4
           className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-sm font-bold transition-colors"
         >
           <ArrowLeft className="w-4 h-4" />
-          <span>← Quay lại bài đọc</span>
+          <span>Quay lại bài đọc</span>
         </Link>
 
         <button
@@ -34,7 +34,7 @@ export function PrintableWorksheetA4({ article, backHref }: PrintableWorksheetA4
           className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0066ab] hover:opacity-95 active:scale-[0.99] text-white text-sm font-extrabold shadow-sm transition-all cursor-pointer"
         >
           <Printer className="w-4 h-4" />
-          <span>🖨️ In ngay (A4)</span>
+          <span>In ngay (A4)</span>
         </button>
       </div>
 
