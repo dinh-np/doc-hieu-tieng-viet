@@ -15,11 +15,11 @@ Whenever the AI performs code generation or refactoring in `Doc_Hieu_Tieng_Viet`
 ## 3. Strict Master JSON Schema Invariance (`structured_data`) & Article Type Separation
 * Any newly added article MUST adhere 100% to the TypeScript interface of `structured_data`. Never skip any of the 5 steps, vocabulary anchors, or offline reading tasks.
 * Long-form articles (`page_count > 0`) should be isolated to `/read-pages` keeping `/read` explicitly for short warmup articles.
-* Within `one_page_articles`, strictly separate standard 1-page articles (`article_type: 'one_page'`) from 3-phase Metacognition articles (`article_type: 'metacognition'`, `category: 'metacognition'`) so `/read-pages` and `/metacognition-read` never display duplicate entries.
+* Within `one_page_articles`, strictly separate standard 1-page articles (`structured_data.article_type: 'one_page'`, `category != 'metacognition'`) from 3-phase Metacognition articles (`category: 'metacognition'`, `structured_data.article_type: 'metacognition'`) using **distinct slugs** (e.g., `van-7-san-nha-nguyen-ngoc-tu` for `/read-pages` vs `van-7-san-nha` for `/metacognition-read`) so `/read-pages` and `/metacognition-read` never overwrite or duplicate each other. Always check UUID regex before querying `.eq('id', id)` vs `.eq('slug', id)` on `one_page_articles` to prevent Postgres `22P02` errors.
 
 ## 4. Print Media Invariance
-* The `/read/[id]/print` route must render correctly on standard A4 Landscape paper when triggering `Ctrl + P` / `Cmd + P`.
-* All navigation bars, headers, buttons, and footers must be completely hidden under `@media print`. The page layout must split into two balanced columns separated by a central fold line.
+* Both `/read/[id]/print` and `/read-pages/[id]/print` must dynamically resolve articles from Supabase (`resolvePrintArticle` checking `one_page_articles` and `reading_articles`) and render the A4 Portrait Worksheet (`PrintableWorksheetA4.tsx`) cleanly under `@media print` with dotted handwriting lines and student metadata.
+* All navigation bars, headers, buttons (`Quay lại bài đọc`, `In ngay (A4)`), and footers must be completely hidden under `print:hidden` / `@media print`.
 
 ## 5. State Resilience & Session Recovery
 * All user actions (drag-and-drop matches, QAR answers) must update the Zustand store immediately and auto-save (debounced) to Supabase `user_reading_sessions`.
@@ -30,8 +30,8 @@ Whenever the AI performs code generation or refactoring in `Doc_Hieu_Tieng_Viet`
 * Use `export const dynamic = 'force-dynamic';` and `export const revalidate = 0;`.
 * **CRITICAL RULE:** These route segment configs CANNOT be exported from a Client Component (files with `'use client'`). If `page.tsx` is a Client Component, you MUST place these exports in a Server Component `layout.tsx` inside the same directory to prevent runtime/build errors.
 
-## 7. Mobile-First & Touch Event Isolation
-* **Responsive Layouts & 2-Row Header:** Interactive elements (e.g. flip cards, drag-and-drops) must degrade gracefully on mobile (e.g. `grid-cols-1 md:grid-cols-2`). The global `<Header />` (`src/components/shared/Header.tsx`) must maintain its 2-row `flex-wrap lg:flex-nowrap` structure on mobile so the right-side action buttons (`Hộ chiếu` and `<InstallAppButton />` `Cài App`) never overflow off the right edge of 360px–412px viewports.
+## 7. Mobile-First, Unified Tap Interaction & Touch Event Isolation
+* **Responsive Layouts & 2-Row Header:** Step 2 (`Step2GraphicOrganizer.tsx`) uses unified **Click/Tap-to-Place** + a collapsible Fixed Bottom Answer Tray (`fixed bottom-0 z-30`) with dynamic bottom offset for floating `QR` / `🦉 Hỏi - Đáp` buttons — never require HTML5 drag-and-drop. Step 3 (`Step3ReciprocalCards.tsx`) uses a **single-column auto-expanding Accordion** (`flex flex-col gap-4`, `h-auto`) — never use `grid-cols-2` with fixed-height `position: absolute` 3D flip cards that cause vertical overflow. The global `<Header />` (`src/components/shared/Header.tsx`) must maintain its 2-row `flex-wrap lg:flex-nowrap` structure on mobile so the right-side action buttons (`Hộ chiếu` and `<InstallAppButton />` `Cài App`) never overflow off the right edge of 360px–412px viewports.
 * **Z-Index, Portals & Sizing:** Avoid fixed absolute heights for containers containing dynamic content; use `min-h` and allow relative wrappers to grow. Active overlay items must explicitly elevate their stacking context (e.g., `z-50`–`z-[100]`). Any `position: fixed` modal or popover triggered from inside `<Header />` (which uses `backdrop-blur-md` / `backdrop-filter`) MUST render via `createPortal(..., document.body)` so the sticky header does not act as a containing block and clip the overlay.
 * **Touch Isolation:** Ensure nested interactive inputs (textareas, buttons) inside clickable cards contain `onClick={(e) => e.stopPropagation()}` and `onTouchStart={(e) => e.stopPropagation()}` to guarantee typing/scrolling doesn't accidentally trigger parent container actions.
 

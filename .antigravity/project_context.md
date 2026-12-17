@@ -16,16 +16,16 @@
 * **Realtime Sync:** Supabase Realtime Broadcast Channels (Two-way sync: Child View - Con ↔ Parent Co-pilot - Cha Mẹ).
 * **State Management:** Zustand (`useReadingSession.ts`).
 * **Mobile-First & Touch Interaction:** Fully responsive components with strict event propagation isolation on mobile devices.
-* **Print & Offline:** Tailwind `@media print` layout (A4 Landscape 2-column folded mini-magazine).
+* **Print & Offline:** Tailwind `@media print` layouts — A4 Portrait Worksheet (`PrintableWorksheetA4.tsx` on `/read/[id]/print` and `/read-pages/[id]/print`) and 2-column A4 Metacognition / Word `.doc` export.
 * **Hosting:** Vercel Edge Platform.
 
 ## 3. Pedagogical 6-Step Engine (0-5)
 1. **Step 0 (Book-page Immersion & Prediction):** Immerse in authentic full-text reading (A4 book simulation with native sticky scroll progress) and formulate intuitive predictions before deep analysis.
 2. **Step 1 (Think-Aloud):** Parent models metacognitive processes (Visualizing, Connecting, Clarifying, Inferring). Child echoes on the subsequent paragraph. Supports multi-paragraph auto-role assignment.
-2. **Step 2 (Graphic Organizers):** Drag-and-drop structural diagrams (Cause & Effect, Venn Diagram, Story Mountain).
-3. **Step 3 (Reciprocal Teaching):** Role-reversal via 4 task cards: Predict, Clarify, Question, Summarize. Features auto-expanding text areas (`h-auto` containers) for longer responses without internal scrollbars.
+2. **Step 2 (Graphic Organizers):** Unified Click/Tap-to-Place interaction (no drag-and-drop) across Laptop, iPad, and Mobile with a Fixed Bottom Answer Tray (`fixed bottom-0 z-30`, collapsible, horizontal snap-scroll on mobile / 2-column grid on desktop), `×` remove/swap support, and dynamic bottom offset for floating `🦉 Hỏi - Đáp` and `QR` buttons.
+3. **Step 3 (Reciprocal Teaching):** Single-column auto-expanding Accordion (`flex flex-col gap-4`, `h-auto`) for 4 task cards (Predict, Clarify, Question, Summarize) — eliminating 2×2 grid / 3D flip overflow — with enlarged typography (`text-base`), auto-growing `<textarea>`, collapsed `line-clamp-2` answer preview, and automatic progression to the next card.
 4. **Step 4 (QAR Framework):** Three question tiers: Right There (literal), Think & Search (synthesis), Author & Me (inference).
-5. **Step 5 (Screen-to-Paper Bridge):** Hand-drawn paper tasks and curated physical book recommendations.
+5. **Step 5 (Screen-to-Paper Bridge):** Hand-drawn paper tasks, curated physical book recommendations, and dynamic Supabase-backed A4 Portrait Printable Worksheet (`PrintableWorksheetA4.tsx` + `resolvePrintArticle`) accessible at both `/read/[id]/print` and `/read-pages/[id]/print`.
 
 ## 4. Long-form Reading Module (`/read-pages`)
 * Parallel catalog and reading experience for multi-page articles (e.g., "1 Trang").
@@ -77,7 +77,7 @@
   * **Phase 1 (Planning):** Active Recall question + Prediction prompt (supporting text-selection Marking Text & **`🦉 Hỏi - Đáp`** via `data-selection-chunk-id="planning"`, excluding `<textarea>`/`<input>`) + Sticky 6-Symbol Marking Text Legend Bar (`sticky top-[86px] lg:top-14 z-30`).
   * **Phase 2 (Monitoring):** 2-column split screen (60% Original Text with interactive Han-Viet etymology pop-ups — 40% **`💡 Giải thích giản đơn:`** in bold, Parent Think-Aloud modeling, and Student 5-word reflection journal). Both columns support text-selection Marking Text & **`🦉 Hỏi - Đáp`** via `<TextSelectionToolbar variant="floating" />` (`z-50`, `data-selection-chunk-id={chunk.chunk_id}`) and both `han_viet_Popup` / `han_viet_popups` field conventions with substring keyword matching.
   * **Phase 3 (Evaluating):** 3-level QAR challenge (with Parent/Teacher hints), Interactive Mindmap Matrix Table, 3-2-1 Reflection + Traffic Light (`🟢🟡🔴`), and Golden Takeaway box.
-* **Curated Articles (17 Articles in Seed & Supabase):**
+* **Curated Articles (20 Published Articles on Supabase: 17 in Seed + 3 Ngữ văn 7 Tản văn):**
   1. `"Mindset - Bài 1 - Sức mạnh của Tư duy - Growth Mindset"` (`id: "growth-mindset-suc-manh-tu-duy"`, `subject: "Kỹ năng sống"`, 4 chunks).
   2. `'Mindset - Bài 2: Não bộ cần phải được tập "Gym" để không bị đóng khung'` (`id: "mindset-nao-bo-la-co-bap"`, `subject: "Kỹ năng sống"`, 3 chunks).
   3. `"Mindset - Bài 3: Nhận Diện Hai Kiểu Tư Duy — Tư duy Cố Định và Tư duy Phát Triển"` (`id: "mindset-hai-kieu-tu-duy"`, `subject: "Kỹ năng sống"`, 3 chunks).
@@ -95,8 +95,11 @@
   15. `"Ôn thi HK1 — Bài 4: Giữ chữ tín"` (`id: "on-thi-hk1-bai-4-giu-chu-tin"`, `subject: "Giáo dục công dân"`, 7 chunks — full 6 Q&A + examples + 30s summary table).
   16. `"Ôn thi HK1 — Bài 5: Bảo tồn di sản văn hóa"` (`id: "on-thi-hk1-bai-5-bao-ton-di-san-van-hoa"`, `subject: "Giáo dục công dân"`, 7 chunks — full 4 core Q&A + Điều 14 Luật DSVH + comparison table + 2 exam traps + 2-step scenario formula + 30s summary).
   17. `"Ôn thi HK1 — Bài 6: Ứng phó với tâm lí căng thẳng"` (`id: "on-thi-hk1-bai-6-ung-pho-voi-tam-li-cang-thang"`, `subject: "Giáo dục công dân"`, 7 chunks — full 5 core Q&A + 4-step breathing exercise 3–5m + 4 Positive/Negative pairs + 3-step essay formula + 30s summary).
+  18. `"Hơi ấm ngày xưa — Tản văn của Trần Hàn (Ngữ văn 7)"` (`slug: "van-7-hoi-am-ngay-xua"`, `subject: "Ngữ văn"`, 7 chunks 1:1 from `data_input/van-7-hoi-am-ngay-xua-tran-han.txt`, seeded via `scripts/seed_metacog_hoi_am_ngay_xua.ts`).
+  19. `"Về giữa khu vườn của mẹ — Tản văn của Trịnh Bích Thủy (Ngữ văn 7)"` (`slug: "van-7-ve-giua-khu-vuon-cua-me"`, `subject: "Ngữ văn"`, 6 chunks 1:1 from `data_input/van-7-ve-giua-khu-vuon-cua-me-trinh-bich-thuy.txt`, seeded via `scripts/seed_metacog_ve_giua_khu_vuon_cua_me.ts`).
+  20. `"Sân nhà — Tản văn của Nguyễn Ngọc Tư (Ngữ văn 7)"` (`slug: "van-7-san-nha"`, `subject: "Ngữ văn"`, 5 chunks 1:1 from `data_input/van-7-san-nha-nguyen-ngoc-tu.txt`, seeded via `scripts/seed_metacog_san_nha.ts`).
 * **Print & Export:** Built-in **🖨️ Xuất bản in A4** (`@media print` 2-column worksheet) and **📄 Tải file Word (`.doc`)** generator.
-* **Data & Sync:** Defined in `src/types/metacognition.ts`, seeded via `src/data/metacognition-seed.ts`, `supabase_1page_articles.sql`, and `scripts/seed_metacognition.ts` (`npm run seed:metacognition`) into `public.one_page_articles` with `article_type = 'metacognition'` (`category = 'metacognition'`).
+* **Data & Sync:** Defined in `src/types/metacognition.ts`, seeded via `src/data/metacognition-seed.ts`, `scripts/seed_metacognition.ts`, and `scripts/seed_metacog_*.ts` into `public.one_page_articles` with `category = 'metacognition'` and `structured_data.article_type = 'metacognition'` (using distinct slugs from `/read-pages`). Route `src/app/metacognition-read/[id]/page.tsx` checks UUID regex before querying `.eq('id', id)` vs `.eq('slug', id)` to avoid PostgreSQL `22P02` errors on non-seed Supabase articles.
 
 ## 8. Vietnamese Proverbs & Life Skills Module (`/proverbs` - Kho Tàng Tục Ngữ Việt Nam)
 * **Pedagogical Framework:** Built for 12-year-olds (Grade 7) to cultivate life skills, decode cultural metaphors (based on Lê Văn Hòe's *Tục ngữ lược giải*), develop dialectical critical thinking, and build a bank of sharp essay evidence for social/narrative writing.
@@ -120,7 +123,7 @@
 ## 10. 5-Source Hybrid RAG Deep Dive Q&A (`🦉 Hỏi - Đáp` & `/ask`)
 * **Unified `pgvector` Knowledge Base (`supabase/migrations/create_knowledge_rag.sql`):**
   * `public.knowledge_embeddings` (`vector(768)` with HNSW cosine index and `UNIQUE(source_type, source_id)`) + RPC `match_knowledge_chunks(query_embedding, match_threshold, match_count, priority_article_id)`.
-  * **Embedding & Sync (`src/lib/rag/embedding.ts`, `scripts/sync_knowledge_embeddings.ts`, `npm run sync:rag`):** Uses `gemini-embedding-001` (`outputDimensionality: 768`, fallback `text-embedding-004`) to index **953+ chunks** from all 5 sources (`reading_articles`, `one_page` [incl. 10 Ngu van 7 literary articles], `metacognition` [81], `han_viet_compounds` [413], `thuan_viet_dictionary` [348], `proverbs` [54]).
+  * **Embedding & Sync (`src/lib/rag/embedding.ts`, `scripts/sync_knowledge_embeddings.ts`, `npm run sync:rag`):** Uses `gemini-embedding-001` (`outputDimensionality: 768`, fallback `text-embedding-004`) to index **974 chunks** from all 5 sources (`reading_articles` [3], `one_page` [54, incl. 10 Ngu van 7 literary articles], `metacognition` [102, incl. 21 chunks for 3 Ngu van 7 literary articles], `han_viet_compounds` [413], `thuan_viet_dictionary` [348], `proverbs` [54]).
 * **RAG API (`src/app/api/qa-rag/route.ts`):** `POST /api/qa-rag` embeds the student's question, retrieves priority-boosted chunks via `match_knowledge_chunks` (plus optional `fullArticleContent` and `mode: 'default' | 'mindmap'`), and generates answers as **"Thầy Cú Feynman"** via Gemini (`gemini-3.1-flash-lite` with fallback) across 4 specialized modes (1: Lê Văn Đức / Hoàng Phê dictionary entry; 2: Diệp Quang Ban / SGK grammar breakdown; 3: Everyday Feynman analogy; 4: Full-article **Indented Mindmap** `# 🎯`, `## 📌`, `- **...**` without the 100–150 word cap), returning NFC-normalized `{ answer, sources, mode }`.
 * **Frontend UI (`DeepDiveChatPanel.tsx`, `DeepDiveDrawer.tsx`, `TextSelectionToolbar.tsx`, `/ask`):**
   * `src/components/rag/DeepDiveChatPanel.tsx`: **Thầy Cú Feynman** chat panel featuring optional **`🌳 Tóm tắt bài đọc thành sơ đồ tư duy dạng thụt lề`** action (`showMindmapAction`), nested indented Mindmap renderer (`border-l-2 border-amber-200 pl-3` + **`📋 Copy Mindmap`**), a pinned **`✂️ ĐOẠN VĂN ĐANG PHÂN TÍCH:`** bar below the subheader (persisting across the full conversation, non-truncated, `max-h-28` scrollable), 6 quick prompts (including Dictionary lookup #1 & Grammar analysis #6), expandable citations (`sources`), and `sessionStorage` persistence per article.
