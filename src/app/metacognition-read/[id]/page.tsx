@@ -20,13 +20,18 @@ async function resolveArticle(id: string): Promise<MetacognitionArticle | null> 
   );
 
   // 2. Thử truy vấn từ bảng `one_page_articles` trên Supabase
+  // Tách riêng truy vấn theo UUID hoặc slug để tránh lỗi Postgres 22P02 (invalid input syntax for type uuid)
   try {
     const supabase = await createClient();
-    const { data } = await supabase
+    const isUuid =
+      /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id);
+
+    const query = supabase
       .from('one_page_articles')
       .select('id, slug, title, structured_data')
-      .or(`slug.eq.${id},id.eq.${id}`)
-      .maybeSingle();
+      .eq('is_published', true);
+
+    const { data } = await (isUuid ? query.eq('id', id) : query.eq('slug', id)).maybeSingle();
 
     if (data && data.structured_data) {
       const sd = data.structured_data as Record<string, unknown>;
