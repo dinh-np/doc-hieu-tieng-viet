@@ -286,6 +286,7 @@ export default function ReadArticlePage({ params }: { params: Promise<{ id: stri
             <Step5ReadingLog
               data={data.step_5_screen_to_paper}
               articleId={id}
+              basePath="/read-pages"
               onComplete={() => router.push('/')}
             />
           )}

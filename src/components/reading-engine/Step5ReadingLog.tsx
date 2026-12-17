@@ -9,6 +9,7 @@ import { useEffect } from 'react';
 interface Step5ReadingLogProps {
   data: Step5ScreenToPaper;
   articleId: string;
+  basePath?: '/read' | '/read-pages';
   isParentView?: boolean;
   onComplete: () => void;
 }
@@ -16,6 +17,7 @@ interface Step5ReadingLogProps {
 export function Step5ReadingLog({
   data,
   articleId,
+  basePath = '/read',
   isParentView = false,
   onComplete,
 }: Step5ReadingLogProps) {
@@ -73,7 +75,7 @@ export function Step5ReadingLog({
         </p>
         <div className="mt-4 flex gap-2">
           <Link
-            href={`/read/${articleId}/print`}
+            href={`${basePath}/${articleId}/print`}
             target="_blank"
             className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#0066ab] text-white text-sm font-semibold hover:opacity-90 transition-all"
           >
